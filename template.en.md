@@ -7,6 +7,9 @@
 - Programming Languages:
 - Difficulty: 🌟🌟🌟
 - Class Hour:
+- Last Verified: 2026
+- Status: Actively Updated (options: Actively Updated / Classic Archive / Superseded)
+- Openness: Fully Open (options: Fully Open (Videos + Notes + Labs) / Videos & Notes Open / Compute Required)
 
 <!-- 
         Introduce the course in a paragraph or two, including but not limited to:
