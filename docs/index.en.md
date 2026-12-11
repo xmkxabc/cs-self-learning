@@ -4,7 +4,7 @@
 
 # **Foreword**
 
-**🎉🎉 2026 Major Refresh: Added the updated [LLMs & AI Agents Roadmap](./深度生成模型/roadmap.md), [Robotics & Embodied AI](./机器人与具身智能/MIT-Robotics.md), [AI-Era Toolchain](./必学工具/AI_Tools.md), and 27 new 2025–2026 frontier & systems courses 🎉🎉**
+**🎉🎉 [Release v2.0.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.0.0): 2026 Major Refresh — Added the updated [LLMs & AI Agents Roadmap](./深度生成模型/roadmap.md), [Robotics & Embodied AI](./机器人与具身智能/MIT-Robotics.md), [AI-Era Toolchain](./必学工具/AI_Tools.md), 27 new 2025–2026 frontier & systems courses, and 100% bilingual coverage 🎉🎉**
 
 This is a self-learning guide to computer science, and a memento of my three years of self-learning at university.
 

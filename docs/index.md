@@ -4,9 +4,7 @@
 
 # 前言
 
-**🎉🎉 2026 全面焕新：新增 [大语言模型与 AI Agents 路线](./深度生成模型/roadmap.md)、[机器人与具身智能](./机器人与具身智能/MIT-Robotics.md)、[AI 时代开发与学习工具链](./必学工具/AI_Tools.md) 及 27 门 2025–2026 前沿与硬核系统新课 🎉🎉**
-
-**🎉🎉 [Release v1.2.0](https://github.com/PKUFlyingPig/cs-self-learning/releases/tag/v1.2.0): 更新了[深度生成模型学习路线](./深度生成模型/roadmap.md) 🎉🎉**
+**🎉🎉 [Release v2.0.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.0.0)：2026 全面焕新 —— 新增 [大语言模型与 AI Agents 路线](./深度生成模型/roadmap.md)、[机器人与具身智能](./机器人与具身智能/MIT-Robotics.md)、[AI 时代开发与学习工具链](./必学工具/AI_Tools.md) 及 27 门 2025–2026 前沿与硬核系统新课，达成全站 100% 中英双语覆盖 🎉🎉**
 
 这是一本计算机的自学指南，也是对自己大学三年自学生涯的一个纪念。
 
