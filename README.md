@@ -1,61 +1,73 @@
 <div align="center">
-  <img src=./docs/images/title.png >
+  <img src="./docs/images/title.png" alt="CS 自学指南" width="600">
 </div>
 
-# CS 自学指南
+# CS 自学指南（2026 焕新版）
 
 > _Everyone should enjoy CS if you have a good teacher to teach you a good course._
 
-<a href="https://trendshift.io/repositories/4643" target="_blank"><img src="https://trendshift.io/api/badge/repositories/4643" alt="PKUFlyingPig%2Fcs-self-learning | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+[![Website](https://img.shields.io/badge/website-xmkxabc.github.io%2Fcs--self--learning-blue)](https://xmkxabc.github.io/cs-self-learning/)
+[![English](https://img.shields.io/badge/docs-English-brightgreen)](https://xmkxabc.github.io/cs-self-learning/en/)
+[![License](https://img.shields.io/github/license/xmkxabc/cs-self-learning)](https://github.com/xmkxabc/cs-self-learning/blob/main/LICENSE)
+[![Issues](https://img.shields.io/github/issues/xmkxabc/cs-self-learning)](https://github.com/xmkxabc/cs-self-learning/issues)
+[![Stars](https://img.shields.io/github/stars/xmkxabc/cs-self-learning)](https://github.com/xmkxabc/cs-self-learning)
 
-[![Website](https://img.shields.io/badge/website-csdiy.wiki-blue)](https://csdiy.wiki)
-[![License](https://img.shields.io/github/license/PKUFlyingPig/cs-self-learning)](https://github.com/PKUFlyingPig/cs-self-learning/blob/master/LICENSE)
-[![Issues](https://img.shields.io/github/issues/PKUFlyingPig/cs-self-learning)](https://github.com/PKUFlyingPig/cs-self-learning/issues)
-[![Stars](https://img.shields.io/github/stars/PKUFlyingPig/cs-self-learning)](https://github.com/PKUFlyingPig/cs-self-learning)
+本项目基于开源社区经典的 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立演进维护，致力于打造一份**持续更新、覆盖经典 CS 底座与 2025–2026 前沿 AI / 系统范式、100% 中英双语齐平**的计算机科学开源自学指南。
 
-新冠肆虐，网课当道，CS 爆火，这一系列的事件都让自学计算机成为了一种潮流。
+- 📖 **在线阅读（简体中文）**：<https://xmkxabc.github.io/cs-self-learning/>
+- 🌐 **Online Reading (English)**：<https://xmkxabc.github.io/cs-self-learning/en/>
 
-随着欧美众多名校将质量极高的计算机课程全部开源，自学 CS 成了一件可操作性极强的事情。毫不夸张地说，只要你有毅力和兴趣，自学的成果完全不亚于你在国内任何一所大学受到的本科 CS 教育（当然，这里单指计算机专业领域，大学带给你的显然不止是专业知识）。
+---
 
-我很庆幸在自己大一的时候就选择了自学 CS 这条路，它让我爱上了计算机这门学科，也无比丰富了我的视野。
+## ✨ 2026 焕新亮点
 
-但同时，自学这条路也有很多困难和阻力：课程繁多不知如何选择，资料零散甚至残缺，作业难度不知深浅，课内任务还需要花时间应付······这些主客观因素叠加到一起，使得好课虽多，却只能在收藏夹里吃灰。
+相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **164 个导航条目**，实现 **164 / 164 全站中英双语覆盖**）：
 
-在大学的第四个年头，我想把这一路自学走来的经验和教训，把那些让我受益终身的课程记录下来，分享给大家，形成了这本 CS 自学指南，以期能给所有想自学计算机的朋友一点帮助。
+- **大语言模型、后训练与 AI Agents 全景体系**
+  - 新增 **Stanford CS336**（从零构建大模型）、**UC Berkeley CS194/294 Agentic AI MOOC**、**Stanford CS329A**（自进化智能体）、**Stanford CS329H**（人类偏好对齐）、**Hugging Face 开源实战课程矩阵**（Agents / MCP / Reasoning / Smol）与 **ARENA**（AI 安全与机械可解释性）。
+  - 独立收录 **MIT 6.S978**（何恺明）、**Stanford CS236** 深度生成模型与 **CMU 11-777** 多模态机器学习。
+- **新建「机器人与具身智能」板块**
+  - 新增 **MIT 6.4210 & 6.8210**（Robotic Manipulation & Underactuated Robotics）、**CMU 16-825**（Learning for 3D Vision / NeRF / 3DGS），并引入 **Stanford CS224R**（覆盖 LLM RL 后训练与机器人 VLA）。
+- **AI 基础设施、MLSys 与高性能计算**
+  - 新增 **Harvard CS249r (MLSysBook)**、**Stanford CS229S**、**GPU MODE**（CUDA / Triton 算子优化）、**CMU 15-779**（LLM Edition）以及 **MIT 6.1060**（原 6.172 性能工程）。
+- **AI 时代软件工程、工具链与自学方法论**
+  - 新增 **Stanford CS146S**（The Modern Software Developer）、**CMU 17-445/645**（ML in Production / AI Engineering）与 [AI 时代开发与学习工具链](./docs/必学工具/AI_Tools.md)（Agentic Coding / MCP / `uv` / `Ruff` / WSL2）。
+  - 在 [使用指南](./docs/使用指南.md) 中新增《AI 时代如何自学 CS》章节，并全面重写 **MIT Missing Semester (IAP 2026)** 与 **李宏毅 2025–2026 生成式 AI 课程**。
+- **硬核系统、国产开源标杆与薄弱板块补齐**
+  - 新增 **清华大学 rCore / ArceOS**（Rust 操作系统）、**“一生一芯 (YSYX)” & NJU PA**、**Stanford CS111**（正式替代 CS110）、**CMU 15-721**（高级数据库）、**Cambridge Distributed Systems**（Martin Kleppmann）、**UCB Data 101**（数据工程）、**GAMES104**（现代游戏引擎）、**Stanford CS253**（Web 安全）与 **MIT 6.5610**（应用密码学）。
+  - 全面刷新 **CMU 15-445**、**Stanford CS224n**、**UCB CS285**、**NJU OS**、**MIT 6.5940**、**Full Stack open**、**Data 100** 及全部机器学习进阶页面。
+- **工程化质量门禁**
+  - 新增自动化校验脚本 [scripts/check_docs.py](./scripts/check_docs.py) 与 GitHub Actions PR 校验工作流（[.github/workflows/ci.yml](./.github/workflows/ci.yml)），自动检查 `mkdocs.yml` 重复键、孤儿页、内部断链、双语齐平与 `mkdocs build --strict`。
 
-我的目标是让一个刚刚接触计算机的小白，可以完全凭借这些开源社区的优质资源，少走弯路，在 2-3 年内成长为一个有扎实的数学功底和代码能力，经历过数十个千行代码量的 Project 的洗礼，掌握至少 C/C++/Java/JS/Python/Go/Rust 等主流语言，对算法、电路、体系、网络、操统、编译、人工智能、机器学习、计算机视觉、自然语言处理、强化学习、密码学、信息论、博弈论、数值分析、统计学、分布式、数据库、图形学、Web 开发、云服务、超算等等方面均有所涉猎的全能程序员。此后，无论是选择科研还是就业，我相信你都会有相当的竞争力。
+---
 
-你可以[在线免费阅读这本书](https://csdiy.wiki)。英文版请移步[这里](https://csdiy.wiki/en/)。
+## 🛠️ 本地预览与校验
 
-## 如何成为贡献者
+```bash
+# 1. 安装文档构建依赖
+pip install -r requirements.txt
 
-一个人的力量终究是有限的，对于书中任意章节你若有想要补充的内容，欢迎各位提出 [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)。如果你想贡献一门新的课程，可以参考目前 repo 中的 [template](./template.md) 文件作为模版，并在 [mkdocs.yml](./mkdocs.yml) 文件中添加其 navigation，当然你还可以在 [CS 学习规划](./docs/CS学习规划.md) 里的对应模块为其添加言简意赅的导语。如果你有想推荐的书籍，请参考 [好书推荐](https://raw.githubusercontent.com/PKUFlyingPig/cs-self-learning/master/docs/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90.md) 模块上方的注释按相应格式添加内容。
+# 2. 运行文档完整性与双语校验（要求 0 error）
+python scripts/check_docs.py
 
-对于中英混合排版的要点规范，可以参考[这个仓库](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md)，我们将会对您的 Pull Request 做相应的校对，具体原因参见这个 [issue](https://github.com/PKUFlyingPig/cs-self-learning/issues/114)。
+# 3. 本地启动实时预览
+mkdocs serve
+```
 
-本书支持英文版，因此贡献的内容需要提供对应的英文翻译，具体流程可以参考这个 [issue](https://github.com/PKUFlyingPig/cs-self-learning/issues/222)。
+---
 
-同时由于个人水平有限，书中难免有笔误甚至概念错误之处，也请各位不吝赐教，在 issue 中提出来。
+## 🤝 如何贡献
 
-## 关于交流社区的建立
+欢迎通过 [Issues](https://github.com/xmkxabc/cs-self-learning/issues) 或 [Pull Requests](https://github.com/xmkxabc/cs-self-learning/pulls) 补充 2025–2026 优质公开课、更新过时课程链接或分享你的自学体验：
 
-本书支持页面评论功能，因此如果你想自学某课程，可以自己建立群聊后（QQ 微信皆可）在对应的课程页面下方发表评论，注明你的学习目标以及加入交流群的途径。此外，过去已有不少朋友在 issue 里建立了类似群聊，可以自行选择直接加入。
+1. **新增课程**：参考 [template.md](./template.md)（中文）与 [template.en.md](./template.en.md)（英文）成对编写，并填写 `最新核验年份`、`课程状态` 与 `资源开放度`。
+2. **接入导航与规划**：在 [mkdocs.yml](./mkdocs.yml) 的 `nav` 中注册页面，并按需在 [CS 学习规划](./docs/CS学习规划.md)（及 `.en.md`）中添加导读。
+3. **排版规范**：中英文混排请遵循 [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines/blob/master/README.zh-Hans.md)。
+4. **提交前自检**：务必运行 `python scripts/check_docs.py` 确保校验通过。
 
-## Star History
+---
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=PKUFlyingPig/cs-self-learning&type=Timeline)](https://star-history.dera.page/#PKUFlyingPig/cs-self-learning&Timeline)
+## ✨ 致谢与许可
 
-## ✨ 鸣谢
-
-特别感谢 @[AlfredThiel](https://github.com/AlfredThiel) 为项目制作了精美的 Logo。
-
-<!--  support by https://contrib.rocks -->
-<a href="https://github.com/PKUFlyingPig/cs-self-learning/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=PKUFlyingPig/cs-self-learning"/>
-</a>
-
-## 许可
-
-项目贡献者编写的部分依照 [MIT LICENSE](https://www.tawesoft.co.uk/kb/article/mit-license-faq)。
-
-其余部分（包括但不限于书中提到的课程资源、开源书籍以及视频内容）遵循原作者规定的许可。
+- 衷心感谢原项目作者 [@PKUFlyingPig](https://github.com/PKUFlyingPig) 及所有上游开源贡献者奠定的坚实基础，感谢 [@AlfredThiel](https://github.com/AlfredThiel) 设计的项目 Logo，以及所有无私开源课程资源的全球高校教授与社区维护者。
+- 本项目文档部分遵循 [MIT LICENSE](./LICENSE)；书中引用的课程资料、开源教材与视频内容的版权归原作者所有。
