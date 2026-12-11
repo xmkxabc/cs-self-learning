@@ -1,13 +1,13 @@
 site_name: CS自学指南
-site_url: https://csdiy.wiki/
-site_author: PKUFlyingPig
+site_url: https://xmkxabc.github.io/cs-self-learning/
+site_author: xmkxabc (based on PKUFlyingPig)
 site_description: >-
   CS自学指南
 
 repo_name: cs-self-learning
-repo_url: https://github.com/pkuflyingpig/cs-self-learning/
+repo_url: https://github.com/xmkxabc/cs-self-learning/
 
-copyright: Copyright &copy; 2021-present <a href="https://github.com/PKUFlyingPig" target="_blank" rel="noopener noreferrer">PKUFlyingPig</a>
+copyright: Copyright &copy; 2021-present <a href="https://github.com/PKUFlyingPig" target="_blank" rel="noopener noreferrer">PKUFlyingPig</a> &amp; <a href="https://github.com/xmkxabc" target="_blank" rel="noopener noreferrer">xmkxabc</a>
 
 theme:
   name: material
@@ -131,10 +131,7 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/pkuflyingpig/cs-self-learning/
-  analytics:
-    provider: google
-    property: G-KJB4RXSKZG
+      link: https://github.com/xmkxabc/cs-self-learning/
 
 nav:
   - 前言: "index.md"
