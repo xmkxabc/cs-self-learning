@@ -34,6 +34,8 @@ Before you start learning, I highly recommend a popular science video series for
 
 **[Docker](./必学工具/Docker.md)**: A lighter-weight software packaging and deployment tool compared to virtual machines.
 
+**[AI-Era Developer & Learning Toolchain](./必学工具/AI_Tools.md)**: Modern 2025–2026 essentials including AI coding/agentic workflows, MCP, ultra-fast Python tooling (`uv` / `Ruff`), and WSL2 / DevContainers.
+
 **[Practical Toolkit](./必学工具/tools.md)**: In addition to the tools mentioned above that are frequently used in development, I have also collected many practical and interesting free tools, such as download tools, design tools, learning websites, etc.
 
 **[Thesis](./必学工具/thesis.md)**: Tutorial for writing graduation thesis in Word.
@@ -119,7 +121,7 @@ As a computer science student, I often hear arguments about the uselessness of m
 
 #### Convex Optimization
 
-[Standford EE364A: Convex Optimization](./数学进阶/convex.md)
+[Stanford EE364A: Convex Optimization](./数学进阶/convex.md)
 
 #### Information Theory
 
@@ -135,7 +137,7 @@ As a computer science student, I often hear arguments about the uselessness of m
 
 #### Cryptography
 
-[Standford CS255: Cryptography](http://crypto.stanford.edu/~dabo/cs255/)
+[Stanford CS255: Cryptography](http://crypto.stanford.edu/~dabo/cs255/)
 
 ### Programming Fundamentals
 
@@ -201,9 +203,11 @@ There is a fundamental difference between “working” code and high-quality in
 
 
 
-#### Professional Course
+#### Professional & AI-Native Software Engineering
 
 Of course, if you want to systematically take a software engineering course, I recommend UC Berkeley’s [UCB CS169: Software Engineering](软件工程/CS169.md). However, unlike most software engineering courses, this course does not involve the traditional **design and document** model that emphasizes various class diagrams, flowcharts, and document design. Instead, it adopts the **Agile Development** model, which has become popular in recent years, featuring small team rapid iterations and the **Software as a Service** model using cloud platforms.
+
+To master modern AI-native workflows, follow up with [Stanford CS146S: The Modern Software Developer](软件工程/CS146S.md) (Agentic Engineering, Context Engineering, MCP) and [CMU 17-445/645: ML in Production / AI Engineering](软件工程/CMU17-445.md) (testing, drift monitoring, and governance for production AI systems).
 
 ### Computer Architecture
 
@@ -215,13 +219,15 @@ Since childhood, I've always heard that the world of computers is made of 0s and
 
 Of course, if you want to delve into the complex details of modern computer architecture, you still need to take a university-level course [UCB CS61C: Great Ideas in Computer Architecture](体系结构/CS61C.md). This course emphasizes practice, and you will hand-write assembly to construct neural networks in projects, build a CPU from scratch, and more, all of which will give you a deeper understanding of computer architecture, beyond the monotony of "fetch, decode, execute, memory access, write back."
 
+For learners seeking an ultra-rigorous hardware/software co-design challenge—from writing a RISC-V emulator to building and verifying your own CPU core—see ["One Student One Chip" (YSYX) & NJU PA](体系结构/YSYX.md), as well as ETH Zürich's [DDCA](体系结构/DDCA.md) and [Computer Architecture](体系结构/CA.md).
+
 ### Introduction to Computer Systems
 
 Computer systems are a vast and profound topic. Before delving into a specific area, having a macro conceptual understanding of each field and some general design principles will reinforce core and even philosophical concepts in your subsequent in-depth study, rather than being shackled by complex internal details and various tricks. In my opinion, the key to learning systems is to grasp these core concepts to design and implement your own systems.
 
 [MIT6.033: System Engineering](http://web.mit.edu/6.033/www/) is MIT's introductory course to systems, covering topics like operating systems, networks, distributed systems, and system security. In addition to the theory, this course also teaches some writing and expression skills, helping you learn how to design, introduce, and analyze your own systems. The accompanying textbook *Principles of Computer System Design: An Introduction* is also very well written and recommended for reading.
 
-[CMU 15-213: Introduction to Computer System](计算机系统基础/CSAPP.md) is CMU’s introductory systems course, covering architecture, operating systems, linking, parallelism, networks, etc., with both breadth and depth. The accompanying textbook *Computer Systems: A Programmer's Perspective* is also of very high quality and strongly recommended for reading.
+[CMU 15-213: Introduction to Computer System](计算机系统基础/CSAPP.md) is CMU’s introductory systems course, covering architecture, operating systems, linking, parallelism, networks, etc., with both breadth and depth. The accompanying textbook *Computer Systems: A Programmer's Perspective* is also of very high quality and strongly recommended for reading. You can follow up with Stanford's modernized systems core [Stanford CS111: Operating Systems Principles](计算机系统基础/CS111.md) (official successor to CS110).
 
 ### Operating Systems
 
@@ -237,17 +243,21 @@ Operating systems provide a set of elegant abstractions to virtualize various co
 
 [HIT OS: Operating System](操作系统/HITOS.md), taught by Professor Zhijun Li at Harbin Institute of Technology, is a Chinese course on operating systems. Based on the Linux 0.11 source code, the course places great emphasis on code practice, explaining the intricacies of operating systems from the student's perspective.
 
+[Tsinghua rCore / ArceOS](操作系统/rCore.md) teaches building a Unix-like OS and modular kernel from scratch in **Rust on RISC-V**, providing an ideal memory-safe complement to C-based courses like MIT 6.1810.
+
 ### Parallel and Distributed Systems
 
 In recent years, the most common phrase heard in CS lectures is "Moore's Law is coming to an end." As single-core capabilities reach their limits, multi-core and many-core architectures are becoming increasingly important. The changes in hardware necessitate adaptations and changes in the upper-level programming logic. Writing parallel programs has nearly become a mandatory skill for programmers to fully utilize hardware performance. Meanwhile, the rise of deep learning has brought unprecedented demands on computing power and storage, making the deployment and optimization of large-scale clusters a hot topic.
 
-#### Parallel Computing
+#### Parallel Computing & Performance Engineering
 
-[CMU 15-418 / Stanford CS149: Parallel Computing](并行与分布式系统/CS149.md) takes you deep into the design principles and trade-offs of modern parallel computing architectures. The course teaches you how to fully leverage hardware resources and software programming frameworks—such as CUDA, MPI, and OpenMP—to write high-performance parallel programs.
+[CMU 15-418 / Stanford CS149: Parallel Computing](并行与分布式系统/CS149.md) takes you deep into the design principles and trade-offs of modern parallel computing architectures. The course teaches you how to fully leverage hardware resources and software programming frameworks—such as CUDA, MPI, and OpenMP—to write high-performance parallel programs. For extreme low-level software optimization (caching, SIMD/AVX, profiling, and Cilk parallelism), continue with [MIT 6.1060 (formerly 6.172): Performance Engineering](并行与分布式系统/MIT6.1060.md).
 
 #### Distributed Systems
 
-[MIT 6.5840 (formerly 6.824): Distributed Systems](并行与分布式系统/MIT6.824.md), like MIT 6.S081, is offered by MIT’s renowned PDOS (Parallel and Distributed Operating Systems) lab. The course is taught by Professor Robert Morris, who was once a legendary hacker—famously known for creating the first computer worm, the Morris Worm.
+Before diving into intense distributed systems labs, it is highly recommended to build clear theoretical foundations with Martin Kleppmann's [Cambridge: Distributed Systems](并行与分布式系统/Kleppmann-DS.md) (by the author of *DDIA*).
+
+Then tackle [MIT 6.5840 (formerly 6.824): Distributed Systems](并行与分布式系统/MIT6.824.md), offered by MIT’s renowned PDOS (Parallel and Distributed Operating Systems) lab and taught by Professor Robert Morris.
 
 Each lecture focuses on an in-depth reading of a classic paper in the field of distributed systems, through which the course conveys essential principles and key techniques for designing and implementing distributed systems. The course is also famous for its challenging projects: over the course of five progressively difficult programming assignments, students build a key-value store framework based on the Raft consensus algorithm. These projects offer a firsthand experience of the randomness and complexity brought by concurrency and distribution—often felt most acutely during painful debugging sessions.
 
@@ -257,7 +267,7 @@ Whether you chose computer science because of a youthful dream of becoming a hac
 
 #### Theoretical Courses
 
-[UCB CS161: Computer Security](系统安全/CS161.md) at UC Berkeley covers stack attacks, cryptography, website security, network security, and more.
+[UCB CS161: Computer Security](系统安全/CS161.md) at UC Berkeley covers stack attacks, cryptography, website security, network security, and more. For deeper specialization, see [Stanford CS253: Web Security](系统安全/CS253.md), [MIT 6.5610: Applied Cryptography](系统安全/MIT6.5610.md) (including ZKPs and post-quantum crypto), and ASU's hands-on pwn.college track ([CSE365](系统安全/CSE365.md) / [CSE466](系统安全/CSE466.md)).
 
 [SU SEED Labs](系统安全/SEEDLabs.md) at Syracuse University, supported by a $1.3 million grant from the NSF, has developed hands-on experimental exercises (called SEED Labs) for cybersecurity education. The course emphasizes both theoretical teaching and practical exercises, including detailed open-source lectures, video tutorials, textbooks (printed in multiple languages), and a ready-to-use virtual machine and Docker-based attack-defense environment. This project is currently used by 1,050 institutions worldwide and covers a wide range of topics in computer and information security, including software security, network security, web security, operating system security, and mobile app security.
 
@@ -286,6 +296,8 @@ CMU's famous database course [CMU 15-445: Introduction to Database System](数�
 
 Berkeley, as the birthplace of the famous open-source database PostgreSQL, has its own course [UCB CS186: Introduction to Database System](数据库系统/CS186.md) where you will implement a relational database in Java that supports SQL concurrent queries, B+ tree indexing, and fault recovery.
 
+For advanced study of modern analytical (OLAP) databases, vectorized execution, and cloud-native engines (DuckDB, Snowflake, Photon), continue with [CMU 15-721: Advanced Database Systems](数据库系统/15721.md).
+
 ### Compiler Theory
 
 > There’s nothing like writing your own compiler to deepen your understanding of compilers.
@@ -296,7 +308,7 @@ Berkeley, as the birthplace of the famous open-source database PostgreSQL, has i
 
 Front-end and back-end development are often overlooked in standard computer science curricula, but in reality, having these skills can be extremely beneficial—for example, creating your own personal website or building a polished demo page for a course project.
 
-If you're looking for a quick, two-week crash course, I recommend the [MIT Web Development Course](Web开发/mitweb.md). For a more comprehensive and structured learning experience, check out [Stanford CS142: Web Applications](Web开发/CS142.md).
+If you're looking for a quick, two-week crash course, I recommend the [MIT Web Development Course](Web开发/mitweb.md). For a comprehensive, continuously updated modern full-stack curriculum, start with the University of Helsinki's [Full Stack open](Web开发/fullstackopen.md) (React, Node, TypeScript, GraphQL, Docker, CI/CD), optionally paired with [CS571 Building UI](Web开发/CS571.md) or the classic [Stanford CS142: Web Applications](Web开发/CS142.md).
 
 ### Computer Graphics
 
@@ -305,11 +317,12 @@ I personally don't have much background in computer graphics, so I've collected 
 - [Stanford CS148](计算机图形学/CS148.md)
 - [Games101](计算机图形学/GAMES101.md)
 - [Games103](计算机图形学/GAMES103.md)
+- [Games104 (Modern Game Engine)](计算机图形学/GAMES104.md)
 - [Games202](计算机图形学/GAMES202.md)
 
 ### Data Science
 
-Data science, machine learning, and deep learning are closely related, with a focus on practical application. Berkeley's [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) lets you master various data analysis tools and algorithms through extensive programming exercises. The course guides you through extracting desired results from massive datasets and making predictions about future data or user behavior. For those looking to learn industrial-level data mining and analysis techniques, Stanford's big data mining course [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/) is an option.
+Data science, machine learning, and deep learning are closely related, with a focus on practical application. Berkeley's [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) lets you master various data analysis tools and algorithms through extensive programming exercises. To master large-scale data engineering, pipelines, and modern data warehouses, continue with [UCB Data 101: Data Engineering](数据科学/Data101.md), or explore Stanford's [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/).
 
 ### Artificial Intelligence
 
@@ -347,25 +360,31 @@ If you want rigorous fundamentals, start with CMU 11-785: it is dense, practical
 
 - [Stanford CS224n: Natural Language Processing](深度学习/CS224n.md)
 
-#### Graph Neural Networks
+#### Graph Neural Networks & Multimodal Learning
 
 - [Stanford CS224w: Machine Learning with Graphs](深度学习/CS224w.md)
+- [CMU 11-777: Multimodal Machine Learning](深度学习/CMU11-777.md)
 
 #### Reinforcement Learning
 
 - [UCB CS285: Deep Reinforcement Learning](深度学习/CS285.md)
+- [Stanford CS224R: Deep Reinforcement Learning](深度学习/CS224R.md) (2025–2026 editions cover RL for LLMs and robotics/VLA)
 
-### Deep Learning Systems
+### Machine Learning & Deep Learning Systems
 
-As deep learning models grow in importance and demand increasing computational resources, optimizing the underlying systems for training and inference has become increasingly critical. For those looking to enter this field, a highly recommended resource is [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md). This course provides a comprehensive "full-stack" understanding of deep learning systems—from high-level architectural design of modern frameworks, to the principles and implementation of automatic differentiation, down to low-level hardware acceleration and real-world deployment.
+As AI models scale, optimizing training and serving infrastructure has become critical. Start with the open-access full-stack curriculum [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) or [CMU 15-442/642](./机器学习系统/CMU15-442.md), and build a deep learning library from scratch in [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md). For deeper hardware, compression, and LLM systems specialization, continue with [MIT 6.5940: EfficientML](./机器学习系统/EML.md), [Stanford CS229S](./机器学习系统/CS229S.md), [GPU MODE](./机器学习系统/GPU-MODE.md), [UCSD CSE234](./机器学习系统/CSE234.md), [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md), and [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md).
 
-To deepen theoretical understanding, students are tasked with building a deep learning library from scratch, called Needle, as part of the coursework. This library supports automatic differentiation on computational graphs, GPU-based acceleration, and includes modules for loss functions, data loaders, and optimizers. On top of this, students will implement several common neural network architectures including CNNs, RNNs, LSTMs, and Transformers.
+### Deep Generative Models & Large Language Models
 
-For those with foundational knowledge, the next step would be to explore [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md), taught by [Professor Song Han](https://hanlab.mit.edu/songhan). This course dives into techniques for making neural networks more efficient, such as pruning, quantization, distillation, and neural architecture search. It also covers cutting-edge system optimizations for advanced models, including large language models.
+Explore our updated [Deep Generative Models & LLM Roadmap](./深度生成模型/roadmap.md), covering building LLMs from scratch ([Stanford CS336](./深度生成模型/大语言模型/CS336.md)), [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md), [Hugging Face Practical Courses](./深度生成模型/大语言模型/HF-Courses.md), AI safety & interpretability ([ARENA](./深度生成模型/大语言模型/ARENA.md)), and diffusion/flow models ([MIT 6.S184](./深度生成模型/MIT6.S184.md), [MIT 6.S978](./深度生成模型/MIT6.S978.md), [Stanford CS236](./深度生成模型/CS236.md)).
 
-### Deep Generative Models
+### Robotics & Embodied AI
 
-With the explosive popularity of large language models, understanding the principles behind them is essential to staying at the forefront of the field. You can refer to my recommended [learning roadmap](./深度生成模型/roadmap.md) for a guided approach to studying this area.
+Embodied AI bridges artificial intelligence with the physical world. A strong self-study progression combines:
+
+- **3D Perception**: [CMU 16-825: Learning for 3D Vision](机器人与具身智能/CMU16-825.md) (NeRF, 3D Gaussian Splatting, differentiable rendering)
+- **Manipulation & Control**: [MIT 6.4210 & 6.8210: Robotic Manipulation & Underactuated Robotics](机器人与具身智能/MIT-Robotics.md) (Prof. Russ Tedrake's interactive textbooks and Drake labs)
+- **Policy Learning**: [Stanford CS224R: Deep Reinforcement Learning](深度学习/CS224R.md) (Imitation learning, Offline RL, and Vision-Language-Action models)
 
 ## Customize Your Course Map
 
@@ -377,4 +396,4 @@ The course map above inevitably carries strong personal preferences and may not 
 - [MIT CS Course List](http://student.mit.edu/catalog/m6a.html): List of CS courses at MIT.
 - [UC Berkeley EECS Course Map](https://hkn.eecs.berkeley.edu/courseguides): UC Berkeley's EECS curriculum plan, presenting the categories and prerequisites of various courses in a course map format, most of which are included in this book.
 - [UC Berkeley CS Course List](https://www2.eecs.berkeley.edu/Courses/CS/): List of CS courses at UC Berkeley.
-- [Stanford CS Course List](https://blog.csdn.net/qq_41220023/article/details/81976967): List of CS courses at Stanford.
+- [Stanford CS Course List](https://explorecourses.stanford.edu/): Official Stanford University course catalog (search `CS`).

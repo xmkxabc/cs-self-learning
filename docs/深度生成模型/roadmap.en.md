@@ -1,33 +1,39 @@
-# Deep Generative Models Roadmap
+# Deep Generative Models & Large Language Models Roadmap
 
-In recent years, large language models (LLMs) have become a hot topic, which is also highly relevant to the author’s PhD research. This roadmap aims to share various course materials and references that the author found useful while getting familiar with and delving into the field of deep generative models. It’s intended to help practitioners in related areas or anyone interested in the underlying principles of generative models. Due to limited time outside of research, the author has not completed all the course assignments; updates will be added gradually when time permits.
+Large Language Models (LLMs), reasoning models, AI Agents, and multimodal generative models have become the defining frontier of modern CS and AI. This roadmap organizes the best open-access university and community curricula into a structured learning sequence.
 
-In fact, LLMs are just one branch of deep generative models. Other types such as VAEs, GANs, Diffusion Models, and Flows still play an important role in the broader domain of "generation." The term AIGC (AI-generated content) broadly refers to these technologies.
+## 1. Deep Generative Models (Diffusion / Flow / VAE / GAN)
 
-Recommended courses for learning:
+- **[MIT 6.S184: Generative AI with Stochastic Differential Equations](./MIT6.S184.md)**: Rigorous ODE/SDE mathematical foundations of Flow Matching and Diffusion Models with hands-on labs and an open arXiv tutorial.
+- **[MIT 6.S978: Deep Generative Models](./MIT6.S978.md)**: Taught by Prof. Kaiming He, covering core generative paradigms and visual/video/3D research frontiers with clean scaffolded assignments.
+- **[Stanford CS236: Deep Generative Models](./CS236.md)**: Taught by Prof. Stefano Ermon, deriving Autoregressive models, VAEs, Normalizing Flows, GANs, EBMs, Score Matching, and Diffusion Models from a unified probabilistic modeling framework.
+- **[UCB CS294-158-SP24: Deep Unsupervised Learning](https://sites.google.com/view/berkeley-cs294-158-sp24/home)**: Taught by Pieter Abbeel; demanding, test-driven assignments that build real-world training instincts.
+- **[CMU 10-423: Generative AI](https://www.cs.cmu.edu/~mgormley/courses/10423/schedule.html)**: Broad generative AI curriculum with engaging assignments bridging LLMs and visual generation.
 
-- [MIT 6.S184: Generative AI with Stochastic Differential Equations](./MIT6.S184.md): An introductory GenAI course offered during MIT's IAP term. It explains the mathematical foundations behind Flow Matching and Diffusion Models from the perspective of differential equations, accompanied by simple hands-on labs to help students grasp the concepts through practice. Ideal for those interested in the underlying mathematical principles.
+## 2. Large Language Models (From Scratch, Systems, Agents & Safety)
 
-- [MIT 6.S978: Deep Generative Models](https://mit-6s978.github.io/schedule.html): Taught by MIT’s rising star Prof. Kaiming He, this course covers fundamental theories and cutting-edge papers related to various generative models. The assignments include well-prepared scaffold code. While not overly difficult, they help deepen understanding and provide a quick, comprehensive view of the field.
+### 2.1 Building LLMs from Scratch & Core Algorithms
+- **[Stanford CS336: Language Modeling from Scratch](./大语言模型/CS336.md)** (⭐ Highly Recommended): The "CSAPP + xv6" of the LLM era—implement tokenizers, Transformers, Triton kernels, distributed training, scaling laws, pre-training data pipelines, and post-training from scratch.
+- **Andrej Karpathy LLM Series**: Beyond [Neural Networks: Zero to Hero](../人工智能/Neural%20Networks：Zero%20to%20Hero.md), watch his 2025 3.5-hour *Deep Dive into LLMs like ChatGPT* and inspect his open-source **`nanochat`** codebase (~8,000 lines covering Rust tokenization, pre-training, SFT, GRPO, and a web UI).
+- **[CMU 11-667: LLMs: Methods and Applications](./大语言模型/CMU11-667.md)** & **[CMU 11-711: Advanced NLP](./大语言模型/CMU11-711.md)**: Research-oriented surveys with rich curated reading lists across modern NLP/LLM subfields.
 
-- [Stanford CS236: Deep Generative Models](https://deepgenerativemodels.github.io/): A classic Stanford course taught by Stefano Ermon. Starting from Autoregressive Models and Maximum Likelihood Learning, it systematically covers VAEs, Normalizing Flows, GANs, EBMs, Score-based Models, and Diffusion Models. Compared with MIT 6.S184, CS236 takes a more probabilistic modeling perspective and derives recurring concepts such as the ELBO, Change of Variables, and Score Matching from first principles. There is a fair amount of math, but the course progresses naturally. If you want to understand why different generative models are designed the way they are rather than merely knowing how to train a Diffusion Model, this is an excellent course to follow end-to-end.
+### 2.2 LLM Systems & Inference Acceleration
+- **[CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md)**: Bridges high-level PyTorch models to CUDA/Triton kernels, FlashAttention, compiler optimizations, auto-parallelism, PagedAttention/RadixAttention, and MoE systems.
+- **[CMU 11-868: Large Language Model Systems](./大语言模型/CMU11-868.md)**: Covers GPU acceleration, distributed training/serving, and system-level LLM optimizations built atop a mini-PyTorch framework.
+- Pair with **[Harvard CS249r (MLSysBook)](../机器学习系统/CS249r.md)**, **[Stanford CS229S](../机器学习系统/CS229S.md)**, **[GPU MODE (CUDA/Triton)](../机器学习系统/GPU-MODE.md)**, and **[MIT 6.5940 (EfficientML)](../机器学习系统/EML.md)** for full-stack AI infrastructure mastery.
 
-- [UCB CS294-158-SP24: Deep Unsupervised Learning](https://sites.google.com/view/berkeley-cs294-158-sp24/home): Taught by reinforcement learning giant Pieter Abbeel. Compared to the MIT course, this one is more comprehensive and includes lecture videos and slides. The homework only provides test code, so students must implement model architecture and training code themselves. Though demanding, it’s ideal for those who want hands-on experience in training models. As is well known, there are many practical tricks in deep learning, and the devil is often in the details. Nothing teaches those details better than training a model yourself.
+### 2.3 RL Post-Training, AI Agents & Practical Tracks
+- **[UC Berkeley CS194/294: LLM Agents & Agentic AI MOOC](./大语言模型/UCB-Agentic-AI.md)** (⭐ Highly Recommended): Dawn Song's global MOOC series spanning inference-time compute, search/planning, tool use, scalable agentic infrastructure, and agent security.
+- **[Stanford CS329A: Self-Improving AI Agents](./大语言模型/CS329A.md)** & **[Stanford CS329H: ML from Human Preferences](./大语言模型/CS329H.md)**: Deep dives into agent self-improvement/verifiers/test-time scaling and the mathematical foundations of RLHF/DPO alignment.
+- **[Stanford CS224R: Deep Reinforcement Learning](../深度学习/CS224R.md)**: 2025–2026 editions feature hands-on RL post-training for LLMs (implementing SFT, DPO, and online policy gradients from scratch).
+- **[Hugging Face Open Practical Courses (Agents / MCP / Reasoning / Smol)](./大语言模型/HF-Courses.md)**: Accessible, low-compute hands-on tracks covering `smolagents`/LangGraph, MCP, GRPO reasoning fine-tuning, and SLM alignment.
+- For multimodal fusion and cross-modal reasoning, continue with **[CMU 11-777: Multimodal Machine Learning](../深度学习/CMU11-777.md)**.
 
-- [CMU 10423: Generative AI](https://www.cs.cmu.edu/~mgormley/courses/10423/schedule.html): CMU’s GenAI course focuses more on large language models compared to the previous two, but shares much of the same content otherwise. The assignments are quite engaging and worth trying out in your spare time.
+### 2.4 AI Safety & Mechanistic Interpretability
+- **[ARENA: Alignment Research Engineer Accelerator](./大语言模型/ARENA.md)**: Premier open-source hands-on curriculum for mechanistic interpretability (`TransformerLens`, SAEs), RLHF, and LLM safety evaluations.
 
-The GPT series by OpenAI has demonstrated remarkable performance under the guidance of scaling laws, especially in mathematics and coding. If you are primarily interested in LLMs, the following courses are recommended:
+## 3. Additional Curated Resources
 
-- [Stanford CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/spring2025/index.html): As the title suggests, this course teaches you to build all the core components of an LLM from scratch, such as the tokenizer, model architecture, training optimizer, low-level operators, data cleaning, and post-training algorithms. Each assignment has a 40-50 page PDF handout—very rigorous. Highly recommended if you want to fully understand every low-level detail of LLMs.
-
-- [CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md) / [EN](./大语言模型/CMU15-779.en.md): A systems and performance-oriented course that explains how high-level models are decomposed into low-level kernels and executed efficiently on heterogeneous accelerators and in distributed environments. Topics include CUDA, ML compilation, graph-level optimizations, auto-parallelization, and LLM serving/inference acceleration, along with weekly paper reviews and a final systems project.
-
-- [CMU 11868: Large Language Model Systems](https://llmsystem.github.io/llmsystem2025spring/): This CMU course focuses on system-level optimization of LLMs, including GPU acceleration, distributed training/inference, and cutting-edge techniques. Great for students in systems research to gain a holistic understanding of the field. (Disclosure: One of my papers on PD decoupling is included in the syllabus, hence the personal recommendation.) Assignments involve implementing a mini-PyTorch framework and then building system-level LLM optimizations on top of it.
-
-- [CMU 11667: Large Language Models: Methods and Applications](https://cmu-llms.org/) and [CMU 11711: Advanced NLP](https://www.phontron.com/class/anlp-fall2024/): Compared to the previous two, these courses focus more on higher-level algorithms and applications. Each lecture includes many recommended readings, making them suitable for gaining a broad understanding of LLM research frontiers. You can then dive deeper into any subfield that interests you based on the reading materials.
-
-In addition to courses, the following resources are also highly recommended:
-
-- [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM): A curated list of LLM-related resources.
-- [LLMSys-PaperList](https://github.com/AmberLJC/LLMSys-PaperList): A collection of system-related papers on LLMs.
-- [MLsys-Guide](https://github.com/PKU-DAIR/Starter-Guide/blob/main/docs/systems/Readme.md): A beginner’s guide to deep learning systems.
+- [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM): Curated list of LLM resources
+- [LLMSys-PaperList](https://github.com/AmberLJC/LLMSys-PaperList): Collection of LLM systems papers
+- [MLsys-Guide](https://github.com/PKU-DAIR/Starter-Guide/blob/main/docs/systems/Readme.md): Starter guide to deep learning systems

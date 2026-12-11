@@ -76,6 +76,7 @@ plugins:
             翻墙: GFW
             日常学习工作流: Notes Workflow
             实用工具箱: Useful Tools
+            AI 时代开发与学习工具链: AI-Era Toolchain
             毕业论文: Thesis Writing
             信息检索: Information Retrieval
             好书推荐: Book Recommendation
@@ -111,12 +112,12 @@ plugins:
             机器学习系统: Machine Learning Systems
             智能计算系统: Intelligent Computing Systems
             深度学习: Deep Learning
-            "国立台湾大学: 李宏毅机器学习": NTU Machine Learning
+            "国立台湾大学: 李宏毅机器学习 / 生成式 AI": NTU Machine Learning & GenAI
             深度生成模型: Deep Generative Models
             学习路线图: Roadmap
-            "大语言模型": Large Language Models
+            "大语言模型与 AI Agents": Large Language Models & AI Agents
+            机器人与具身智能: Robotics & Embodied AI
             机器学习进阶: Advanced Machine Learning
-            学习路线图: Roadmap
             后记: Postscript
   - search:
       lang:
@@ -149,6 +150,7 @@ nav:
       - CMake: "必学工具/CMake.md"
       - LaTeX: "必学工具/LaTeX.md"
       - Docker: "必学工具/Docker.md"
+      - AI 时代开发与学习工具链: "必学工具/AI_Tools.md"
       - Scoop: "必学工具/Scoop.md"
       - 日常学习工作流: "必学工具/workflow.md"
       - 实用工具箱: "必学工具/tools.md"
@@ -202,13 +204,17 @@ nav:
   - 软件工程:
       - "MIT 6.031: Software Construction": "软件工程/6031.md"
       - "UCB CS169: software engineering": "软件工程/CS169.md"
+      - "Stanford CS146S: The Modern Software Developer": "软件工程/CS146S.md"
+      - "CMU 17-445/645: Machine Learning in Production / AI Engineering": "软件工程/CMU17-445.md"
       - "CMU 17-803: Empirical Methods": "软件工程/17803.md"
   - 计算机系统基础:
       - "CMU 15-213: CSAPP": "计算机系统基础/CSAPP.md"
+      - "Stanford CS111: Operating Systems Principles": "计算机系统基础/CS111.md"
       - "Stanford CS110: Principles of Computer Systems": "计算机系统基础/CS110.md"
   - 体系结构:
       - "Coursera: Nand2Tetris": "体系结构/N2T.md"
       - "UCB CS61C: Great Ideas in Computer Architecture": "体系结构/CS61C.md"
+      - "一生一芯 (YSYX) & NJU PA": "体系结构/YSYX.md"
       - "ETHz: Digital Design and Computer Architecture": "体系结构/DDCA.md"
       - "ETHz: Computer Architecture": "体系结构/CA.md"
   - 操作系统:
@@ -216,12 +222,17 @@ nav:
       - "UCB CS162: Operating Systems and Systems Programming": "操作系统/CS162.md"
       - "NJU OS: Operating System Design and Implementation": "操作系统/NJUOS.md"
       - "HIT OS: Operating System": "操作系统/HITOS.md"
+      - "清华大学 rCore / ArceOS: Rust OS": "操作系统/rCore.md"
   - 并行与分布式系统:
       - "CMU 15-418/Stanford CS149: Parallel Computing": "并行与分布式系统/CS149.md"
+      - "MIT 6.1060 (6.172): Performance Engineering of Software Systems": "并行与分布式系统/MIT6.1060.md"
+      - "Cambridge: Distributed Systems (Martin Kleppmann)": "并行与分布式系统/Kleppmann-DS.md"
       - "MIT 6.5840 (6.824): Distributed System": "并行与分布式系统/MIT6.824.md"
   - 计算机系统安全:
       - "UCB CS161: Computer Security": "系统安全/CS161.md"
+      - "Stanford CS253: Web Security": "系统安全/CS253.md"
       - "MIT 6.1600: Foundations of Computer Security": "系统安全/MIT6.1600.md"
+      - "MIT 6.5610: Applied Cryptography": "系统安全/MIT6.5610.md"
       - "MIT 6.858: Computer System Security": "系统安全/MIT6.858.md"
       - "ASU CSE365: Introduction to Cybersecurity": "系统安全/CSE365.md"
       - "ASU CSE466: Computer Systems Security": "系统安全/CSE466.md"
@@ -234,6 +245,7 @@ nav:
   - 数据库系统:
       - "UCB CS186: Introduction to Database System": "数据库系统/CS186.md"
       - "CMU 15-445: Database Systems": "数据库系统/15445.md"
+      - "CMU 15-721: Advanced Database Systems": "数据库系统/15721.md"
       - "Caltech CS122: Database System Implementation": "数据库系统/CS122.md"
       - "Stanford CS346: Database System Implementation": "数据库系统/CS346.md"
       - "CMU 15-799: Special Topics in Database Systems": "数据库系统/15799.md"
@@ -253,16 +265,18 @@ nav:
       - "GAMES101": "计算机图形学/GAMES101.md"
       - "GAMES202": "计算机图形学/GAMES202.md"
       - "GAMES103": "计算机图形学/GAMES103.md"
+      - "GAMES104: Modern Game Engine": "计算机图形学/GAMES104.md"
       - "Stanford CS148": "计算机图形学/CS148.md"
       - "CMU 15-462": "计算机图形学/15462.md"
       - "USTC CG": "计算机图形学/USTC ComputerGraphics.md"
   - Web开发:
       - "MIT web development course": "Web开发/mitweb.md"
       - "Stanford CS142: Web Applications": "Web开发/CS142.md"
-      - "University of Helsinki: Full Stack open 2022": "Web开发/fullstackopen.md"
+      - "University of Helsinki: Full Stack open": "Web开发/fullstackopen.md"
       - "CS571 Building UI (React & React Native)": "Web开发/CS571.md"
   - 数据科学:
       - "UCB Data100: Principles and Techniques of Data Science": "数据科学/Data100.md"
+      - "UCB Data101: Data Engineering": "数据科学/Data101.md"
   - 人工智能:
       - "Neural Networks: Zero to Hero": "人工智能/Neural Networks：Zero to Hero.md"
       - "Harvard CS50's Introduction to AI with Python": "人工智能/CS50.md"
@@ -272,6 +286,9 @@ nav:
       - "Stanford CS229: Machine Learning": "机器学习/CS229.md"
       - "UCB CS189: Introduction to Machine Learning": "机器学习/CS189.md"
   - 机器学习系统:
+      - "Harvard CS249r: Machine Learning Systems (MLSysBook)": "机器学习系统/CS249r.md"
+      - "Stanford CS229S: Systems for Machine Learning": "机器学习系统/CS229S.md"
+      - "GPU MODE Lectures (CUDA / Triton / Kernels)": "机器学习系统/GPU-MODE.md"
       - "CMU 15-442/642: Machine Learning Systems": "机器学习系统/CMU15-442.md"
       - "智能计算系统": "机器学习系统/AICS.md"
       - "CMU 10-414/714: Deep Learning Systems": "机器学习系统/CMU10-414.md"
@@ -280,7 +297,7 @@ nav:
       - "UCSD CSE234: Data Systems for Machine Learning": "机器学习系统/CSE234.md"
   - 深度学习:
       - "Coursera: Deep Learning": "深度学习/CS230.md"
-      - "国立台湾大学: 李宏毅机器学习": "深度学习/LHY.md"
+      - "国立台湾大学: 李宏毅机器学习 / 生成式 AI": "深度学习/LHY.md"
       - "CMU 11-785: Introduction to Deep Learning": "深度学习/CMU11-785.md"
       - "MIT 6.7960: Deep Learning": "深度学习/MIT6-7960.md"
       - "NYU DLSP21: NYU Deep Learning Spring 2021": "深度学习/NYU-DLSP21.md"
@@ -288,14 +305,28 @@ nav:
       - "Stanford CS231n: CNN for Visual Recognition": "深度学习/CS231.md"
       - "Stanford CS224n: Natural Language Processing": "深度学习/CS224n.md"
       - "Stanford CS224w: Machine Learning with Graphs": "深度学习/CS224w.md"
+      - "CMU 11-777: Multimodal Machine Learning": "深度学习/CMU11-777.md"
       - "UCB CS285: Deep Reinforcement Learning": "深度学习/CS285.md"
+      - "Stanford CS224R: Deep Reinforcement Learning": "深度学习/CS224R.md"
   - 深度生成模型:
       - "学习路线图": "深度生成模型/roadmap.md"
       - "MIT 6.S184: Generative AI with Stochastic Differential Equations": "深度生成模型/MIT6.S184.md"
-      - "大语言模型":
+      - "MIT 6.S978: Deep Generative Models": "深度生成模型/MIT6.S978.md"
+      - "Stanford CS236: Deep Generative Models": "深度生成模型/CS236.md"
+      - "大语言模型与 AI Agents":
+        - "Stanford CS336: Language Modeling from Scratch": "深度生成模型/大语言模型/CS336.md"
+        - "UCB CS194/294: LLM Agents & Agentic AI MOOC": "深度生成模型/大语言模型/UCB-Agentic-AI.md"
+        - "Stanford CS329A: Self-Improving AI Agents": "深度生成模型/大语言模型/CS329A.md"
+        - "Stanford CS329H: Machine Learning from Human Preferences": "深度生成模型/大语言模型/CS329H.md"
+        - "Hugging Face Open Practical Courses": "深度生成模型/大语言模型/HF-Courses.md"
+        - "ARENA: AI Safety & Mechanistic Interpretability": "深度生成模型/大语言模型/ARENA.md"
+        - "CMU 15-779: Advanced Topics in MLSys (LLM Edition)": "深度生成模型/大语言模型/CMU15-779.md"
         - "CMU 11-868: Large Language Model System": "深度生成模型/大语言模型/CMU11-868.md"
         - "CMU 11-667: Large Language Models: Methods and Applications": "深度生成模型/大语言模型/CMU11-667.md"
         - "CMU 11-711: Advanced Natural Language Processing": "深度生成模型/大语言模型/CMU11-711.md"
+  - 机器人与具身智能:
+      - "MIT 6.4210 & 6.8210: Robotic Manipulation & Underactuated Robotics": "机器人与具身智能/MIT-Robotics.md"
+      - "CMU 16-825: Learning for 3D Vision": "机器人与具身智能/CMU16-825.md"
   - 机器学习进阶:
       - "学习路线图": "机器学习进阶/roadmap.md"
       - "CMU 10-708: Probabilistic Graphical Models": "机器学习进阶/CMU10-708.md"

@@ -34,6 +34,8 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 [Docker](必学工具/Docker.md)：一款相较于虚拟机更轻量级的软件打包与环境部署工具。
 
+[AI 时代开发与学习工具链](必学工具/AI_Tools.md)：覆盖 2025–2026 年现代开发者必备的 AI 编程与智能体工作流（Agentic Coding、MCP）、新一代极速 Python 工具链（`uv` / `Ruff`）以及 WSL2 / DevContainers 环境。
+
 [实用工具箱](必学工具/tools.md)：除了上面提到的这些在开发中使用频率极高的工具之外，我还收集了很多实用有趣的免费工具，例如一些下载工具、设计工具、学习网站等等。
 
 [Thesis](必学工具/thesis.md)：毕业论文 Word 写作教程。
@@ -119,7 +121,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### 凸优化
 
-[Standford EE364A: Convex Optimization](./数学进阶/convex.md)
+[Stanford EE364A: Convex Optimization](./数学进阶/convex.md)
 
 #### 信息论
 
@@ -135,7 +137,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### 密码学
 
-[Standford CS255: Cryptography](http://crypto.stanford.edu/~dabo/cs255/)
+[Stanford CS255: Cryptography](http://crypto.stanford.edu/~dabo/cs255/)
 
 ### 编程入门
 
@@ -199,9 +201,11 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 一份“能跑”的代码，和一份高质量的工业级代码是有本质区别的。因此我非常推荐低年级的同学学习一下 [MIT 6.031: Software Construction](软件工程/6031.md) 这门课，它会以 Java 语言为基础，以丰富细致的阅读材料和精心设计的编程练习传授如何编写**不易出 bug、简明易懂、易于维护修改**的高质量代码。大到宏观数据结构设计，小到如何写注释，遵循这些前人总结的细节和经验，对于你此后的编程生涯大有裨益。
 
-#### 专业课
+#### 专业课与 AI 原生软件工程
 
-当然，如果你想系统性地上一门软件工程的课程，那我推荐的是伯克利的 [UCB CS169: software engineering](软件工程/CS169.md)。但需要提醒的是，和大多学校（包括贵校）的软件工程课程不同，这门课不会涉及传统的 **design and document** 模式，即强调各种类图、流程图及文档设计，而是采用近些年流行起来的小团队快速迭代 **Agile Develepment** 开发模式以及利用云平台的 **Software as a service** 服务模式。
+当然，如果你想系统性地上一门软件工程的课程，那我推荐的是伯克利的 [UCB CS169: software engineering](软件工程/CS169.md)。但需要提醒的是，和大多学校（包括贵校）的软件工程课程不同，这门课不会涉及传统的 **design and document** 模式，即强调各种类图、流程图及文档设计，而是采用近些年流行起来的小团队快速迭代 **Agile Development** 开发模式以及利用云平台的 **Software as a service** 服务模式。
+
+进入大模型与编码智能体时代后，强烈建议补充学习 [Stanford CS146S: The Modern Software Developer](软件工程/CS146S.md)（掌握 Agentic Engineering、Context Engineering 与 MCP 集成）以及 [CMU 17-445/645: ML in Production / AI Engineering](软件工程/CMU17-445.md)（掌握 AI/LLM 系统的测试评估、监控与生产治理）。
 
 ### 体系结构
 
@@ -213,13 +217,15 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 当然，如果想深入现代计算机体系结构的复杂细节，还得上一门大学本科难度的课程 [UCB CS61C: Great Ideas in Computer Architecture](体系结构/CS61C.md)。UC Berkeley 作为 RISC-V 架构的发源地，在体系结构领域算得上首屈一指。其课程非常注重实践，你会在 Project 中手写汇编构造神经网络，从零开始搭建一个 CPU，这些实践都会让你对计算机体系结构有更为深入的理解，而不是仅停留于“取指译码执行访存写回”的单调背诵里。
 
+如果你想进一步挑战国内最硬核的软硬件全栈实战（从 C 语言写 RISC-V 模拟器跑《仙剑》，到用 Verilog/Chisel 设计真实处理器核甚至流片），强烈推荐 [“一生一芯 (YSYX)” & NJU PA](体系结构/YSYX.md)；对更高阶现代微架构感兴趣的同学还可以跟进 ETH Zürich 的 [DDCA](体系结构/DDCA.md) 与 [Computer Architecture](体系结构/CA.md)。
+
 ### 系统入门
 
 计算机系统是一个庞杂而深刻的主题，在深入学习某个细分领域之前，对各个领域有一个宏观概念性的理解，对一些通用性的设计原则有所知晓，会让你在之后的深入学习中不断强化一些最为核心乃至哲学的概念，而不会桎梏于复杂的内部细节和各种 trick。因为在我看来，学习系统最关键的还是想让你领悟到这些最核心的东西，从而能够设计和实现出属于自己的系统。
 
 [MIT6.033: System Engineering](http://web.mit.edu/6.033/www/) 是 MIT 的系统入门课，主题涉及了操作系统、网络、分布式和系统安全，除了知识点的传授外，这门课还会讲授一些写作和表达上的技巧，让你学会如何设计并向别人介绍和分析自己的系统。这本书配套的教材 *Principles of Computer System Design: An Introduction* 也写得非常好，推荐大家阅读。
 
-[CMU 15-213: Introduction to Computer System](计算机系统基础/CSAPP.md) 是 CMU 的系统入门课，内容覆盖了体系结构、操作系统、链接、并行、网络等等，兼具广度和深度，配套的教材 *Computer Systems: A Programmer's Perspective* 也是质量极高，强烈建议阅读。
+[CMU 15-213: Introduction to Computer System](计算机系统基础/CSAPP.md) 是 CMU 的系统入门课，内容覆盖了体系结构、操作系统、链接、并行、网络等等，兼具广度和深度，配套的教材 *Computer Systems: A Programmer's Perspective* 也是质量极高，强烈建议阅读。完成 CSAPP 后，也可以通过斯坦福全新重构的核心系统课 [Stanford CS111: Operating Systems Principles](计算机系统基础/CS111.md)（已正式替代旧课 CS110）巩固文件系统、并发与虚拟内存工程。
 
 ### 操作系统
 
@@ -235,17 +241,21 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 [HIT OS: Operating System](操作系统/HITOS.md)，哈尔滨工业大学的李治军老师开设的中文操作系统课程。李老师的课程基于 Linux 0.11 源码，十分注重代码实践，并站在学生视角将操作系统的来龙去脉娓娓道来。
 
+[清华大学 rCore / ArceOS](操作系统/rCore.md)，面向现代内存安全系统编程趋势，基于 **Rust + RISC-V** 手把手带你从零构建类 Unix 操作系统内核及组件化操作系统，与 C 语言路线的 MIT 6.1810 形成极佳互补。
+
 ### 并行与分布式系统
 
 想必这两年各类 CS 讲座里最常听到的话就是“摩尔定律正在走向终结”，此话不假，当单核能力达到上限时，多核乃至众核架构如日中天。硬件的变化带来的是上层编程逻辑的适应与改变，要想充分利用硬件性能，编写并行程序几乎成了程序员的必备技能。与此同时，深度学习的兴起对计算机算力与存储的要求都达到了前所未有的高度，大规模集群的部署和优化也成为热门技术话题。
 
-#### 并行计算
+#### 并行计算与性能工程
 
-[CMU 15-418/Stanford CS149: Parallel Computing](并行与分布式系统/CS149.md) 会带你深入理解现代并行计算架构的设计原则与必要权衡，并学会如何充分利用硬件资源以及软件编程框架（例如 CUDA，MPI，OpenMP 等）编写高性能的并行程序。
+[CMU 15-418/Stanford CS149: Parallel Computing](并行与分布式系统/CS149.md) 会带你深入理解现代并行计算架构的设计原则与必要权衡，并学会如何充分利用硬件资源以及软件编程框架（例如 CUDA，MPI，OpenMP 等）编写高性能的并行程序。如果想进一步修炼软件底层极致性能优化（Cache 友好算法、SIMD/AVX、多线程调度与 `perf` 剖析），强烈推荐 [MIT 6.1060 (原 6.172): Performance Engineering](并行与分布式系统/MIT6.1060.md)。
 
 #### 分布式系统
 
-[MIT 6.5840 (原 6.824): Distributed System](并行与分布式系统/MIT6.824.md) 和 MIT 6.S081 一样，出品自 MIT 大名鼎鼎的 PDOS 实验室，授课老师 Robert Morris 教授曾是一位顶尖黑客，世界上第一个蠕虫病毒 Morris 病毒就是出自他之手。这门课每节课都会精读一篇分布式系统领域的经典论文，并由此传授分布式系统设计与实现的重要原则和关键技术。同时其课程 Project 也是以难度之大而闻名遐迩，5 个编程作业循序渐进带你实现一个基于 Raft 共识算法的 KV-store 框架，让你在痛苦的 debug 中体会并行与分布式带来的随机性和复杂性。
+在直接动手写高难度分布式实验前，非常推荐先学习 DDIA 作者 Martin Kleppmann 在剑桥大学亲授的 [Cambridge: Distributed Systems](并行与分布式系统/Kleppmann-DS.md)，用 2–3 周彻底建立起关于异步网络、时钟、复制、一致性模型与共识算法的清晰理论直觉。
+
+随后可以挑战 [MIT 6.5840 (原 6.824): Distributed System](并行与分布式系统/MIT6.824.md)，它和 MIT 6.1810 一样出品自 MIT 大名鼎鼎的 PDOS 实验室，授课老师 Robert Morris 教授曾是一位顶尖黑客，世界上第一个蠕虫病毒 Morris 病毒就是出自他之手。这门课每节课都会精读一篇分布式系统领域的经典论文，并由此传授分布式系统设计与实现的重要原则和关键技术。同时其课程 Project 也是以难度之大而闻名遐迩，5 个编程作业循序渐进带你实现一个基于 Raft 共识算法的 KV-store 框架，让你在痛苦的 debug 中体会并行与分布式带来的随机性和复杂性。
 
 ### 系统安全
 
@@ -253,7 +263,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### 理论课程
 
-[UCB CS161: Computer Security](系统安全/CS161.md) 是伯克利的系统安全课程，会涵盖栈攻击、密码学、网站安全、网络安全等等内容。
+[UCB CS161: Computer Security](系统安全/CS161.md) 是伯克利的系统安全课程，会涵盖栈攻击、密码学、网站安全、网络安全等等内容。若希望在细分方向深入，Web 攻防推荐 [Stanford CS253: Web Security](系统安全/CS253.md)，现代应用密码学（含零知识证明与后量子密码）推荐 [MIT 6.5610: Applied Cryptography](系统安全/MIT6.5610.md)，实战靶场体系还可跟进 ASU pwn.college（[CSE365](系统安全/CSE365.md) / [CSE466](系统安全/CSE466.md)）。
 
 [SU SEED Labs](系统安全/SEEDLabs.md) 是雪城大学的网安课程，由 NSF 提供130万美元的资金支持，为网安教育开发了动手实践性的实验练习（称为 SEED Lab）。课程理论教学和动手实践并重，包含详细的开源讲义、视频教程、教科书（被印刷为多种语言）、开箱即用的基于虚拟机和 docker 的攻防环境等。目前全球有1050家研究机构在使用该项目。涵盖计算机和信息安全领域的广泛主题，包括软件安全、网络安全、Web 安全、操作系统安全和移动应用安全。
 
@@ -281,6 +291,8 @@ CMU 的著名数据库神课 [CMU 15-445: Introduction to Database System](数�
 
 Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB CS186: Introduction to Database System](数据库系统/CS186.md) 会让你用 Java 语言实现一个支持 SQL 并发查询、B+ 树索引和故障恢复的关系型数据库。
 
+完成基础数据库内核学习后，如果想深入现代 OLAP 分析型数据库、向量化执行引擎与云原生数据架构（如 DuckDB、Snowflake、Photon），可以进一步攻读进阶课程 [CMU 15-721: Advanced Database Systems](数据库系统/15721.md)。
+
 ### 编译原理
 
 > 没有什么能比自己写个编译器更能加深对编译器的理解了。
@@ -289,7 +301,7 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 ### Web 开发
 
-前后端开发很少在计算机的培养方案里被重视，但其实掌握这项技能还是好处多多的，例如搭建自己的个人主页，抑或是给自己的课程项目做一个精彩的展示网页。如果你只是想两周速成，那么推荐 [MIT web development course](Web开发/mitweb.md)。如果想系统学习，推荐 [Stanford CS142: Web Applications](Web开发/CS142.md)。
+前后端开发很少在计算机的培养方案里被重视，但其实掌握这项技能还是好处多多的，例如搭建自己的个人主页，抑或是给自己的课程项目做一个精彩的展示网页。如果你只是想两周速成，那么推荐 [MIT web development course](Web开发/mitweb.md)。如果想系统学习现代全栈开发，首推持续更新的赫尔辛基大学神课 [Full Stack open](Web开发/fullstackopen.md)（含官方中文版，覆盖 React、Node、TypeScript、GraphQL、Docker 与 CI/CD），也可结合 [CS571 Building UI](Web开发/CS571.md) 深入前端交互或参考经典的 [Stanford CS142](Web开发/CS142.md)。
 
 ### 计算机图形学
 
@@ -298,11 +310,12 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 - [Stanford CS148](计算机图形学/CS148.md)
 - [Games101](计算机图形学/GAMES101.md)
 - [Games103](计算机图形学/GAMES103.md)
+- [Games104（现代游戏引擎）](计算机图形学/GAMES104.md)
 - [Games202](计算机图形学/GAMES202.md)
 
 ### 数据科学
 
-其实数据科学和机器学习与深度学习有着很紧密的联系，但可能更侧重于实践。Berkeley 的 [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) 通过丰富的编程练习让你在实践中掌握各类数据分析工具和算法，并带领你体验从海量的数据集中提取出想要的结果，并对未来的数据或用户的行为做出相应的预测。但这只是一门基础课，如果想学习工业级别的数据挖掘与分析技术，可以尝试 Stanford 的大数据挖掘课程 [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/)。
+其实数据科学和机器学习与深度学习有着很紧密的联系，但可能更侧重于实践。Berkeley 的 [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) 通过丰富的编程练习让你在实践中掌握各类数据分析工具和算法，并带领你体验从海量的数据集中提取出想要的结果，并对未来的数据或用户的行为做出相应的预测。进阶阶段强烈推荐其姊妹课 [UCB Data 101: Data Engineering](数据科学/Data101.md) 系统掌握大规模数据工程、现代数据仓库与管道设计；如果想学习工业级别的数据挖掘与分析技术，还可以尝试 Stanford 的大数据挖掘课程 [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/)。
 
 ### 人工智能
 
@@ -343,22 +356,34 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 [Stanford CS224n: Natural Language Processing](深度学习/CS224n.md)
 
-#### 图神经网络
+#### 图神经网络与多模态
 
 [Stanford CS224w: Machine Learning with Graphs](深度学习/CS224w.md)
+
+[CMU 11-777: Multimodal Machine Learning](深度学习/CMU11-777.md)
 
 #### 强化学习
 
 [UCB CS285: Deep Reinforcement Learning](深度学习/CS285.md)
 
+[Stanford CS224R: Deep Reinforcement Learning](深度学习/CS224R.md)（2025–2026 新版深度覆盖 LLM RL 后训练与机器人 VLA，强推）
 
-### 深度学习系统
 
-随着深度学习模型的重要性和资源需求越来越大，针对其训练和推理相关的底层系统优化也越发重要。如果想入门这个领域，推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)，内容覆盖了深度学习系统“全栈”的知识体系。从现代深度学习系统框架的顶层设计，到自微分算法的原理和实现，再到底层硬件加速和实际生产部署。为了更好地掌握理论知识，学生将会在课程作业中从头开始设计和实现一个完整的深度学习库 Needle，使其能对计算图进行自动微分，能在 GPU 上实现硬件加速，并且支持各类损失函数、数据加载器和优化器。在此基础上，学生将实现几类常见的神经网络，包括 CNN，RNN，LSTM，Transformer 等等。有一定基础后，还可以学习 [Song Han](https://hanlab.mit.edu/songhan) 老师开设的 [MIT6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md) 课程，了解让神经网络轻量化的各种关键技术，例如剪枝、量化、蒸馏、网络架构搜索等等。此外，课程中还会涉及很多更前沿的深度学习模型例如大语言模型相关的系统优化。
+### 机器学习与深度学习系统
 
-### 深度生成模型
+随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
 
-随着大语言模型的爆火，了解其背后的原理才能紧跟时代潮流。可以参考笔者推荐的[学习路线](./深度生成模型/roadmap.md)进行学习。
+### 深度生成模型与大语言模型
+
+随着大语言模型、推理模型（Reasoning Models）与 AI Agents 成为计算机时代的核心主线，强烈建议参考本书全面更新的[深度生成模型与大语言模型学习路线](./深度生成模型/roadmap.md)，系统攻克从零手写大模型（[Stanford CS336](./深度生成模型/大语言模型/CS336.md)）、[UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md)、[Hugging Face 实战课程矩阵](./深度生成模型/大语言模型/HF-Courses.md)、AI 安全与机械可解释性（[ARENA](./深度生成模型/大语言模型/ARENA.md)）以及扩散/流模型（[MIT 6.S184](./深度生成模型/MIT6.S184.md)、[MIT 6.S978](./深度生成模型/MIT6.S978.md)、[Stanford CS236](./深度生成模型/CS236.md)）。
+
+### 机器人与具身智能
+
+具身智能（Embodied AI）正在成为连接人工智能与物理世界的下一个主战场。如果你希望切入机器人感知、控制与决策方向，建议按以下路线组合学习：
+
+- **三维感知与空间智能**：[CMU 16-825: Learning for 3D Vision](机器人与具身智能/CMU16-825.md)（掌握 NeRF、3D Gaussian Splatting 与可微渲染）
+- **机器人操作与物理控制**：[MIT 6.4210 & 6.8210: Robotic Manipulation & Underactuated Robotics](机器人与具身智能/MIT-Robotics.md)（Russ Tedrake 开源交互式教材与 Drake 仿真）
+- **决策与策略学习**：[Stanford CS224R: Deep Reinforcement Learning](深度学习/CS224R.md)（覆盖模仿学习、Offline RL 与机器人 VLA 策略）
 
 
 
@@ -372,4 +397,4 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 - [MIT CS Course List](http://student.mit.edu/catalog/m6a.html): 麻省理工学院的 CS 课程列表。
 - [UC Berkeley EECS Course Map](https://hkn.eecs.berkeley.edu/courseguides): UC Berkeley 的 EECS 培养方案，以课程地图的方式将各门课程的类别和先修关系一目了然地呈现，其中绝大多数课程本书中均有收录。
 - [UC Berkeley CS Course List](https://www2.eecs.berkeley.edu/Courses/CS/): UC Berkeley 的 CS 课程列表。
-- [Stanford CS Course List](https://blog.csdn.net/qq_41220023/article/details/81976967): 斯坦福的 CS 课程列表。
+- [Stanford CS Course List](https://explorecourses.stanford.edu/): 斯坦福大学官方课程目录（检索 CS 编号即可）。

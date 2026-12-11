@@ -1,25 +1,30 @@
-# 国立台湾大学：李宏毅机器学习
+# 国立台湾大学：李宏毅机器学习 / 生成式 AI 导论
 
 ## 课程简介
 
-- 所属大学：國立台灣大學
+- 所属大学：国立台湾大学（NTU）
 - 先修要求：熟练掌握 Python
 - 编程语言：Python
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：80 小时
+- 最新核验年份：2026
+- 课程状态：持续更新（2025–2026 已全面重构至生成式 AI 与 Agent 体系）
 
-李宏毅老师是国立台湾大学的教授，其风趣幽默的授课风格深受大家喜爱，并且尤其喜欢在 PPT 中插入宝可梦等动漫元素，是个非常可爱的老师。
+李宏毅老师是国立台湾大学的教授，以风趣幽默、直击本质的授课风格深受中文社区喜爱（PPT 里经常出现宝可梦等动漫元素），堪称中文世界 AI 教学的标杆。
 
-这门课挂着机器学习的牌子，但其课程内容之广实在令人咋舌，其作业一共包含 15 个 lab，分别是 Regression、Classification、CNN、Self-Attention、Transformer、GAN、BERT、Anomaly Detection、Explainable AI、Attack、Adaptation、
-RL、Compression、Life-Long Learning 以及 Meta Learning。可谓是包罗万象，能让学生对于深度学习的绝大多数领域都有一定了解，从而可以进一步选择想要深入的方向进行学习。
+需要注意的是，**本课程在 2023 年之前与 2025–2026 年之间经历了根本性改版**，建议按学习目标分开选择：
 
-大家也大可不必担心作业的难度，因为所有作业都会提供助教的示例代码，帮你完成数据处理、模型搭建等，你只需要在其基础上进行适量的修改即可。这也是一个学习别人优质代码的极好机会，大家需要水课程大作业的话，这里也是一个不错的资料来源。
+- **经典深度学习基础版（Spring 2023 及以前）**：挂着“机器学习”之名，实际覆盖了深度学习绝大多数核心方向，包含 Regression、Classification、CNN、Self-Attention、Transformer、GAN、BERT、Anomaly Detection、Explainable AI、Attack、Adaptation、RL、Compression、Life-Long Learning 与 Meta Learning 等丰富主题与 Colab 作业（附带助教脚手架代码，上手友好）。非常适合作为深度学习全景入门。
+- **生成式 AI 与大模型前沿版（Spring 2025 / Fall 2025 / Spring 2026）**：课程已全面转向 **大语言模型与生成式 AI 时代**，核心内容深度覆盖 **AI Agent（智能体）、上下文工程（Context Engineering）、RAG、解剖 LLM 内部运作机制（含 Transformer 替代架构）、推理能力来源与强化学习后训练、模型自我提升（Self-Improving）以及 FlashAttention / KV Cache 推理加速** 等前沿专题。
 
-2025年版课程的课程内容发生改革，更加侧重于RAG、AI Agent、LLM种种更fasion的内容；与2023版及之前版本差异极大
+如果你想系统打牢传统深度学习基础，建议先看 2023 版；如果你想紧跟 2025–2026 年的大模型、推理与 Agent 前沿，强烈建议直接跟进 2025–2026 最新版。
 
 ## 课程资源
 
-- 课程网站：[Spring2023](https://speech.ee.ntu.edu.tw/~hylee/ml/2023-spring.php), [Spring2025](https://speech.ee.ntu.edu.tw/~hylee/ml/2025-spring.php)
-- 课程视频：[Spring2023](https://speech.ee.ntu.edu.tw/~hylee/ml/2023-spring.php), [Spring2025](https://speech.ee.ntu.edu.tw/~hylee/ml/2025-spring.php)，每节课的链接参见课程网站
-- 课程教材：无
-- 课程作业：[Spring2023](https://speech.ee.ntu.edu.tw/~hylee/ml/2023-spring.php) (5 个 lab，几乎覆盖了主流深度学习的所有领域；部分作业colab上可能无法打开，这时候可以参考弘毅老师的github), [Spring2025](https://speech.ee.ntu.edu.tw/~hylee/ml/2025-spring.php) (主要关注 AI Agent 等 LLM 相关领域)
+- 课程网站：
+  - [Spring 2023（经典深度学习全景）](https://speech.ee.ntu.edu.tw/~hylee/ml/2023-spring.php)
+  - [Spring 2025（生成式 AI / LLM / Agent）](https://speech.ee.ntu.edu.tw/~hylee/ml/2025-spring.php)
+  - [李宏毅教授课程主页（获取 2025 Fall / 2026 Spring 最新课程）](https://speech.ee.ntu.edu.tw/~hylee/index.php)
+- 课程视频：YouTube 官方频道（Hung-yi Lee）与 B 站同步更新，每节课链接见对应学期课程网站
+- 课程教材：无（课程 Slides 极详尽）
+- 课程作业：各学期课程网站提供 Colab 编程作业（2023 版侧重全方向深度学习基础实验；2025–2026 版侧重 LLM、RAG、AI Agent 与微调实战）

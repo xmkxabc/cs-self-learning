@@ -1,19 +1,22 @@
-# University of Helsinki: Full Stack open 2022
+# University of Helsinki: Full Stack open
 
 ## Descriptions
 
 - Offered by: University of Helsinki
-- Prerequisites: Good programming skills, basic knowledge of web programming and databases, and have mastery of the Git version management system.
-- Programming Languages: JavaScript/HTML/CSS/NoSQL/SQL
+- Prerequisites: Good programming skills, basic knowledge of web programming and databases, and familiarity with Git.
+- Programming Languages: JavaScript / TypeScript / HTML / CSS / SQL / NoSQL
 - Difficulty: 🌟🌟
-- Class Hour: Varying according to the learner
+- Class Hour: Varying according to the learner (approx. 80–120 hours)
+- Last Verified: 2026
+- Status: Actively Updated
 
-This course serves as an introduction to modern web application development with JavaScript. The main focus is on building single page applications with ReactJS that use REST APIs built with Node.js. The course also contains a section on GraphQL, a modern alternative to REST APIs.
+This actively maintained open course from the University of Helsinki serves as a comprehensive introduction to modern full-stack web development. The core curriculum focuses on building single-page applications with React and REST APIs with Node.js, while continuously updating to cover TypeScript, GraphQL, automated testing, state management, CI/CD, Docker containers, relational databases (PostgreSQL), MongoDB, and React Native.
 
-The course covers testing, configuration and environment management, and the use of MongoDB for storing the application’s data.
+With detailed step-by-step exercises and multi-language translations, it remains one of the best free resources for self-learning modern web engineering.
 
 ## Resources
+
 - Course Website: <https://fullstackopen.com/en/>
-- Assignments: refer to the course website
+- Assignments: Refer to the course website
 - Course group on Discord: <https://study.cs.helsinki.fi/discord/join/fullstack/>
 - Course group on Telegram: <https://t.me/fullstackcourse/>

@@ -1,33 +1,43 @@
-# 深度生成模型学习路线
+# 深度生成模型与大语言模型学习路线
 
-近几年大语言模型成为大热的方向，也和笔者博士期间的课题非常相关。这篇路线图旨在分享笔者在熟悉和深入深度生成模型这一领域过程中学习和参考的各类课程资料，方便相关领域的从业者或者对生成模型的底层原理感兴趣的朋友共同学习。由于笔者科研之余时间有限，很多课程的实验并未完成，等后续有时间完成之后会在该目录下一一添加。
+近几年大语言模型（LLM）、推理模型（Reasoning Models）、AI Agents 与多模态生成技术演进迅猛，已成为当代 CS 与 AI 研究的核心主线。这篇路线图旨在梳理该领域的完整知识脉络与顶级开源课程，方便希望吃透底层原理的同学系统规划学习路径。
 
-其实，大语言模型只是深度生成模型的一个分支，而其他生成模型例如 VAE，GAN，Diffusion Model，Flow 等等，都还在“生成”这一领域占有重要地位，所谓的 AIGC，就是泛指这一类技术。
-推荐学习下列课程：
+## 一、深度生成模型（Diffusion / Flow / VAE / GAN）
 
-- [MIT 6.S184: Generative AI with Stochastic Differential Equations](./MIT6.S184.md): MIT IAP 小学期的 GenAI 入门课程，主要通过微分方程的视角讲解了 Flow Matching 和 Diffusion Model 背后的数学原理，并且配有简单的小实验让学生在实践中理解，适合对底层数学原理感兴趣的同学入门。
+大语言模型只是深度生成模型的一个分支，而扩散模型（Diffusion）、流匹配（Flow Matching）、VAE、GAN 等在图像、视频、3D 乃至科学计算生成中同样占据核心地位。推荐按以下梯队学习：
 
-- [MIT 6.S978: Deep Generative Models](https://mit-6s978.github.io/schedule.html): MIT 新晋明星教授何恺明亲授，涵盖了各种生成模型的基础理论和相关前沿论文，几次作业都有丰富的脚手架代码，难度不高但能加深理解，能对这个领域有个快速全貌了解。
+- **[MIT 6.S184: Generative AI with Stochastic Differential Equations](./MIT6.S184.md)**：MIT IAP 热门硬核入门课，从常微分/随机微分方程（ODE/SDE）视角严谨推导 Flow Matching 与 Diffusion Model 的数学原理，并配有轻量实验与开源 arXiv 讲义。
+- **[MIT 6.S978: Deep Generative Models](./MIT6.S978.md)**：MIT 教授何恺明亲授，涵盖主流生成模型基础理论与视觉/视频/3D 前沿论文，作业脚手架优雅清晰，能快速建立高质量全局视野。
+- **[Stanford CS236: Deep Generative Models](./CS236.md)**：Stefano Ermon 教授经典名课，从最大似然与概率图视角统一推导 Autoregressive、VAE、Normalizing Flow、GAN、EBM、Score-based 与 Diffusion 模型，数学体系极为严谨。
+- **[UCB CS294-158-SP24: Deep Unsupervised Learning](https://sites.google.com/view/berkeley-cs294-158-sp24/home)**：Pieter Abbeel 主讲，作业只提供测试脚本、要求自主编写架构与训练代码，适合磨炼扎实的模型训练细节。
+- **[CMU 10-423: Generative AI](https://www.cs.cmu.edu/~mgormley/courses/10423/schedule.html)**：兼具生成模型与大语言模型视角，课程作业设计有趣，适合作为补充练手。
 
-- [Stanford CS236: Deep Generative Models](https://deepgenerativemodels.github.io/): Stanford 的经典生成模型课程，由 Stefano Ermon 主讲，从 Autoregressive Model 和 Maximum Likelihood 出发，系统覆盖 VAE、Normalizing Flow、GAN、EBM、Score-based Model 和 Diffusion Model 等主流生成模型。相比 MIT 6.S184，这门课更偏概率建模视角，ELBO、Change of Variables、Score Matching 等常见概念都会从头推导，数学不少但循序渐进。如果你不满足于“会调 Diffusion”，而是想真正理解各种生成模型为什么这样设计，非常推荐把这门课作为主线系统学习。
+## 二、大语言模型（从零构建、系统优化、Agents 与对齐安全）
 
-- [UCB CS294-158-SP24: Deep Unsupervised Learning](https://sites.google.com/view/berkeley-cs294-158-sp24/home): 强化学习领域的顶级巨佬 Pieter Abbeel 主讲，相比 MIT 的课程内容更加丰富全面，并且有配套课程视频和 Slides。此外课后作业只有测试代码，需要学生自主编写模型架构定义和训练代码，虽然硬核但很适合有志于炼丹的同学练手。众所周知，深度学习理论实践中存在着很多经验技巧，魔鬼往往存在于细节里。没有什么比自己上手训一个模型更能掌握这些细节了。
+随着 Scaling Laws、后训练强化学习（RL for Reasoning）以及 Agentic AI 的全面爆发，建议按照“**从零原理 → 底层系统 → 后训练/Agents → 对齐与安全**”四条主线推进：
 
-- [CMU 10423: Generative AI](https://www.cs.cmu.edu/~mgormley/courses/10423/schedule.html): CMU 的 GenAI 课程，相比前两门课更侧重于大语言模型一些，其他内容和前两门课重合较多。不过课程作业都挺有意思，推荐闲暇时间练练手。
+### 1. 从零构建与核心原理
+- **[Stanford CS336: Language Modeling from Scratch](./大语言模型/CS336.md)**（⭐ 强烈推荐）：大模型时代的“CSAPP + xv6”。带你亲手实现 BPE Tokenizer、Transformer、Triton 算子、分布式训练、Scaling Laws、数据清洗与后训练对齐，单次作业 Handout 达四五十页，含金量拉满。
+- **Andrej Karpathy LLM 系列**：在 [Neural Networks: Zero to Hero](../人工智能/Neural%20Networks：Zero%20to%20Hero.md) 基础上，强烈建议补充观看其 2025 年发布的 3.5 小时全景长课 *Deep Dive into LLMs like ChatGPT*，以及 2025 年底开源的极客代码库 **`nanochat`**（约 8000 行代码实现百美元端到端手搓 ChatGPT，覆盖 Rust Tokenizer、Pre-training、SFT、GRPO 与 Web UI）。
+- **[CMU 11-667: Large Language Models: Methods and Applications](./大语言模型/CMU11-667.md)** 与 **[CMU 11-711: Advanced NLP](./大语言模型/CMU11-711.md)**：侧重上层算法、评测与研究前沿综述，每讲均配有海量最新论文阅读单。
 
+### 2. 大模型底层系统与推理优化
+- **[CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md)**：深度打通 PyTorch 模型到 CUDA/Triton 底层 Kernel、FlashAttention、图级编译优化、自动并行化、PagedAttention/RadixAttention 与 MoE 系统优化。
+- **[CMU 11-868: Large Language Model Systems](./大语言模型/CMU11-868.md)**：涵盖 GPU 加速、分布式训练与推理（含 PD 分离等前沿架构），作业带你从迷你 PyTorch 起步搭建大模型系统级优化。
+- 也可配合 [机器学习系统](../机器学习系统/CS249r.md) 板块的 **Harvard CS249r (MLSysBook)**、[Stanford CS229S](../机器学习系统/CS229S.md)、[GPU MODE (CUDA/Triton)](../机器学习系统/GPU-MODE.md) 与 **MIT 6.5940 (EfficientML)** 形成完整 AI Infra 知识网。
 
-OpenAI 的 GPT 系列让大语言模型在 Scaling Law 的指引下展现出惊人的效果，在数学和代码领域取得了很大进展。如果你主要关注大语言模型这个方向，那么推荐如下课程：
+### 3. 后训练强化学习、AI Agents 与工业界实战
+- **[UC Berkeley CS194/294: LLM Agents & Agentic AI MOOC](./大语言模型/UCB-Agentic-AI.md)**（⭐ 强烈推荐）：Dawn Song 领衔的全球公开课系列，覆盖推理时计算（Inference-time Compute）、Search & Planning、Tool Use、多智能体基础设施与 Agent 安全。
+- **[Stanford CS329A: Self-Improving AI Agents](./大语言模型/CS329A.md)** 与 **[Stanford CS329H: ML from Human Preferences](./大语言模型/CS329H.md)**：分别聚焦智能体自进化/验证器/推理时计算以及 RLHF/DPO 人类偏好对齐的数学理论。
+- **[Stanford CS224R: Deep Reinforcement Learning](../深度学习/CS224R.md)**：2025–2026 新版专门包含面向大模型的 RL 后训练（手写 SFT、DPO 与在线策略梯度算法），是理解 Reasoning Model 后训练的绝佳课程。
+- **[Hugging Face 开源实战课程矩阵（Agents / MCP / Reasoning / Smol）](./大语言模型/HF-Courses.md)**：极低算力门槛，动手覆盖 `smolagents`/LangGraph、MCP 协议、GRPO 推理微调与小模型端到端对齐。
+- 对多模态融合与跨模态推理感兴趣的同学，推荐衔接 **[CMU 11-777: Multimodal Machine Learning](../深度学习/CMU11-777.md)**。
 
-- [Stanford CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/spring2025/index.html): 正如课程标题写的，在这门课程中你将从头编写大语言模型的所有核心组件，例如 Tokenizer，模型架构，训练优化器，底层算子，训练数据清洗，后训练算法等等。每次作业的 handout 都有四五十页 pdf，相当硬核。如果你想充分吃透大语言模型的所有底层细节，那么非常推荐学习这门课程。
+### 4. AI 安全与机械可解释性
+- **[ARENA: AI Safety & Mechanistic Interpretability](./大语言模型/ARENA.md)**：全球口碑最高的 AI 安全与可解释性开源编程实战课，手把手用 `TransformerLens`、SAE 解剖 Transformer 内部回路并实践 RLHF 与 LLM 评测。
 
-- [CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md) / [EN](./大语言模型/CMU15-779.en.md): 偏系统与性能优化视角，重点讲清“高层模型如何分解成 kernel 并在异构加速器与分布式环境中高效执行”，覆盖 CUDA、ML 编译、图级优化、自动并行化、LLM Serving 与推理加速等内容，并配套按周论文阅读与期末系统项目。
+## 三、延伸开源资料
 
-- [CMU 11868: Large Language Model Systems](https://llmsystem.github.io/llmsystem2025spring/): CMU 的大语言模型系统课程，侧重底层系统优化，例如 GPU 加速，分布式训练和推理，以及各种前沿技术。非常适合从事系统领域的同学对这个方向有个全貌性的了解。课表里还包含了一篇我发表的 PD 分离相关的文章，因此私心推荐一下。课程作业的话会让你先实现一个迷你 Pytorch，然后在上面实现各种大语言模型的系统级优化。
-
-- [CMU 11667: Large Language Models: Methods and Applications](https://cmu-llms.org/) 和 [CMU 11711: Advanced NLP](https://www.phontron.com/class/anlp-fall2024/): 和前两门课相比，这两门课更偏重上层算法和应用，而且每节课都列举了很多相关阅读材料，适合对大语言模型发展前沿的各个方向都有个粗糙的认识，如果对某个子领域感兴趣的话再寻着参考资料深入学习。
-
-除了课程以外，还有很多不错的资料作为参考：
-
-- [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM): 大语言模型相关资料汇总
-- [LLMSys-PaperList](https://github.com/AmberLJC/LLMSys-PaperList): 大语言模型系统相关论文汇总
-- [MLsys-Guide](https://github.com/PKU-DAIR/Starter-Guide/blob/main/docs/systems/Readme.md): 深度学习系统入门指南
+- [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM)：大语言模型相关资料汇总
+- [LLMSys-PaperList](https://github.com/AmberLJC/LLMSys-PaperList)：大语言模型系统相关论文汇总
+- [MLsys-Guide](https://github.com/PKU-DAIR/Starter-Guide/blob/main/docs/systems/Readme.md)：深度学习系统入门指南

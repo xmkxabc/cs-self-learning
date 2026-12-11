@@ -7,6 +7,8 @@
 - Programming Languages: Python
 - Difficulty: 🌟🌟🌟🌟
 - Class Hour: 50h
+- Last Verified: 2026
+- Status: Actively Updated (Continuously updated across 2025–2026 for LLM serving, reasoning, and video/multimodal efficiency)
 
 This course, taught by MIT Professor [Song Han](https://hanlab.mit.edu/songhan), focuses on efficient machine learning techniques. Students are expected to have a pre-requisite of deep learning basics.
 
@@ -17,7 +19,7 @@ The course materials and resources are available on the course website. Official
 
 ## Course Resources
 
-- Course Website: [2024fall](https://hanlab.mit.edu/courses/2024-fall-65940), [2023fall](https://hanlab.mit.edu/courses/2023-fall-65940)
+- Course Website: [2024 Fall](https://hanlab.mit.edu/courses/2024-fall-65940), [2023 Fall](https://hanlab.mit.edu/courses/2023-fall-65940) (see [Prof. Song Han's homepage](https://hanlab.mit.edu/songhan) for the latest annual fall offering)
 - Recordings: [2024fall](https://www.youtube.com/playlist?list=PL80kAHvQbh-qGtNc54A6KW4i4bkTPjiRF), [2023fall](https://www.youtube.com/playlist?list=PL80kAHvQbh-pT4lCkDT53zT8DKmhE0idB)
 - Textbooks: None
 - Assignments: Five labs in total

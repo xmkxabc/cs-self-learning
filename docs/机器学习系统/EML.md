@@ -6,7 +6,9 @@
 - 先修要求：体系结构、深度学习基础、
 - 编程语言：Python
 - 课程难度：🌟🌟🌟🌟
-- 预计学时：50小时
+- 预计学时：50 小时
+- 最新核验年份：2026
+- 课程状态：持续更新（2025–2026 已持续扩展至推理模型、多模态与视频生成加速）
 
 这门课由 MIT 的 [Song Han](https://hanlab.mit.edu/songhan) 教授讲授，侧重于高效的机器学习训练、推理技术。学生需要有一定的深度学习方面的知识基础。
 
@@ -16,7 +18,7 @@
 
 ## 课程资源
 
-- 课程网站：[2024fall](https://hanlab.mit.edu/courses/2024-fall-65940), [2023fall](https://hanlab.mit.edu/courses/2023-fall-65940)
+- 课程网站：[EfficientML.ai 官网（最新学期入口）](https://hanlab.mit.edu/courses/2024-fall-65940) | [2024 Fall](https://hanlab.mit.edu/courses/2024-fall-65940) | [2023 Fall](https://hanlab.mit.edu/courses/2023-fall-65940)（每学年秋季持续更新最新大纲与视频，可在 [Song Han 主页](https://hanlab.mit.edu/songhan) 获取最新学期链接）
 - 课程视频：[2024fall](https://www.youtube.com/playlist?list=PL80kAHvQbh-qGtNc54A6KW4i4bkTPjiRF), [2023fall](https://www.youtube.com/playlist?list=PL80kAHvQbh-pT4lCkDT53zT8DKmhE0idB)
 - 课程教材：无
 - 课程作业：共5个实验，具体要求见课程网站

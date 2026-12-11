@@ -4,6 +4,8 @@
 
 # **Foreword**
 
+**🎉🎉 2026 Major Refresh: Added the updated [LLMs & AI Agents Roadmap](./深度生成模型/roadmap.md), [Robotics & Embodied AI](./机器人与具身智能/MIT-Robotics.md), [AI-Era Toolchain](./必学工具/AI_Tools.md), and 27 new 2025–2026 frontier & systems courses 🎉🎉**
+
 This is a self-learning guide to computer science, and a memento of my three years of self-learning at university.
 
 It is also a gift to the young students at Peking University. It would be a great encouragement and comfort to me if this book could be of even the slightest help to you in your college life.

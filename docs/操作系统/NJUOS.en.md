@@ -20,10 +20,10 @@ Finally, I want to thank Professor Jiang again for designing and offering such a
 
 ## Course Resources
 
-- Course Website: <https://jyywiki.cn/OS/2022/index.html>
-- Course Videos: <https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498>
+- Course Website: [Yanyan's Wiki (for latest 2025 / 2026 Spring offerings)](https://jyywiki.cn/) | [2022 Classic Archive](https://jyywiki.cn/OS/2022/index.html)
+- Course Videos: [Official Bilibili Channel](https://space.bilibili.com/202224425) | [2022 Playlist](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498)
 - Course Textbook: <http://pages.cs.wisc.edu/~remzi/OSTEP/>
-- Course Assignments: <https://jyywiki.cn/OS/2022/index.html>
+- Course Assignments: Refer to the corresponding semester page on `jyywiki.cn`
 
 ## Resource Summary
 

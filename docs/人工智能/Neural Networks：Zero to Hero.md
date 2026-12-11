@@ -16,9 +16,17 @@ Andrej Karpathy 是一位知名的人工智能研究员和教育者，在深度�
 
 Karpathy 拥有 **斯坦福大学博士学位**，师从 **Fei-Fei Li（李飞飞）**，主要研究卷积神经网络和循环神经网络及其在计算机视觉和自然语言处理中的应用。他曾与 **Daphne Koller、Andrew Ng（吴恩达）、Sebastian Thrun 和 Vladlen Koltun** 等知名研究员合作。此外，他还在斯坦福大学教授了首个深度学习课程 **CS 231n: 卷积神经网络与视觉识别**，该课程逐渐发展为斯坦福大学规模最大的课程之一。  
 
+## 2025–2026 延伸更新（大模型全景与 `nanochat`）
+
+在完成 *Zero to Hero* 核心系列后，强烈推荐跟进 Andrej Karpathy 在 2025 年推出的两项重量级开源学习资源：
+
+1. **《Deep Dive into LLMs like ChatGPT》**（2025，约 3.5 小时 YouTube 长视频）：公认最通俗、最透彻的现代大语言模型全景剖析，从 Pre-training（基座模型）一路讲到 SFT 后训练与面向推理模型（如 DeepSeek-R1、o 系列）的强化学习；
+2. **`nanochat`**（2025 年 10 月开源）：约 8,000 行极度清晰可改写的端到端代码库，完整贯穿 Rust Tokenizer、Pre-training、SFT、强化学习（GRPO）与 Web UI 推理服务，在租用云端 GPU 上约百美元级预算即可从零训练出一个可对话的迷你 ChatGPT，是深入理解 [Stanford CS336](../深度生成模型/大语言模型/CS336.md) 的绝佳实战伴侣。
+
 ## 课程资源  
 
-- **课程视频：** [YouTube 播放列表](https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)  
+- **课程视频：** [Zero to Hero YouTube 播放列表](https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ)  
+- **延伸项目（nanochat）：** <https://github.com/karpathy/nanochat>
 - **作业：** 课程中提供的代码实践和项目练习  
 
 更多信息请访问 YouTube 观看完整课程视频。  
