@@ -1,87 +1,48 @@
 <figure markdown>
-  ![Image title](./images/title.png){ width="600" }
+  ![CS Self-Learning Guide](./images/title.png){ width="600" }
 </figure>
 
-# **Foreword**
+# CS Self-Learning Guide (2026 Independent Edition)
 
-**🎉🎉 [Release v2.0.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.0.0): 2026 Major Refresh — Added the updated [LLMs & AI Agents Roadmap](./深度生成模型/roadmap.md), [Robotics & Embodied AI](./机器人与具身智能/MIT-Robotics.md), [AI-Era Toolchain](./必学工具/AI_Tools.md), 27 new 2025–2026 frontier & systems courses, and 100% bilingual coverage 🎉🎉**
+**🎉🎉 [Release v2.0.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.0.0): 2026 Major Refresh — Expanded to 165 navigation entries with 100% Chinese/English bilingual coverage and 27 new 2025–2026 frontier AI, Robotics, and Systems courses 🎉🎉**
 
-This is a self-learning guide to computer science, and a memento of my three years of self-learning at university.
+Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
 
-It is also a gift to the young students at Peking University. It would be a great encouragement and comfort to me if this book could be of even the slightest help to you in your college life.
+---
 
-The book is currently organized to include the following sections (if you have other good suggestions, or would like to join the ranks of contributors, please feel free to email [zhongyinmin@pku.edu.cn](mailto:zhongyinmin@pku.edu.cn) or ask questions in the issue).
+## 🧭 Quick Start: Pick Your Track
 
-- User guide for this book: Given the numerous resources covered in this book, I have developed corresponding usage guides based on different people's free time and learning objectives.
-- A reference CS learning plan: This is a comprehensive and systematic CS self-learning plan that I have formulated based on my own self-study experience.
-- Productivity Toolkit: IDE, VPN, StackOverflow, Git, Github, Vim, Latex, GNU Make and so on.
-- Book recommendations: Those who have read the CSAPP must have realized the importance of good books. I will list links to books and resources in different areas of Computer Science that I find rewarding to read.
-- **List of high quality CS courses**: I will summarize all the high quality foreign CS courses I have taken and the community contributed into different categories and give relevant self-learning advice. Most of them will have a separate repository containing relevant resources as well as the homework/project implementations.
+| Your Goal / Stage | Recommended Entry Path |
+| --- | --- |
+| **Absolute Beginner / Undergrad** | [How To Use The Book](./使用指南.md) → [MIT Missing Semester (2026)](./编程入门/MIT-Missing-Semester.md) → [UCB CS61A](./编程入门/Python/CS61A.md) → [CS Learning Guideline](./CS学习规划.md) |
+| **Core Computer Systems Mastery** | [CMU CSAPP](./计算机系统基础/CSAPP.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [Tsinghua rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) |
+| **LLMs, Reasoning & AI Agents (2025–2026)** | [Deep Generative Models & LLM Roadmap](./深度生成模型/roadmap.md) → [Stanford CS336](./深度生成模型/大语言模型/CS336.md) → [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) → [HF Practical Courses](./深度生成模型/大语言模型/HF-Courses.md) → [ARENA AI Safety](./深度生成模型/大语言模型/ARENA.md) |
+| **AI Infrastructure, GPU & MLSys** | [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940](./机器学习系统/EML.md) |
+| **Robotics & Embodied AI** | [CMU 16-825 (3D Vision / 3DGS)](./机器人与具身智能/CMU16-825.md) → [MIT 6.4210 & 6.8210](./机器人与具身智能/MIT-Robotics.md) → [Stanford CS224R (Modern RL / VLA)](./深度学习/CS224R.md) |
+| **AI-Era Developer Workflows** | [AI-Era Toolchain](./必学工具/AI_Tools.md) → [Stanford CS146S (AI-Native SE)](./软件工程/CS146S.md) → [CMU 17-445 (AI Engineering)](./软件工程/CMU17-445.md) |
 
-## **The place where dreams start —— CS61A**
+---
 
-In my freshman year, I was a novice who knew nothing about computers. I installed a giant IDE Visual Studio and fight with OJ every day. With my high school maths background, I did pretty well in maths courses, but I felt struggled to learn courses in my major. When it came to programming, all I could do was open up that clunky IDE, create a new project that I didn't know exactly what it was for, and then `cin`, `cout`, `for` loops, and then CE, RE, WA loops. I was in a state where I was desperately trying to learn well but I didn't know how to learn. I listened carefully in class but I couldn't solve the homework problems. I spent almost all my spare time doing the homework after class, but the results were disappointing. I still retain the source code of the project for Introduction to Computing course —— a single 1200-line C++ file with no header files, no class abstraction, no unit tests, no makefile, no version control. The only good thing is that it can run, the disadvantage is the complement of "can run". For a while I wondered if I wasn't cut out for computer science, as all my childhood imaginings of geekiness had been completely ruined by my first semester's experience.
+## ✨ What's Inside
 
-It all turned around during the winter break of my freshman year, when I had a hankering to learn Python. I overheard someone recommend CS61A, a freshman introductory course at UC Berkeley on Python. I'll never forget that day, when I opened the [CS61A](https://cs61a.org/) course website. It was like Columbus discovering a new continent, and I opened the door to a new world.
+- **[How To Use The Book](./使用指南.md)**: Tailored self-study strategies plus our new **How to Self-Learn CS in the AI Era** guide;
+- **[CS Learning Guideline](./CS学习规划.md)**: End-to-end roadmap across mathematics, systems, software engineering, data, AI, and robotics;
+- **[Productivity Toolkit](./必学工具/AI_Tools.md)**: From Git, Vim, Docker, and Shell to modern **Agentic Coding, MCP, `uv`, `Ruff`, and WSL2** workflows;
+- **[Book Recommendations](./好书推荐.md)**: Classic and modern open-access textbooks (*Understanding Deep Learning*, *MLSysBook*, *OSTEP*, *DDIA*, and more);
+- **140+ Curated Open Courses**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
 
-I finished the course in 3 weeks and for the first time I felt that CS could be so fulfilling and interesting, and I was shocked that there existed such a great course in the world.
+---
 
-To avoid any suspicion of pandering to foreign courses, I will tell you about my experience of studying CS61A from the perspective of a pure student.
+## 🤝 Contributing & Feedback
 
-- ***Course website developed by course staffs***: The course website integrates all the course resources into one, with a well organised course schedule, links to all slides, recorded videos and homework, detailed and clear syllabus, list of exams and solutions from previous years. Aesthetics aside, this website is so convenient for students.
+Spotted a broken link or want to recommend a standout open course?
 
-- ***Textbook written by course instructor***: The course instructor has adapted the classic MIT textbook *Structure and Interpretation of Computer Programs* (SICP) into Python (the original textbook was based on Scheme). This is a great way to ensure that the classroom content is consistent with the textbook, while adding more details. The entire book is open source and can be read directly online.
+- Open an **[Issue](https://github.com/xmkxabc/cs-self-learning/issues)** or **[Pull Request](https://github.com/xmkxabc/cs-self-learning/pulls)** on this repository;
+- Follow `template.md` / `template.en.md` for bilingual course pages and run `python scripts/check_docs.py` before submitting.
 
-- ***Various, comprehensive and interesting homework***: There are 14 labs to reinforce the knowledge gained in class, 10 homework assignments to practice, and 4 projects each with thousands of lines of code, all with well-organized skeleton code and babysitting instructions. Unlike the old-school OJ and Word document assignments, each lab/homework/project has a detailed handout document, fully automated grading scripts, and CS61A staffs have even developed an [automated assignment submission and grading system](https://okpy.org/). Of course, one might say "How much can you learn from a project where most of code are written by your teaching assistants?" . For someone who is new to CS and even stumbling over installing Python, this well-developed skeleton code allows students to focus on reinforcing the core knowledge they've learned in class, but also gives them a sense of achievement that they already can make a little game despite of learning Python only for a month. It also gives them the opportunity to read and learn from other people's high quality code so that they can reuse it later. I think in the freshman year, this kind of skeleton code is absolutely beneficial. The only bad thing perhaps is for the instructors and teaching assistants, as developing such assignments can conceivably require a considerable time commitment.
+---
 
-- ***Weekly discussion sessions***: The teaching assistants will explain the difficult knowledge in class and add some supplementary materials which may not be covered in class. Also, there will be exercises from exams of previous years. All the exercises are written in LaTeX with solutions.
+## 🙏 Tribute & License
 
-In CS61A, You don't need any prerequisites about CS at all. You just need to pay attention, spend time and work hard. The feeling that you do not know what to do, that you are not getting anything in return for all the time you put in, is gone. It suited me so well that I fell in love with self-learning.
-
-Imagine that if someone could chew up the hard knowledge and present it to you in a vivid and straightforward way, with so many fancy and varied projects to reinforce your theoretical knowledge, you'd think they were really trying their best to make you fully grasp the course, and it was even an insult to the course builders not to learn it well.
-
-If you think I'm exaggerating, start with [CS61A](https://cs61a.org/), because it's where my dreams began.
-
-## **Why write this book?**
-
-In the 2020 Fall semester, I worked as a teaching assistant for the class "Introduction to Computer Systems" at Peking University. At that time, I had been studying totally on my own for over a year. I enjoyed this style of learning immensely. To share this joy, I have made a [CS Self-learning Materials List](https://github.com/PKUFlyingPig/Self-learning-Computer-Science) for students in my seminar. It was purely on a whim at the time, as I wouldn't dare to encourage my students to skip classes and study on their own.
-
-But after another year of maintenance, the list has become quite comprehensive, covering most of the courses in Computer Science, Artificial Intelligence and Soft Engineering, and I have built separate repositories for each course, summarising the self-learning materials that I used.
-
-In my last college year, when I opened up my curriculum book, I realized that it was already a subset of my self-learning list. By then, it was only two and a half years after I had started my self-learning journey. Then, a bold idea came to my mind: perhaps I could create a self-learning book, write down the difficulty I encountered and the interest I found during these years of self-learning, hoping to make it easy for students who may also enjoy self-learning to start their wonderful self-learning journey.
-
-If you can build up the whole CS foundation in less than three years, have relatively solid mathematical skills and coding ability, experience dozens of projects with thousands of lines of code, master at least C/C++/Java/JS/Python/Go/Rust and other mainstream programming languages, have a good understanding of algorithms, circuits, architectures, networks, operating systems, compilers, artificial intelligence, machine learning, computer vision, natural language processing, reinforcement learning, cryptography, information theory, game theory, numerical analysis, statistics, distributed systems, parallel computing, database systems, computer graphics, web development, cloud computing, supercomputing etc. I think you will be confident enough to choose the area you are interested in, and you will be quite competitive in both industry and academia.
-
-I firmly believe that if you have read to this line, you do not lack the ability and commitment to learn CS well, you just need a good teacher to teach you a good course. And I will try my best to pick such courses for you, based on my three years of experience.
-
-## **Pros**
-
-For me, the biggest advantage of self-learning is that I can adjust the pace of learning entirely according to my own progress. For difficult parts, I can watch the videos over and over again, Google it online and ask questions on StackOverflow until I have it all figured out. For those that I mastered relatively quickly, I could skip them at twice or even three times the speed.
-
-Another great thing about self-learning is that you can learn from different perspectives. I have taken core courses such as architectures, networking, operating systems, and compilers from different universities. Different instructors may have different views on the same knowledge, which will broaden your horizon.
-
-A third advantage of self-learning is that you do not need to go to the class, listening to the boring lectures.
-
-## **Cons**
-
-Of course, as a big fan of self-learning, I have to admit that it has its disadvantages.
-
-The first is the difficulty of communication. I'm actually a very keen questioner, and I like to follow up all the points I don't understand. But when you're facing a screen and you hear a teacher talking about something you don't understand, you can't go to the other end of the network and ask him or her for clarification. I try to mitigate this by thinking independently and making good use of Google, but it would be great to have a few friends to study together. You can refer to `README` for more information on participating a community group.
-
-The second thing is that these courses are basically in English. From the videos to the slides to the assignments, all in English. You may struggle at first, but I think it's a challenge that if you overcome, it will be extremely rewarding. Because at the moment, as reluctant as I am, I have to admit that in computer science, a lot of high quality documentation, forums and websites are all in English.
-
-The third, and I think the most difficult one, is self-discipline. Because have no DDL can sometimes be a really scary thing, especially when you get deeper, many foreign courses are quite difficult. You have to be self-driven enough to force yourself to settle down, read dozens of pages of Project Handout, understand thousands of lines of skeleton code and endure hours of debugging time. With no credits, no grades, no teachers, no classmates, just one belief - that you are getting better.
-
-## **Who is this book for?**
-
-As I said in the beginning, anyone who is interested in learning computer science on their own can refer to this book. If you already have some basic skills and are just interested in a particular area, you can selectively pick and choose what you are interested in to study. Of course, if you are a novice who knows nothing about computers like I did back then, and just begin your college journey, I hope this book will be your cheat sheet to get the knowledge and skills you need in the least amount of time. In a way, this book is more like a course search engine ordered according to my experience, helping you to learn high quality CS courses from the world's top universities without leaving home.
-
-Of course, as an undergraduate student who has not yet graduated, I feel that I am not in a position nor have the right to preach one way of learning. I just hope that this material will help those who are also self-motivated and persistent to gain a richer, more varied and satisfying college life.
-
-## **Special thanks**
-
-I would like to express my sincere gratitude to all the professors who have made their courses public for free. These courses are the culmination of decades of their teaching careers, and they have chosen to selflessly make such a high quality CS education available to all. Without them, my university life would not have been as fulfilling and enjoyable. Many of the professors would even reply with hundreds of words in length after I had sent them a thank you email, which really touched me beyond words. They also inspired me all the time that if decide to do something, do it with all heart and soul.
-
-## **Want to join as a contributor?**
-
-There is a limit to how much one person can do, and this book was written by me under a heavy research schedule, so there are inevitably imperfections. In addition, as I work in the area of systems, many of the courses focus on systems, and there is relatively little content related to advanced mathematics, computing theory, and advanced algorithms. If any of you would like to share your self-learning experience and resources in other areas, you can directly initiate a Pull Request in the project, or feel free to contact me by email ([zhongyinmin@pku.edu.cn](mailto:zhongyinmin@pku.edu.cn)).
+- Built upon the inspiring foundation created by `@PKUFlyingPig` in [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning). Read the preserved **[Original Foreword (2021)](./原著前言.md)** and **[Original Postscript (2021)](./后记.md)** under *Tribute to the Original* in the sidebar.
+- Documentation is licensed under the [MIT License](https://github.com/xmkxabc/cs-self-learning/blob/main/LICENSE); external course materials remain under their respective authors' licenses.

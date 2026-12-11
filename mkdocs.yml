@@ -69,7 +69,7 @@ plugins:
           build: true
           site_name: csdiy.wiki
           nav_translations:
-            前言: Foreword
+            首页: Home
             如何使用这本书: How To Use The Book
             一个仅供参考的CS学习规划: Guideline
             必学工具: Productivity Toolkit
@@ -118,7 +118,9 @@ plugins:
             "大语言模型与 AI Agents": Large Language Models & AI Agents
             机器人与具身智能: Robotics & Embodied AI
             机器学习进阶: Advanced Machine Learning
-            后记: Postscript
+            致敬原著: Tribute to the Original
+            "原著前言 (@PKUFlyingPig, 2021)": "Original Foreword (@PKUFlyingPig, 2021)"
+            "原著后记 (@PKUFlyingPig, 2021)": "Original Postscript (@PKUFlyingPig, 2021)"
   - search:
       lang:
         - zh
@@ -134,7 +136,7 @@ extra:
       link: https://github.com/xmkxabc/cs-self-learning/
 
 nav:
-  - 前言: "index.md"
+  - 首页: "index.md"
   - 如何使用这本书: "使用指南.md"
   - 一个仅供参考的CS学习规划: "CS学习规划.md"
   - 必学工具:
@@ -330,4 +332,6 @@ nav:
       - "Columbia STAT 8201: Deep Generative Models": "机器学习进阶/STAT8201.md"
       - "U Toronto STA 4273 Winter 2021: Minimizing Expectations": "机器学习进阶/STA4273.md"
       - "Stanford STATS214 / CS229M: Machine Learning Theory": "机器学习进阶/CS229M.md"
-  - 后记: "后记.md"
+  - 致敬原著:
+      - "原著前言 (@PKUFlyingPig, 2021)": "原著前言.md"
+      - "原著后记 (@PKUFlyingPig, 2021)": "后记.md"
