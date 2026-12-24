@@ -1,19 +1,20 @@
 # Practical Toolbox
 
-## Download Tools
+## Modern 2026 Research & AI Productivity Tools
 
-- [Sci-Hub](https://sci-hub.se/): A revolutionary site aiming to break knowledge barriers, greeted by the goddess Elbakyan.
-- [Library Genesis](http://libgen.is/): A website for downloading e-books.
-- [Z-library](https://z-library.rs/): An e-book download site (works better under [Tor](https://www.torproject.org/), [link](http://loginzlib2vrak5zzpcocc3ouizykn6k5qecgj2tzlnab5wcbqhembyd.onion/)).
-- [Z-ePub](https://z-epub.com/): ePub e-book download site.
-- [PDF Drive](https://www.pdfdrive.com/): A PDF e-book search engine.
-- [MagazineLib](https://magazinelib.com/): A site for downloading PDF e-magazines.
-- [BitDownloader](https://bitdownloader.io/): YouTube video downloader.
-- [qBittorrent](https://www.qbittorrent.org/download.php): A BitTorrent client.
-- [uTorrent](https://www.utorrent.com): Another BitTorrent client.
-- [National Standard Information Public Service Platform](https://std.samr.gov.cn/): Official platform for querying and downloading various standards.
-- [Standard Knowledge Service System](http://www.standards.com.cn/): Search and read the standards you need.
-- [MSDN, I Tell You](https://msdn.itellyou.cn/): A site for downloading Windows OS images and other software.
+- [AlphaXiv](https://www.alphaxiv.org/): Open collaborative discussion and annotation layer on top of arXiv—essential for reading frontier CS/AI papers alongside author commentary.
+- [DeepWiki](https://deepwiki.com/): Automatically generates interactive architecture wikis, diagrams, and conversational Q&A for public GitHub repositories (great for exploring xv6, PyTorch, or vLLM).
+- [NotebookLM](https://notebooklm.google.com/): Source-grounded AI study notebook for synthesizing dense textbooks, lecture slides, and paper collections.
+- [CyberChef](https://gchq.github.io/CyberChef/): GCHQ's open-source "Cyber Swiss Army Knife" for encoding, encryption, hashing, and binary inspection directly in the browser.
+- [Mermaid Live Editor](https://mermaid.live/): Live diagram-as-code editor for architecture diagrams, flowcharts, and sequence diagrams.
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp): Best-in-class open-source CLI tool for archiving open course lecture videos and subtitles offline.
+
+## Download & Standards Tools
+
+- [Sci-Hub](https://sci-hub.se/): Open academic paper access initiative.
+- [qBittorrent](https://www.qbittorrent.org/download.php): Free, open-source, ad-free BitTorrent client.
+- [National Standard Information Public Service Platform](https://std.samr.gov.cn/): Official platform for querying Chinese national standards.
+- [Standard Knowledge Service System](http://www.standards.com.cn/): Standards lookup and reading portal.
 
 ## Design Tools
 

@@ -4,7 +4,7 @@
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.1.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.1.0)：2026 全面扩容 —— 全站扩展至 192 个导航条目、100% 中英双语覆盖，新增「理论与形式化验证」「量子计算」「AI for Science」「LeRobot 具身实战」「Go/现代Java/Rust」等 27 项新内容 🎉🎉**
+**🎉🎉 [Release v2.2.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.2.0)：全站体验与品质升级 —— 扩展至 196 个条目（100% 双语）、新增 Mermaid 可视化路线图、代码块一键复制、月度自动死链巡检与综合项目/系统设计/HCI/语音/密码学专题 🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 

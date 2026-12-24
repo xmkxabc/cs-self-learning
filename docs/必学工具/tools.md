@@ -1,19 +1,20 @@
 # 实用工具箱
 
-## 下载工具
+## 2026 现代科研与 AI 效率神器
 
-- [Sci-Hub](https://sci-hub.se/): Elbakyan 女神向你挥手，旨在打破知识壁垒的革命性网站。
-- [Library Genesis](http://libgen.is/): 电子书下载网站。
-- [Z-library](https://z-library.rs/): 电子书下载网站（在 [Tor](https://www.torproject.org/) 下运行较佳，[链接](http://loginzlib2vrak5zzpcocc3ouizykn6k5qecgj2tzlnab5wcbqhembyd.onion/)）。
-- [Z-ePub](https://z-epub.com/): ePub 电子书下载网站。
-- [PDF Drive](https://www.pdfdrive.com/): PDF 电子书搜索引擎。
-- [MagazineLib](https://magazinelib.com/): PDF 电子杂志下载网站。
-- [BitDownloader](https://bitdownloader.io/): 油管视频下载器。
-- [qBittorrent](https://www.qbittorrent.org/download.php): BitTorrent 客户端。
-- [uTorrent](https://www.utorrent.com): BitTorrent 客户端。
+- [AlphaXiv](https://www.alphaxiv.org/)：基于 arXiv 的开放论文讨论与批注平台，AI/CS 研究者精读顶会论文与查看一线作者点评的首选。
+- [DeepWiki](https://deepwiki.com/)：为任意公开 GitHub 仓库自动生成交互式架构文档、调用关系图与对话式源码问答，速读 xv6 / PyTorch / vLLM 源码神器。
+- [NotebookLM](https://notebooklm.google.com/)：将整本教材 PDF、课程讲义与论文集转化为可溯源问答与播客摘要的研学助手。
+- [CyberChef](https://gchq.github.io/CyberChef/)：GCHQ 开源的“网络安全瑞士军刀”，浏览器端一站式完成编码转换、加解密、哈希、正则与二进制分析。
+- [Mermaid Live Editor](https://mermaid.live/)：用 Markdown 文本实时绘制流程图、架构图、时序图与甘特图。
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp)：最强大的开源命令行视频/字幕下载工具，离线保存公开课录像与双语字幕的必备利器。
+
+## 下载与标准检索工具
+
+- [Sci-Hub](https://sci-hub.se/)：Elbakyan 女神向你挥手，旨在打破知识壁垒的学术检索项目。
+- [qBittorrent](https://www.qbittorrent.org/download.php)：开源无广告 BitTorrent 客户端。
 - [全国标准信息公共服务平台](https://std.samr.gov.cn/)：各类标准查询和下载官方平台。
 - [标准知识服务系统](http://www.standards.com.cn/)：检索与阅读所需标准。
-- [MSDN,我告诉你](https://msdn.itellyou.cn/): Windows 操作系统镜像下载站，也有许多其他软件的下载。
 
 ## 设计工具
 

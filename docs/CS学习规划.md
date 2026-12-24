@@ -70,7 +70,28 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 ## 课程地图
 
-> 正如这章开头提到的，这份课程地图仅仅是一个**仅供参考**的课程规划，我作为一个临近毕业的本科生。深感自己没有权利也没有能力向别人宣扬“应该怎么学”。因此如果你觉得以下的课程分类与选择有不合理之处，我全盘接受，并深感抱歉。你可以在下一节[定制属于你的课程地图](#yourmap)
+> 正如这章开头提到的，这份课程地图仅仅是一个**仅供参考**的课程规划，你可以在文末[定制属于你的课程地图](#yourmap)。
+
+```mermaid
+flowchart TD
+    L0["起步层：开发工具与编程入门<br/>Missing Semester (2026) · AI工具链 · CS61A / CS50 · Rust/Go/Java"]
+    L1["数理与算法底座<br/>MIT 18.01/18.06/18.065 · CS109/CS70 · CS61B · MIT 6.006/6.1220"]
+    L2A["计算机核心系统<br/>CSAPP · CS61C/YSYX · MIT 6.1810/rCore · CS144 · CMU 15-445 · MIT 6.5840"]
+    L2B["编译、PL 与理论验证<br/>PKU/CS143 · Cornell 6120 · CS242/软件分析 · MIT 18.404 · Rocq / Lean 4"]
+    L2C["软件工程、安全与全栈<br/>MIT 6.1020 · CS146S · Full Stack open · CS161/CS253/6.5610 · 项目实战"]
+    L3A["现代 AI、LLM 与 Agents<br/>CS229/189 · 6.S191/11-785 · CS336 · UCB Agentic AI · ARENA"]
+    L3B["AI Infra 与高性能计算<br/>Harvard CS249r · CMU 10-414/15-779 · GPU MODE · MIT 6.1060/6.5940"]
+    L3C["具身智能、3D、SciML 与量子<br/>HF LeRobot · MIT 6.4210/6.8210 · CMU 16-825/16-745 · MIT 18.337 · 量子计算"]
+
+    L0 --> L1
+    L1 --> L2A
+    L1 --> L2B
+    L0 --> L2C
+    L1 --> L3A
+    L2A --> L3B
+    L3A --> L3B
+    L3A --> L3C
+```
 
 以下课程类别中除了含有 *基础* 和 *入门* 字眼的以外，并无明确的先后次序，大家只要满足某个课程的先修要求，完全可以根据自己的需要和喜好选择想要学习的课程。
 
@@ -90,7 +111,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 集合论、图论、概率论等等是算法推导与证明的重要工具，也是后续高阶数学课程的基础。但我觉得这类课程的讲授很容易落入理论化与形式化的窠臼，让课堂成为定理结论的堆砌，而无法使学生深刻把握理论的本质，进而造成学了就背，考了就忘的怪圈。如果能在理论教学中穿插算法运用实例，学生在拓展算法知识的同时也能窥见理论的力量和魅力。
 
-[UCB CS70 : discrete Math and probability theory](./数学进阶/CS70.md) 和 [UCB CS126 : Probability theory](./数学进阶/CS126.md) 是 UC Berkeley 的概率论课程，前者覆盖了离散数学和概率论基础，后者则涉及随机过程以及深入的理论内容。如果觉得 CS70/CS126 起步偏硬核，强烈推荐先学互动友好、紧密结合 CS 案例的 [Stanford CS109: Probability for Computer Scientists](./数学进阶/CS109.md)；想进一步把线性代数打通到 SVD、优化与深度学习，则推荐 Gilbert Strang 亲授的 18.06 续作 [MIT 18.065](./数学进阶/MIT18.065.md)。
+[UCB CS70 : discrete Math and probability theory](./数学进阶/CS70.md) 和 [UCB CS126 : Probability theory](./数学进阶/CS126.md) 是 UC Berkeley 的概率论课程，前者覆盖了离散数学和概率论基础，后者则涉及随机过程以及深入的理论内容（离散数学也可参考 Tom Leighton 教授的 [MIT 6.1200J (原 6.042J)](./数学进阶/6.042J.md)）。如果觉得 CS70/CS126 起步偏硬核，强烈推荐先学互动友好、紧密结合 CS 案例的 [Stanford CS109: Probability for Computer Scientists](./数学进阶/CS109.md)；想进一步把线性代数打通到 SVD、优化与深度学习，则推荐 Gilbert Strang 亲授的 18.06 续作 [MIT 18.065](./数学进阶/MIT18.065.md)。
 
 #### 数值分析
 
@@ -170,14 +191,16 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 - [Google: Comprehensive Rust](编程入门/Rust/Comprehensive-Rust.md)
 - [Stanford CS110L: Safety in Systems Programming](编程入门/Rust/CS110L.md)
+- [KAIST CS220: Programming Principles](编程入门/Rust/cs220.md) / [CS431: Concurrent Programming](编程入门/Rust/cs431.md)
 
 #### Go
 
 - [Go 语言实战入门 (A Tour of Go + Learn Go with Tests)](编程入门/Go/LearnGo.md)
 
-#### OCaml
+#### 函数式编程 (OCaml / Haskell)
 
 - [Cornell CS3110: OCaml Programming Correct + Efficient + Beautiful](编程入门/Functional/CS3110.md)
+- [University of Helsinki: Haskell MOOC](编程入门/Functional/Haskell-MOOC.md)
 
 ### 电子基础
 
@@ -213,7 +236,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 当然，如果你想系统性地上一门软件工程的课程，那我推荐的是伯克利的 [UCB CS169: software engineering](软件工程/CS169.md)。但需要提醒的是，和大多学校（包括贵校）的软件工程课程不同，这门课不会涉及传统的 **design and document** 模式，即强调各种类图、流程图及文档设计，而是采用近些年流行起来的小团队快速迭代 **Agile Development** 开发模式以及利用云平台的 **Software as a service** 服务模式。
 
-进入大模型与编码智能体时代后，强烈建议补充学习 [Stanford CS146S: The Modern Software Developer](软件工程/CS146S.md)（掌握 Agentic Engineering、Context Engineering 与 MCP 集成）以及 [CMU 17-445/645: ML in Production / AI Engineering](软件工程/CMU17-445.md)（掌握 AI/LLM 系统的测试评估、监控与生产治理）。
+进入大模型与编码智能体时代后，强烈建议补充学习 [Stanford CS146S: The Modern Software Developer](软件工程/CS146S.md)（掌握 Agentic Engineering、Context Engineering 与 MCP 集成）以及 [CMU 17-445/645: ML in Production / AI Engineering](软件工程/CMU17-445.md)（掌握 AI/LLM 系统的测试评估、监控与生产治理）。学完核心课准备做简历级综合项目或备战系统设计面试时，推荐查阅 [综合项目实战与系统设计](软件工程/Projects_SystemDesign.md)。
 
 ### 体系结构
 
@@ -271,7 +294,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### 理论课程
 
-[UCB CS161: Computer Security](系统安全/CS161.md) 是伯克利的系统安全课程，会涵盖栈攻击、密码学、网站安全、网络安全等等内容。若希望在细分方向深入，Web 攻防推荐 [Stanford CS253: Web Security](系统安全/CS253.md)，现代应用密码学（含零知识证明与后量子密码）推荐 [MIT 6.5610: Applied Cryptography](系统安全/MIT6.5610.md)，实战靶场体系还可跟进 ASU pwn.college（[CSE365](系统安全/CSE365.md) / [CSE466](系统安全/CSE466.md)）。
+[UCB CS161: Computer Security](系统安全/CS161.md) 是伯克利的系统安全课程，会涵盖栈攻击、密码学、网站安全、网络安全等等内容。若希望在细分方向深入，系统安全基石与前沿研究可进阶 [MIT 6.1600](系统安全/MIT6.1600.md) 与 [MIT 6.5660 (原 6.858)](系统安全/MIT6.858.md)，Web 攻防推荐 [Stanford CS253](系统安全/CS253.md)，现代应用密码学与区块链系统推荐 [MIT 6.5610](系统安全/MIT6.5610.md) 与 Dan Boneh 的 [Stanford CS251](系统安全/CS251.md)，实战靶场体系还可跟进 ASU pwn.college（[CSE365](系统安全/CSE365.md) / [CSE466](系统安全/CSE466.md)）。
 
 [SU SEED Labs](系统安全/SEEDLabs.md) 是雪城大学的网安课程，由 NSF 提供130万美元的资金支持，为网安教育开发了动手实践性的实验练习（称为 SEED Lab）。课程理论教学和动手实践并重，包含详细的开源讲义、视频教程、教科书（被印刷为多种语言）、开箱即用的基于虚拟机和 docker 的攻防环境等。目前全球有1050家研究机构在使用该项目。涵盖计算机和信息安全领域的广泛主题，包括软件安全、网络安全、Web 安全、操作系统安全和移动应用安全。
 
@@ -307,6 +330,13 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 理论学习推荐阅读大名鼎鼎的《龙书》。当然动手实践才是掌握编译原理最好的方式，推荐[北京大学编译原理实践](./编译原理/PKU-Compilers.md)课程，丰富的实验配套和循序渐进的文档带你实现一个类C语言到 RISC-V 汇编的编译器。想进一步深入现代中后端编译器优化（SSA、数据流分析、LLVM 与加速器 DSL），强推自学神课 [Cornell CS 6120: Advanced Compilers](./编译原理/CS6120.md)。
 
+### 编程语言设计与软件分析
+
+想从更深层的语义、类型系统与静态分析视角理解编程语言与代码质量，推荐：
+
+- [Stanford CS242: Programming Languages](编程语言设计与分析/CS242.md) 与 [Cambridge: Semantics of Programming Languages](编程语言设计与分析/Cambridge-Semantics.md)
+- 国内顶级开源静态分析课程：[南京大学软件分析](编程语言设计与分析/NJU-SoftwareAnalysis.md)（李樾、谭添）与 [北京大学软件分析](编程语言设计与分析/PKU-SoftwareAnalysis.md)
+
 ### 理论计算机与形式化验证
 
 如果你想探究计算的理论边界、机器验证程序正确性，或切入 2025–2026 爆火的 AI 形式化数学推理，推荐以下三门标杆资源：
@@ -315,9 +345,9 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 - [UPenn: Software Foundations (Rocq / Coq)](./理论与形式化验证/SoftwareFoundations.md)（形式化验证经典多卷交互教材）
 - [Lean 4 & Mathematics in Lean](./理论与形式化验证/Lean4.md)（现代定理证明与 AI 数学推理基础设施）
 
-### Web 与移动开发
+### Web、移动开发与人机交互
 
-前后端与客户端开发能让你快速把想法变成可交互产品。如果你只是想两周速成，推荐 [MIT web development course](Web开发/mitweb.md)；系统学习现代全栈开发首推 [Full Stack open](Web开发/fullstackopen.md)（React/Node/TS/Docker）或 Python 路线的 [Harvard CS50W](Web开发/CS50W.md)（Django/JS/SQL）；想学习现代移动端开发，强推苹果生态传奇课程 [Stanford CS193p (SwiftUI)](Web开发/CS193p.md)。
+前后端与客户端开发能让你快速把想法变成可交互产品。如果你只是想两周速成，推荐 [MIT web development course](Web开发/mitweb.md)；系统学习现代全栈开发首推 [Full Stack open](Web开发/fullstackopen.md)（React/Node/TS/Docker）或 Python 路线的 [Harvard CS50W](Web开发/CS50W.md)（Django/JS/SQL），React / React Native 进阶可看 [CS571](Web开发/CS571.md)；移动端开发强推 [Stanford CS193p (SwiftUI)](Web开发/CS193p.md)；想提升界面审美与用户体验思维，推荐人机交互名课 [Stanford CS147 & MIT 6.831](Web开发/HCI.md)。
 
 ### 计算机图形学
 
@@ -337,8 +367,7 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 ### 人工智能
 
-近十年人工智能应该算是计算机界最火爆的领域。如果你不满足于整日听各路媒体争相报道人工智能相关的进展，而想真正一探究竟，那么非常推荐学习 Harvard 神课 CS50 系列的人工智能课程 [Harvard CS50: Introduction to AI with Python](人工智能/CS50.md)。课程短小精悍，覆盖了传统人工智能领域的几大分支，并配有丰富有趣的 Python 编程练习来巩固你对人工智能算法的理解。美中不足的是这门课因为面向在线自学者的缘故内容较为精简，并且不会涉及特别深入的数学理论，如果想要系统深入地学习还需要一门本科生难度的课程，例如 Berkeley 的
- [UCB CS188: Introduction to Artificial Intelligence](人工智能/CS188.md)。这门课的 Project 复刻了经典游戏糖豆人，让你运用人工智能算法玩游戏，非常有趣。
+近十年人工智能应该算是计算机界最火爆的领域。如果你想先通过极简手写代码直观感受神经网络与 GPT 的底层原理，强烈推荐 Andrej Karpathy 的 [Neural Networks: Zero to Hero](人工智能/Neural%20Networks：Zero%20to%20Hero.md)；如果你希望系统梳理传统人工智能核心分支，推荐 [Harvard CS50: Introduction to AI with Python](人工智能/CS50.md) 与 [UCB CS188: Introduction to Artificial Intelligence](人工智能/CS188.md)。
 
 ### 机器学习
 
@@ -378,11 +407,13 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 [Stanford CS224n: Natural Language Processing](深度学习/CS224n.md)
 
-#### 图神经网络、多模态与 AI for Science
+#### 图神经网络、多模态、语音与 AI for Science
 
 [Stanford CS224w: Machine Learning with Graphs](深度学习/CS224w.md)
 
 [CMU 11-777: Multimodal Machine Learning](深度学习/CMU11-777.md)
+
+[CMU 11-751: Speech Recognition & Understanding](深度学习/CMU11-751.md)
 
 [MIT 18.337J: Scientific Machine Learning (AI for Science)](深度学习/MIT18.337.md)
 

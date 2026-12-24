@@ -1,4 +1,4 @@
-# MIT 6.858: Computer System Security
+# MIT 6.5660 (formerly 6.858): Computer System Security
 
 ## Descriptions
 

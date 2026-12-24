@@ -4,7 +4,7 @@
 
 # CS Self-Learning Guide (2026 Independent Edition)
 
-**🎉🎉 [Release v2.1.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.1.0): 2026 Major Expansion — Expanded to 192 navigation entries with 100% Chinese/English bilingual coverage, adding Theory & Formal Verification, Quantum Computing, AI for Science, LeRobot, Go/Modern Java/Rust, and more 🎉🎉**
+**🎉🎉 [Release v2.2.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.2.0): UX, Automation & Polish Edition — 196 bilingual entries, interactive Mermaid roadmaps, one-click code copy, automated monthly link checking, plus Projects/System Design, HCI, Speech AI & Blockchain Crypto 🎉🎉**
 
 Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
 

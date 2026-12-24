@@ -12,7 +12,7 @@ Chinese books indeed provide a comprehensive and systematic explanation of conce
 
 Therefore, I naturally started reading English books. The quality of English books is generally higher than that of Chinese ones. As I delved deeper into my studies, I discovered a hierarchy of information reliability: `source code` > `official documentation` > `English books` > `English blogs` > `Chinese blogs`. This led me to create an "Information Loss Chart":
 
-![](https://cdn.sspai.com/2022/10/11/bf07c1965a2e5bdf3f00644737789e2e.png)
+![](https://s2.loli.net/2024/10/18/diZGmFHz8162u4I.png)
 
 Although firsthand information is crucial, subsequent iterations (N-th hand information) are not useless. They include the author's transformation of the source knowledge — such as logical organization (flow charts, mind maps) or personal interpretations (abstractions, analogies, extensions to other knowledge points). These transformations can help us quickly grasp and consolidate core knowledge, like using guidebooks in school. Moreover, interacting with others' interpretations during learning is important, allowing us to benefit from various perspectives. Hence, it's advisable to first choose high-quality, less distorted sources of information while also considering multiple sources for a more comprehensive and accurate understanding.
 
@@ -35,15 +35,13 @@ Obsidian's plugins support PDF formats, and it naturally supports Markdown. To a
 - What formats are there?
 - How to convert them to PDF or Markdown?
 
-![](https://cdn.sspai.com/2022/10/11/3801b1c9b94286566fe677e3b12cc7b0.png)
+![](https://s2.loli.net/2024/10/18/JhDUR5tgNdO94mo.png)
 
 ### Formats
 
 File formats depend on their display platforms. Before considering formats, let's list the sources of information I usually access:
 
-![](https://cdn.sspai.com/2022/10
-
-/11/07e97f372850054958d4961a3787a93f.png)
+![](https://s2.loli.net/2024/10/18/TycU8l71s9BJSVI.png)
 
 The main categories are `articles`, `papers`, `e-books`, and `courses`, primarily including formats like `web pages`, `PDFs`, `MOBI`, `AZW`, and `AZW3`.
 
@@ -51,27 +49,27 @@ The main categories are `articles`, `papers`, `e-books`, and `courses`, primaril
 
 Online articles and courses are mostly presented as web pages. To convert web pages to Markdown, I use the clipping software "Simplified Read," which can clip articles from nearly all platforms into Markdown and import them into Obsidian.
 
-![](https://cdn.sspai.com/2022/10/11/211cffa78f20a9e7286a7419e9e0b878.png)
+![](https://s2.loli.net/2024/10/18/S5hcofUlv1x9dX3.png)
 
 For papers and e-books, if the format is already PDF, it's straightforward. Otherwise, I use Calibre for conversion:
 
-![](https://cdn.sspai.com/2022/10/11/51575f65f6f4c6edfa6c5b97fd16d625.png)
+![](https://s2.loli.net/2024/10/18/OwrYoqxCjRgFJpZ.png)
 
 Now, using Obsidian's PDF plugin and native Markdown support, I can seamlessly take notes and reference across these documents (see "Information Processing" below for details).
 
-![](https://cdn.sspai.com/2022/10/11/d64a9a2d6406d2d367dcb505ede69c83.png)
+![](https://s2.loli.net/2024/10/18/7eEWwftYC3KIjik.png)
 
 ### Managing Information Sources
 
 For file resources like PDFs, I use local or cloud storage. For web resources, I categorize and save them in browser bookmarks or clip them into Markdown notes. However, browsers don't support mobile web bookmarking. To enable cross-platform web bookmarking, I use Cubox. With a swipe on my phone, I can save interesting web pages in one place. Although the free version limits to 100 bookmarks, it's usually sufficient and prompts me to process these pages promptly.
 
-![](https://cdn.sspai.com/2022/10/11/ad7ebfcb4619f64a41d328b88e0e3a12.png)
+![](https://s2.loli.net/2024/10/18/HU4kO6ofexS2lQM.png)
 
 Moreover, many of the web pages we bookmark are not from fully-featured blog platforms like Zhihu or Juejin but personal sites without mobile apps. These can be easily overlooked in browser bookmarks, and we might miss new article notifications. Here, `RSS` comes into play.
 
 `RSS` (Rich Site Summary) is a type of web feed that allows users to access updates to online content in a standardized format. On desktops, `RSSHub Radar` helps discover and generate `RSS` feeds, which can be subscribed to using `Feedly` (both have official Chrome browser plugins).
 
-![](https://cdn.sspai.com/2022/10/11/5df6cd9d967f190df35928e781f9185f.png)
+![](https://s2.loli.net/2024/10/18/5qAKwzYEgmb821F.png)
 
 With this, the information collection process is comprehensive. But no matter how well categorized, information needs to be internalized to be useful. After collecting information, the next step is processing it — reading, understanding the semantics (especially for English sources), highlighting key sentences or paragraphs, noting queries, brainstorming related knowledge points, and writing summaries. What tools are needed for this process?
 
@@ -81,11 +79,11 @@ With this, the information collection process is comprehensive. But no matter ho
 
 For English materials, I initially used "Youdao Dictionary" for word translation, Google Translate for sentences, and "Deepl" for paragraphs. Eventually, I realized this was too slow and inefficient. Ideally, a single tool that can handle word, sentence, and paragraph translation would be optimal. After researching, I chose "Quicker" + "Saladict" for translation.
 
-![](https://cdn.sspai.com/2022/10/11/a7ebb1d3c46702b56bd6d171dfcfc075.png)
+![](https://s2.loli.net/2024/10/18/odmKinLV3hybCOa.png)
 
 This combo allows translation outside browsers and supports words, sentences, and paragraphs, offering results from multiple translation platforms. For non-urgent word lookups, the "Collins Advanced" dictionary is helpful as it explains English words in English, providing context to aid understanding.
 
-![](https://cdn.sspai.com/2022/10/11/article/827c9a8048c83e504ccb15893702bf09)
+![](https://s2.loli.net/2024/10/18/ZtG9XsoPde5HQBn.png)
 
 ### Multimedia Information
 
@@ -93,15 +91,15 @@ After processing text-based information, it's important to consider how to handl
 
 We can copy the subtitles exported by `Language Reactor` into `Obsidian` and read them as articles. Besides learning purposes, you can also use this plugin while watching YouTube videos. It displays subtitles in both English and Chinese, and you can click on unfamiliar words in the subtitles to see their definitions.
 
-![](https://cdn.sspai.com/2022/10/11/364c8e6ed263affa84d9eee61338b4af.png)
+![](https://s2.loli.net/2024/10/18/osDmqFvLtPVcidh.png)
 
 However, reading texts isn't always the most efficient way to learn about some abstract concepts. As the saying goes, "A picture is worth a thousand words." What if we could link a segment of text to corresponding images or even video operations? While browsing the `Obsidian` plugin marketplace, I discovered a plugin called `Media Extended`. This plugin allows you to add links in your notes that jump to specific times in a video, effectively connecting your notes to the video! This works well with the video subtitles mentioned earlier, where each line of subtitles corresponds to a time stamp, allowing for jumps to specific parts of the video. This means you don't have to cut specific video segments; instead, you can jump directly within the article!
 
-![](https://cdn.sspai.com/2022/10/11/17554cfdf662d5719ada453674012fdb.gif)
+![](https://s2.loli.net/2024/10/18/LPwz8AKEfxuIMYS.gif)
 
 `Obsidian` also has a powerful plugin called `Annotator`, which allows you to jump from notes to the corresponding section in a PDF.
 
-![](https://cdn.sspai.com/2022/10/11/article/b56994bf9a306830d8b0b8112677d3ec)
+![](https://s2.loli.net/2024/10/18/dokCZEzrjl7AcI9.gif)
 
 Now, with `Obsidian`'s built-in double-chain feature, we can achieve inter-note linking, and with the above plugins, we can extend these links to multimedia. This completes the process of information handling. Learning often involves both a challenging ascent and a familiar descent. So, how can we incorporate the review process into this workflow?
 
@@ -109,7 +107,7 @@ Now, with `Obsidian`'s built-in double-chain feature, we can achieve inter-note 
 
 `Obsidian` already has a plugin that connects to `Anki`, the renowned spaced repetition-based memory software. With this plugin, you can export segments of your notes to `Anki` as flashcards, each containing a link back to the original note.
 
-![](https://cdn.sspai.com/2022/10/11/1f7cebd8dd28f664d77cbf0ab228c406.gif)
+![](https://s2.loli.net/2024/10/18/ivexghT64HIYPJq.gif)
 
 ## Conclusion
 

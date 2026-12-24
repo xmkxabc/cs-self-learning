@@ -1,4 +1,4 @@
-# MIT 6.858: Computer System Security
+# MIT 6.5660 (原 6.858): Computer System Security
 
 ## 课程简介
 

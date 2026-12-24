@@ -2,6 +2,16 @@
 
 Large Language Models (LLMs), reasoning models, AI Agents, and multimodal generative models have become the defining frontier of modern CS and AI. This roadmap organizes the best open-access university and community curricula into a structured learning sequence.
 
+```mermaid
+flowchart LR
+    Base["DL & Transformer Foundations<br/>(CS224n / 6.S191 / LHY)"] --> Core["Build LLMs from Scratch<br/>(Stanford CS336 / Karpathy)"]
+    Base --> Gen["Generative Modeling Math<br/>(MIT 6.S184 / 6.S978 / CS236)"]
+    Core --> Sys["LLM Systems & Kernels<br/>(CMU 15-779 / 11-868 / GPU MODE)"]
+    Core --> Post["Post-Training, Reasoning & Agents<br/>(UCB Agentic AI / CS224R / CS329A&H / HF)"]
+    Core --> Safe["AI Safety & Interpretability<br/>(ARENA)"]
+    Gen --> Multi["Multimodal, Speech & 3D<br/>(CMU 11-777 / 11-751 / 16-825)"]
+```
+
 ## 1. Deep Generative Models (Diffusion / Flow / VAE / GAN)
 
 - **[MIT 6.S184: Generative AI with Stochastic Differential Equations](./MIT6.S184.md)**: Rigorous ODE/SDE mathematical foundations of Flow Matching and Diffusion Models with hands-on labs and an open arXiv tutorial.

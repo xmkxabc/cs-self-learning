@@ -70,7 +70,28 @@ Additionally, if you need to learn a specific concept or tool, I recommend a gre
 
 ## Course Map
 
-> As mentioned at the beginning of this chapter, this course map is merely a **reference guide** for course planning, from my perspective as an undergraduate nearing graduation. I am acutely aware that I neither have the right nor the capability to preach to others about “how one should learn”. Therefore, if you find any issues with the course categorization and selection below, I fully accept and deeply apologize for them. You can tailor your own course map in the next section [Customize Your Own Course Map](#yourmap).
+> This course map is a reference guide; feel free to tailor your own path in [Customize Your Course Map](#customize-your-course-map).
+
+```mermaid
+flowchart TD
+    L0["Onboarding: Tools & First Languages<br/>Missing Semester (2026) · AI Toolchain · CS61A / CS50 · Rust/Go/Java"]
+    L1["Math & Algorithmic Core<br/>MIT 18.01/18.06/18.065 · CS109/CS70 · CS61B · MIT 6.006/6.1220"]
+    L2A["Core Computer Systems<br/>CSAPP · CS61C/YSYX · MIT 6.1810/rCore · CS144 · CMU 15-445 · MIT 6.5840"]
+    L2B["Compilers, PL & Formal Theory<br/>CS143 · Cornell 6120 · CS242/Software Analysis · MIT 18.404 · Rocq / Lean 4"]
+    L2C["Software Eng, Security & Web<br/>MIT 6.1020 · CS146S · Full Stack open · CS161/CS253/6.5610 · Projects"]
+    L3A["Modern AI, LLMs & Agents<br/>CS229/189 · 6.S191/11-785 · CS336 · UCB Agentic AI · ARENA"]
+    L3B["AI Infra & Performance Eng<br/>Harvard CS249r · CMU 10-414/15-779 · GPU MODE · MIT 6.1060/6.5940"]
+    L3C["Robotics, 3D, SciML & Quantum<br/>HF LeRobot · MIT 6.4210/6.8210 · CMU 16-825/16-745 · MIT 18.337 · Quantum"]
+
+    L0 --> L1
+    L1 --> L2A
+    L1 --> L2B
+    L0 --> L2C
+    L1 --> L3A
+    L2A --> L3B
+    L3A --> L3B
+    L3A --> L3C
+```
 
 Apart from courses labeled as *basic* or *introductory*, there is no explicit sequence in the following categories. As long as you meet the prerequisites for a course, you are free to choose any course according to your needs and interests.
 
@@ -215,7 +236,7 @@ There is a fundamental difference between “working” code and high-quality in
 
 Of course, if you want to systematically take a software engineering course, I recommend UC Berkeley’s [UCB CS169: Software Engineering](软件工程/CS169.md). However, unlike most software engineering courses, this course does not involve the traditional **design and document** model that emphasizes various class diagrams, flowcharts, and document design. Instead, it adopts the **Agile Development** model, which has become popular in recent years, featuring small team rapid iterations and the **Software as a Service** model using cloud platforms.
 
-To master modern AI-native workflows, follow up with [Stanford CS146S: The Modern Software Developer](软件工程/CS146S.md) (Agentic Engineering, Context Engineering, MCP) and [CMU 17-445/645: ML in Production / AI Engineering](软件工程/CMU17-445.md) (testing, drift monitoring, and governance for production AI systems).
+To master modern AI-native workflows, follow up with [Stanford CS146S: The Modern Software Developer](软件工程/CS146S.md) (Agentic Engineering, Context Engineering, MCP) and [CMU 17-445/645: ML in Production / AI Engineering](软件工程/CMU17-445.md) (testing, drift monitoring, and governance for production AI systems). When ready to build portfolio projects or prepare for interviews, see [Capstone Projects & System Design](软件工程/Projects_SystemDesign.md).
 
 ### Computer Architecture
 
@@ -275,7 +296,7 @@ Whether you chose computer science because of a youthful dream of becoming a hac
 
 #### Theoretical Courses
 
-[UCB CS161: Computer Security](系统安全/CS161.md) at UC Berkeley covers stack attacks, cryptography, website security, network security, and more. For deeper specialization, see [Stanford CS253: Web Security](系统安全/CS253.md), [MIT 6.5610: Applied Cryptography](系统安全/MIT6.5610.md) (including ZKPs and post-quantum crypto), and ASU's hands-on pwn.college track ([CSE365](系统安全/CSE365.md) / [CSE466](系统安全/CSE466.md)).
+[UCB CS161: Computer Security](系统安全/CS161.md) at UC Berkeley covers stack attacks, cryptography, website security, network security, and more. For deeper specialization, see [MIT 6.1600](系统安全/MIT6.1600.md), [MIT 6.5660 (formerly 6.858)](系统安全/MIT6.858.md), [Stanford CS253: Web Security](系统安全/CS253.md), [MIT 6.5610: Applied Cryptography](系统安全/MIT6.5610.md), [Stanford CS251: Cryptocurrencies & Blockchain](系统安全/CS251.md), and ASU's hands-on pwn.college track ([CSE365](系统安全/CSE365.md) / [CSE466](系统安全/CSE466.md)).
 
 [SU SEED Labs](系统安全/SEEDLabs.md) at Syracuse University, supported by a $1.3 million grant from the NSF, has developed hands-on experimental exercises (called SEED Labs) for cybersecurity education. The course emphasizes both theoretical teaching and practical exercises, including detailed open-source lectures, video tutorials, textbooks (printed in multiple languages), and a ready-to-use virtual machine and Docker-based attack-defense environment. This project is currently used by 1,050 institutions worldwide and covers a wide range of topics in computer and information security, including software security, network security, web security, operating system security, and mobile app security.
 
@@ -312,15 +333,20 @@ For advanced study of modern analytical (OLAP) databases, vectorized execution, 
 
 [Stanford CS143: Compilers](编译原理/CS143.md) guides you through writing a compiler from scratch. For modern middle-end/back-end optimizations (SSA, data-flow analysis, LLVM, accelerator DSLs), continue with [Cornell CS 6120: Advanced Compilers](编译原理/CS6120.md).
 
+### Programming Language Design & Program Analysis
+
+- [Stanford CS242: Programming Languages](编程语言设计与分析/CS242.md) & [Cambridge: Semantics of Programming Languages](编程语言设计与分析/Cambridge-Semantics.md)
+- [NJU Software Analysis](编程语言设计与分析/NJU-SoftwareAnalysis.md) & [PKU Software Analysis](编程语言设计与分析/PKU-SoftwareAnalysis.md)
+
 ### Theory of Computation & Formal Verification
 
 - [MIT 18.404J / 6.5400: Theory of Computation](理论与形式化验证/MIT18.404.md) (Taught by Michael Sipser)
 - [UPenn: Software Foundations (Rocq / Coq)](理论与形式化验证/SoftwareFoundations.md)
 - [Lean 4 & Mathematics in Lean](理论与形式化验证/Lean4.md) (Formal math & AI theorem proving)
 
-### Web & Mobile Development
+### Web, Mobile & HCI
 
-For a quick crash course, try the [MIT Web Development Course](Web开发/mitweb.md). For modern full-stack engineering, choose [Full Stack open](Web开发/fullstackopen.md) (React/Node/TS/Docker) or [Harvard CS50W](Web开发/CS50W.md) (Python/Django/JS). For mobile engineering, see Apple-ecosystem classic [Stanford CS193p (SwiftUI)](Web开发/CS193p.md).
+For a quick crash course, try the [MIT Web Development Course](Web开发/mitweb.md). For modern full-stack engineering, choose [Full Stack open](Web开发/fullstackopen.md) (React/Node/TS/Docker), [Harvard CS50W](Web开发/CS50W.md) (Python/Django/JS), or [CS571](Web开发/CS571.md). For mobile engineering, see [Stanford CS193p (SwiftUI)](Web开发/CS193p.md); for human-centered UI design, explore [Stanford CS147 & MIT 6.831 (HCI)](Web开发/HCI.md).
 
 ### Computer Graphics
 
@@ -376,10 +402,11 @@ If you want rigorous fundamentals, start with CMU 11-785: it is dense, practical
 
 - [Stanford CS224n: Natural Language Processing](深度学习/CS224n.md)
 
-#### Graph Neural Networks, Multimodal & AI for Science
+#### Graph Neural Networks, Multimodal, Speech & AI for Science
 
 - [Stanford CS224w: Machine Learning with Graphs](深度学习/CS224w.md)
 - [CMU 11-777: Multimodal Machine Learning](深度学习/CMU11-777.md)
+- [CMU 11-751: Speech Recognition & Understanding](深度学习/CMU11-751.md)
 - [MIT 18.337J: Scientific Machine Learning (AI for Science)](深度学习/MIT18.337.md)
 
 #### Reinforcement Learning

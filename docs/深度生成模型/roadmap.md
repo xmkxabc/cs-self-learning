@@ -2,6 +2,16 @@
 
 近几年大语言模型（LLM）、推理模型（Reasoning Models）、AI Agents 与多模态生成技术演进迅猛，已成为当代 CS 与 AI 研究的核心主线。这篇路线图旨在梳理该领域的完整知识脉络与顶级开源课程，方便希望吃透底层原理的同学系统规划学习路径。
 
+```mermaid
+flowchart LR
+    Base["深度学习与 Transformer 基础<br/>(CS224n / 6.S191 / 李宏毅)"] --> Core["从零构建大模型<br/>(Stanford CS336 / Karpathy)"]
+    Base --> Gen["深度生成模型数学<br/>(MIT 6.S184 / 6.S978 / CS236)"]
+    Core --> Sys["大模型底层系统与算子<br/>(CMU 15-779 / 11-868 / GPU MODE)"]
+    Core --> Post["后训练、推理与 AI Agents<br/>(UCB Agentic AI / CS224R / CS329A&H / HF)"]
+    Core --> Safe["AI 安全与机械可解释性<br/>(ARENA)"]
+    Gen --> Multi["多模态、语音与 3D 具身<br/>(CMU 11-777 / 11-751 / 16-825)"]
+```
+
 ## 一、深度生成模型（Diffusion / Flow / VAE / GAN）
 
 大语言模型只是深度生成模型的一个分支，而扩散模型（Diffusion）、流匹配（Flow Matching）、VAE、GAN 等在图像、视频、3D 乃至科学计算生成中同样占据核心地位。推荐按以下梯队学习：
