@@ -21,20 +21,23 @@
 
 ## ✨ 2026 焕新亮点
 
-相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **164 个导航条目**，实现 **164 / 164 全站中英双语覆盖**）：
+相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **192 个导航条目**，实现 **192 / 192 全站中英双语覆盖**）：
 
 - **大语言模型、后训练与 AI Agents 全景体系**
   - 新增 **Stanford CS336**（从零构建大模型）、**UC Berkeley CS194/294 Agentic AI MOOC**、**Stanford CS329A**（自进化智能体）、**Stanford CS329H**（人类偏好对齐）、**Hugging Face 开源实战课程矩阵**（Agents / MCP / Reasoning / Smol）与 **ARENA**（AI 安全与机械可解释性）。
   - 独立收录 **MIT 6.S978**（何恺明）、**Stanford CS236** 深度生成模型与 **CMU 11-777** 多模态机器学习。
 - **新建「机器人与具身智能」板块**
-  - 新增 **MIT 6.4210 & 6.8210**（Robotic Manipulation & Underactuated Robotics）、**CMU 16-825**（Learning for 3D Vision / NeRF / 3DGS），并引入 **Stanford CS224R**（覆盖 LLM RL 后训练与机器人 VLA）。
+  - 新增 **Hugging Face Robotics Course & LeRobot**（2025–2026 开源具身实战）、**MIT 6.4210 & 6.8210**、**CMU 16-745**（最优控制与强化学习）、**CMU 16-825**（Learning for 3D Vision / NeRF / 3DGS）与 **Stanford CS224R**（LLM RL 后训练与机器人 VLA）。
+- **新建「理论与形式化验证」「量子计算」及 AI for Science 纵深**
+  - 新增 **MIT 18.404**（Michael Sipser 计算理论）、**UPenn Software Foundations (Rocq/Coq)**、**Lean 4 & Mathematics in Lean**、**MIT 18.337J**（Scientific ML / AI for Science）以及 **MIT 8.370 & IBM Quantum Learning**（量子计算与 Qiskit）。
 - **AI 基础设施、MLSys 与高性能计算**
   - 新增 **Harvard CS249r (MLSysBook)**、**Stanford CS229S**、**GPU MODE**（CUDA / Triton 算子优化）、**CMU 15-779**（LLM Edition）以及 **MIT 6.1060**（原 6.172 性能工程）。
 - **AI 时代软件工程、工具链与自学方法论**
-  - 新增 **Stanford CS146S**（The Modern Software Developer）、**CMU 17-445/645**（ML in Production / AI Engineering）与 [AI 时代开发与学习工具链](./docs/必学工具/AI_Tools.md)（Agentic Coding / MCP / `uv` / `Ruff` / WSL2）。
+  - 新增 **Stanford CS146S**（The Modern Software Developer）、**CMU 17-445/645**（AI Engineering）、[AI 时代开发与学习工具链](./docs/必学工具/AI_Tools.md) 以及合规实用的 [开源与学术资源访问加速指南](./docs/必学工具/Mirror_Acceleration.md)（同时保留原 `翻墙.md` 页面）。
+  - 补齐 **Go 语言（Learn Go with Tests）**、**现代 Java（University of Helsinki MOOC）**、**Google Comprehensive Rust**、**Harvard CS50W** 与 **Stanford CS193p (SwiftUI)**。
   - 在 [使用指南](./docs/使用指南.md) 中新增《AI 时代如何自学 CS》章节，并全面重写 **MIT Missing Semester (IAP 2026)** 与 **李宏毅 2025–2026 生成式 AI 课程**。
-- **硬核系统、国产开源标杆与薄弱板块补齐**
-  - 新增 **清华大学 rCore / ArceOS**（Rust 操作系统）、**“一生一芯 (YSYX)” & NJU PA**、**Stanford CS111**（正式替代 CS110）、**CMU 15-721**（高级数据库）、**Cambridge Distributed Systems**（Martin Kleppmann）、**UCB Data 101**（数据工程）、**GAMES104**（现代游戏引擎）、**Stanford CS253**（Web 安全）与 **MIT 6.5610**（应用密码学）。
+- **硬核系统、数学/数据科学、高阶编译与图形学补齐**
+  - 新增 **清华大学 rCore / ArceOS**、**“一生一芯 (YSYX)” & NJU PA**、**MIT 6.205 & UCB EECS 151 (FPGA/IC)**、**Stanford CS111**、**Cornell CS 6120 (高级编译器)**、**MIT 6.851 (高级数据结构)**、**CMU 15-721**、**Cambridge Distributed Systems**、**UCSC CSE138**、**CMU 15-319 (云计算)**、**Stanford CS244**、**MIT 18.065**、**Stanford CS109**、**UCB Data 101 & Data 102**、**Brady Neal 因果推断**、**GAMES104 & GAMES105**、**CMU 15-458 (离散微分几何)**、**MIT 6.S191**、**fast.ai**、**Stanford CS253** 与 **MIT 6.5610**。
   - 全面刷新 **CMU 15-445**、**Stanford CS224n**、**UCB CS285**、**NJU OS**、**MIT 6.5940**、**Full Stack open**、**Data 100** 及全部机器学习进阶页面。
 - **工程化质量门禁**
   - 新增自动化校验脚本 [scripts/check_docs.py](./scripts/check_docs.py) 与 GitHub Actions PR 校验工作流（[.github/workflows/ci.yml](./.github/workflows/ci.yml)），自动检查 `mkdocs.yml` 重复键、孤儿页、内部断链、双语齐平与 `mkdocs build --strict`。

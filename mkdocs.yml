@@ -74,6 +74,7 @@ plugins:
             一个仅供参考的CS学习规划: Guideline
             必学工具: Productivity Toolkit
             翻墙: GFW
+            开源与学术资源访问加速指南: Resource Acceleration & Mirrors
             日常学习工作流: Notes Workflow
             实用工具箱: Useful Tools
             AI 时代开发与学习工具链: AI-Era Toolchain
@@ -88,6 +89,7 @@ plugins:
             C 语言: C Language
             C++ 语言: C++ Language
             Rust 语言: Rust Language
+            Go 语言: Go Language
             函数式语言: Functional Programming
             电子基础: Fundamental Electronics
             数据结构与算法: Data Structures and Algorithms
@@ -101,11 +103,12 @@ plugins:
             数据库系统: Database Systems
             编译原理: Compilers
             编程语言设计与分析: Programming Language Design and Analysis
+            理论与形式化验证: Theory & Formal Verification
             NJU 软件分析: NJU Software Analysis
             PKU 软件分析: PKU Software Analysis
             程序语言设计: Programming Language
             计算机图形学: Computer Graphics
-            Web开发: Web Development
+            Web开发: Web & Mobile Development
             数据科学: Data Science
             人工智能: Artificial Intelligence
             机器学习: Machine Learning
@@ -117,6 +120,7 @@ plugins:
             学习路线图: Roadmap
             "大语言模型与 AI Agents": Large Language Models & AI Agents
             机器人与具身智能: Robotics & Embodied AI
+            量子计算: Quantum Computing
             机器学习进阶: Advanced Machine Learning
             致敬原著: Tribute to the Original
             "原著前言 (@PKUFlyingPig, 2021)": "Original Foreword (@PKUFlyingPig, 2021)"
@@ -141,6 +145,7 @@ nav:
   - 一个仅供参考的CS学习规划: "CS学习规划.md"
   - 必学工具:
       - 翻墙: "必学工具/翻墙.md"
+      - 开源与学术资源访问加速指南: "必学工具/Mirror_Acceleration.md"
       - Vim: "必学工具/Vim.md"
       - Emacs: "必学工具/Emacs.md"
       - Git: "必学工具/Git.md"
@@ -161,6 +166,8 @@ nav:
       - "MIT18.06: Linear Algebra": "数学基础/MITLA.md"
       - "MIT6.050J: Information theory and Entropy": "数学基础/information.md"
   - 数学进阶:
+      - "Stanford CS109: Probability for Computer Scientists": "数学进阶/CS109.md"
+      - "MIT 18.065: Matrix Methods in Data Analysis & ML": "数学进阶/MIT18.065.md"
       - "UCB CS70: discrete Math and probability theory": "数学进阶/CS70.md"
       - "UCB CS126: probability theory": "数学进阶/CS126.md"
       - "MIT 6.042J: Mathematics for Computer Science": "数学进阶/6.042J.md"
@@ -182,16 +189,21 @@ nav:
         - "Stanford CS106L: Standard C++ Programming": "编程入门/cpp/CS106L.md"
         - "Stanford CS106B/X": "编程入门/cpp/CS106B_CS106X.md"
       - Java 语言:
+        - "University of Helsinki: Java Programming MOOC": "编程入门/Java/Helsinki-Java.md"
         - "MIT 6.092: Introduction To Programming In Java": "编程入门/Java/MIT 6.092.md"
       - Rust 语言:
+        - "Google: Comprehensive Rust": "编程入门/Rust/Comprehensive-Rust.md"
         - "Stanford CS110L: Safety in Systems Programming": "编程入门/Rust/CS110L.md"
         - "KAIST CS220: Programming Principles": "编程入门/Rust/cs220.md"
         - "KAIST CS431: Concurrent Programming": "编程入门/Rust/cs431.md"
+      - Go 语言:
+        - "Go 语言实战入门 (A Tour of Go + Learn Go with Tests)": "编程入门/Go/LearnGo.md"
       - 函数式语言:
         - "Cornell CS3110: OCaml Programming Correct + Efficient + Beautiful": "编程入门/Functional/CS3110.md"
         - "Haskell MOOC": "编程入门/Functional/Haskell-MOOC.md"
   - 电子基础:
       - "EE16A&B: Designing Information Devices and Systems I&II": "电子基础/EE16.md"
+      - "MIT 6.205 & UCB EECS 151: Digital Systems, FPGA & IC": "电子基础/MIT6.205.md"
       - "UCB EE120 : Signal and Systems": "电子基础/signal.md"
       - "MIT 6.007 Signals and Systems": "电子基础/Signals_and_Systems_AVO.md"
   - 数据结构与算法:
@@ -200,6 +212,7 @@ nav:
       - "MIT 6.006: Introduction to Algorithms": "数据结构与算法/6.006.md"
       - "MIT 6.046: Design and Analysis of Algorithms": "数据结构与算法/6.046.md"
       - "UCB CS170: Efficient Algorithms and Intractable Problems": "数据结构与算法/CS170.md"
+      - "MIT 6.851: Advanced Data Structures": "数据结构与算法/MIT6.851.md"
   - 软件工程:
       - "MIT 6.031: Software Construction": "软件工程/6031.md"
       - "UCB CS169: software engineering": "软件工程/CS169.md"
@@ -226,7 +239,9 @@ nav:
       - "CMU 15-418/Stanford CS149: Parallel Computing": "并行与分布式系统/CS149.md"
       - "MIT 6.1060 (6.172): Performance Engineering of Software Systems": "并行与分布式系统/MIT6.1060.md"
       - "Cambridge: Distributed Systems (Martin Kleppmann)": "并行与分布式系统/Kleppmann-DS.md"
+      - "UCSC CSE138: Distributed Systems (Lindsey Kuper)": "并行与分布式系统/CSE138.md"
       - "MIT 6.5840 (6.824): Distributed System": "并行与分布式系统/MIT6.824.md"
+      - "CMU 15-319/619: Cloud Computing": "并行与分布式系统/CMU15-319.md"
   - 计算机系统安全:
       - "UCB CS161: Computer Security": "系统安全/CS161.md"
       - "Stanford CS253: Web Security": "系统安全/CS253.md"
@@ -239,6 +254,7 @@ nav:
   - 计算机网络:
       - "UCB CS168: Introduction to the Internet: Architecture and Protocols": "计算机网络/CS168.md"
       - "Stanford CS144: Computer Network": "计算机网络/CS144.md"
+      - "Stanford CS244: Advanced Topics in Networking": "计算机网络/CS244.md"
       - "USTC Computer Networking:A Top-Down Approach": "计算机网络/topdown_ustc.md"
       - "Computer Networking: A Top-Down Approach": "计算机网络/topdown.md"
   - 数据库系统:
@@ -251,6 +267,7 @@ nav:
   - 编译原理:
       - "PKU 编译原理实践": "编译原理/PKU-Compilers.md"
       - "Stanford CS143: Compilers": "编译原理/CS143.md"
+      - "Cornell CS 6120: Advanced Compilers": "编译原理/CS6120.md"
       - "NJU 编译原理": "编译原理/NJU-Compilers.md"
       - "KAIST CS420: Compiler Design": "编译原理/CS420.md"
       - "USTC 编译原理与技术": "编译原理/USTC-Compilers.md"
@@ -260,22 +277,32 @@ nav:
       - "NJU 软件分析": "编程语言设计与分析/NJU-SoftwareAnalysis.md"
       - "PKU 软件分析": "编程语言设计与分析/PKU-SoftwareAnalysis.md"
       - "Cambridge: Semantics of Programming Languages": "编程语言设计与分析/Cambridge-Semantics.md"
+  - 理论与形式化验证:
+      - "MIT 18.404J / 6.5400: Theory of Computation": "理论与形式化验证/MIT18.404.md"
+      - "UPenn: Software Foundations (Rocq / Coq)": "理论与形式化验证/SoftwareFoundations.md"
+      - "Lean 4 & Mathematics in Lean": "理论与形式化验证/Lean4.md"
   - 计算机图形学:
       - "GAMES101": "计算机图形学/GAMES101.md"
       - "GAMES202": "计算机图形学/GAMES202.md"
       - "GAMES103": "计算机图形学/GAMES103.md"
       - "GAMES104: Modern Game Engine": "计算机图形学/GAMES104.md"
+      - "GAMES105: Computer Character Animation": "计算机图形学/GAMES105.md"
+      - "CMU 15-458/858: Discrete Differential Geometry": "计算机图形学/CMU15-458.md"
       - "Stanford CS148": "计算机图形学/CS148.md"
       - "CMU 15-462": "计算机图形学/15462.md"
       - "USTC CG": "计算机图形学/USTC ComputerGraphics.md"
   - Web开发:
       - "MIT web development course": "Web开发/mitweb.md"
-      - "Stanford CS142: Web Applications": "Web开发/CS142.md"
       - "University of Helsinki: Full Stack open": "Web开发/fullstackopen.md"
+      - "Harvard CS50W: Web Programming with Python and JavaScript": "Web开发/CS50W.md"
+      - "Stanford CS142: Web Applications": "Web开发/CS142.md"
       - "CS571 Building UI (React & React Native)": "Web开发/CS571.md"
+      - "Stanford CS193p: Developing Apps for iOS (SwiftUI)": "Web开发/CS193p.md"
   - 数据科学:
       - "UCB Data100: Principles and Techniques of Data Science": "数据科学/Data100.md"
       - "UCB Data101: Data Engineering": "数据科学/Data101.md"
+      - "UCB Data102: Data, Inference, and Decisions": "数据科学/Data102.md"
+      - "Brady Neal: Introduction to Causal Inference": "数据科学/CausalInference.md"
   - 人工智能:
       - "Neural Networks: Zero to Hero": "人工智能/Neural Networks：Zero to Hero.md"
       - "Harvard CS50's Introduction to AI with Python": "人工智能/CS50.md"
@@ -296,6 +323,8 @@ nav:
       - "UCSD CSE234: Data Systems for Machine Learning": "机器学习系统/CSE234.md"
   - 深度学习:
       - "Coursera: Deep Learning": "深度学习/CS230.md"
+      - "MIT 6.S191: Introduction to Deep Learning": "深度学习/MIT6.S191.md"
+      - "fast.ai: Practical Deep Learning for Coders": "深度学习/FastAI.md"
       - "国立台湾大学: 李宏毅机器学习 / 生成式 AI": "深度学习/LHY.md"
       - "CMU 11-785: Introduction to Deep Learning": "深度学习/CMU11-785.md"
       - "MIT 6.7960: Deep Learning": "深度学习/MIT6-7960.md"
@@ -305,6 +334,7 @@ nav:
       - "Stanford CS224n: Natural Language Processing": "深度学习/CS224n.md"
       - "Stanford CS224w: Machine Learning with Graphs": "深度学习/CS224w.md"
       - "CMU 11-777: Multimodal Machine Learning": "深度学习/CMU11-777.md"
+      - "MIT 18.337J: Scientific Machine Learning (AI for Science)": "深度学习/MIT18.337.md"
       - "UCB CS285: Deep Reinforcement Learning": "深度学习/CS285.md"
       - "Stanford CS224R: Deep Reinforcement Learning": "深度学习/CS224R.md"
   - 深度生成模型:
@@ -324,8 +354,12 @@ nav:
         - "CMU 11-667: Large Language Models: Methods and Applications": "深度生成模型/大语言模型/CMU11-667.md"
         - "CMU 11-711: Advanced Natural Language Processing": "深度生成模型/大语言模型/CMU11-711.md"
   - 机器人与具身智能:
+      - "Hugging Face Robotics Course & LeRobot": "机器人与具身智能/HF-Robotics.md"
       - "MIT 6.4210 & 6.8210: Robotic Manipulation & Underactuated Robotics": "机器人与具身智能/MIT-Robotics.md"
+      - "CMU 16-745: Optimal Control and Reinforcement Learning": "机器人与具身智能/CMU16-745.md"
       - "CMU 16-825: Learning for 3D Vision": "机器人与具身智能/CMU16-825.md"
+  - 量子计算:
+      - "MIT 8.370 & IBM Quantum Learning": "量子计算/Quantum.md"
   - 机器学习进阶:
       - "学习路线图": "机器学习进阶/roadmap.md"
       - "CMU 10-708: Probabilistic Graphical Models": "机器学习进阶/CMU10-708.md"

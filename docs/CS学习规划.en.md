@@ -14,6 +14,8 @@ Before you start learning, I highly recommend a popular science video series for
 
 **[GFW](./必学工具/翻墙.md)**: For well-known reasons, sites like Google and GitHub are not accessible in mainland China. However, in many cases, Google and StackOverflow can solve 99% of the problems encountered during development. Therefore, learning to use a VPN is almost an essential skill for a mainland CSer. (Considering legal issues, the methods provided in this book are only applicable to users with a Peking University email address).
 
+**[Open-Source & Academic Resource Acceleration Guide](./必学工具/Mirror_Acceleration.md)**: Practical, compliant public mirror configurations (PyPI/`uv`, Rust, Go, npm, Linux, Hugging Face, arXiv) to eliminate slow downloads during setup.
+
 **Command Line**: Proficiency in using the command line is often overlooked or considered difficult to master, but in reality, it greatly enhances your flexibility and productivity as an engineer. [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md) is a classic tutorial that started as a question on Quora, but with the contribution of many experts, it has become a top GitHub project with over 100,000 stars, translated into dozens of languages. The tutorial is not long, and I highly recommend everyone to read it repeatedly and internalize it through practice. Also, mastering shell script programming should not be overlooked, and you can refer to this [tutorial](https://www.shellscript.sh/).
 
 **IDE (Integrated Development Environment)**: Simply put, it's where you write your code. The importance of an IDE for a programmer goes without saying, but many IDEs are designed for large-scale projects and are quite bulky and overly feature-rich. Nowadays, some lightweight text editors with rich plugin ecosystems can basically meet the needs of daily lightweight programming. My personal favorites are VS Code and Sublime (the former has a very simple plugin configuration, while the latter is a bit more complex but aesthetically pleasing). Of course, for large projects, I would still use slightly heavier IDEs, such as Pycharm (Python), IDEA (Java), etc. (Disclaimer: all IDEs are the best in the world).
@@ -88,7 +90,7 @@ For computer science students, gaining some foundational knowledge in informatio
 
 Set theory, graph theory, and probability theory are essential tools for algorithm derivation and proof, as well as foundations for more advanced mathematical courses. However, the teaching of these subjects often falls into a rut of being overly theoretical and formalistic, turning classes into mere recitations of theorems and conclusions without helping students grasp the essence of these theories. If theory teaching can be interspersed with examples of algorithm application, students can expand their algorithm knowledge while appreciating the power and charm of theory.
 
-[UCB CS70: Discrete Math and Probability Theory](./数学进阶/CS70.md) and [UCB CS126: Probability Theory](./数学进阶/CS126.md) are UC Berkeley’s probability courses. The former covers the basics of discrete mathematics and probability theory, while the latter delves into stochastic processes and more advanced theoretical content. Both emphasize the integration of theory and practice and feature abundant examples of algorithm application, with the latter including numerous Python programming assignments to apply probability theory to real-world problems.
+[UCB CS70: Discrete Math and Probability Theory](./数学进阶/CS70.md) and [UCB CS126: Probability Theory](./数学进阶/CS126.md) are UC Berkeley’s probability courses. For a gentler, CS-application-driven entry into probability, start with [Stanford CS109: Probability for Computer Scientists](./数学进阶/CS109.md); to bridge linear algebra directly into SVD, optimization, and deep learning, take Gilbert Strang's [MIT 18.065](./数学进阶/MIT18.065.md).
 
 #### Numerical Analysis
 
@@ -150,6 +152,7 @@ As a computer science student, I often hear arguments about the uselessness of m
 
 #### Java
 
+- [University of Helsinki: Java Programming MOOC](编程入门/Java/Helsinki-Java.md) (Modern Java with automated local IDE tests)
 - [MIT 6.092: Introduction To Programming In Java](编程入门/Java/MIT%206.092.md)
 
 #### Python
@@ -165,7 +168,12 @@ As a computer science student, I often hear arguments about the uselessness of m
 
 #### Rust
 
+- [Google: Comprehensive Rust](编程入门/Rust/Comprehensive-Rust.md)
 - [Stanford CS110L: Safety in Systems Programming](编程入门/Rust/CS110L.md)
+
+#### Go
+
+- [Go Programming in Practice (A Tour of Go + Learn Go with Tests)](编程入门/Go/LearnGo.md)
 
 #### OCaml
 
@@ -175,7 +183,7 @@ As a computer science student, I often hear arguments about the uselessness of m
 
 #### Basics of Circuits
 
-For computer science students, understanding basic circuit knowledge and experiencing the entire pipeline from sensor data collection to data analysis and algorithm prediction can be very helpful for future learning and developing computational thinking. [EE16A&B: Designing Information Devices and Systems I&II](./电子基础/EE16.md) at UC Berkeley are introductory courses for freshmen in electrical engineering. EE16A focuses on collecting and analyzing data from the real environment through circuits, while EE16B focuses on analyzing these collected data to make predictive actions.
+For computer science students, understanding basic circuit knowledge and experiencing the entire pipeline from sensor data collection to data analysis and algorithm prediction can be very helpful for future learning and developing computational thinking. [EE16A&B: Designing Information Devices and Systems I&II](./电子基础/EE16.md) introduces circuits and information devices. To dive into real SystemVerilog, FPGA accelerators, and digital IC design, see [MIT 6.205 & UCB EECS 151](./电子基础/MIT6.205.md).
 
 #### Signals and Systems
 
@@ -193,7 +201,7 @@ Algorithms are the core of computer science and the foundation for almost all pr
 
 Both of these courses are based on Java. If you prefer C/C++, you can refer to Stanford's data structure and basic algorithm course [Stanford CS106B/X: Programming Abstractions](编程入门/cpp/CS106B_CS106X.md). For those who prefer Python, you can learn MIT's introductory algorithm course [MIT 6.006: Introduction to Algorithms](数据结构与算法/6.006.md).
 
-For those interested in more advanced algorithms and NP problems, consider UC Berkeley's course on algorithm design and analysis [UCB CS170: Efficient Algorithms and Intractable Problems](数据结构与算法/CS170.md) or MIT's advanced algorithms course [MIT 6.046: Design and Analysis of Algorithms](数据结构与算法/6.046.md).
+For those interested in more advanced algorithms and NP problems, consider [UCB CS170](数据结构与算法/CS170.md), [MIT 6.046](数据结构与算法/6.046.md), or Erik Demaine's graduate-level [MIT 6.851: Advanced Data Structures](数据结构与算法/MIT6.851.md).
 
 ### Software Engineering
 
@@ -255,9 +263,9 @@ In recent years, the most common phrase heard in CS lectures is "Moore's Law is 
 
 #### Distributed Systems
 
-Before diving into intense distributed systems labs, it is highly recommended to build clear theoretical foundations with Martin Kleppmann's [Cambridge: Distributed Systems](并行与分布式系统/Kleppmann-DS.md) (by the author of *DDIA*).
+Before diving into intense distributed systems labs, build clear theoretical foundations with Martin Kleppmann's [Cambridge: Distributed Systems](并行与分布式系统/Kleppmann-DS.md) or Lindsey Kuper's [UCSC CSE138](并行与分布式系统/CSE138.md).
 
-Then tackle [MIT 6.5840 (formerly 6.824): Distributed Systems](并行与分布式系统/MIT6.824.md), offered by MIT’s renowned PDOS (Parallel and Distributed Operating Systems) lab and taught by Professor Robert Morris.
+Then tackle [MIT 6.5840 (formerly 6.824): Distributed Systems](并行与分布式系统/MIT6.824.md), and complement it with [CMU 15-319/619: Cloud Computing](并行与分布式系统/CMU15-319.md) for cloud-native and Kubernetes architecture.
 
 Each lecture focuses on an in-depth reading of a classic paper in the field of distributed systems, through which the course conveys essential principles and key techniques for designing and implementing distributed systems. The course is also famous for its challenging projects: over the course of five progressively difficult programming assignments, students build a key-value store framework based on the Raft consensus algorithm. These projects offer a firsthand experience of the randomness and complexity brought by concurrency and distribution—often felt most acutely during painful debugging sessions.
 
@@ -285,7 +293,7 @@ After mastering this theoretical knowledge, it's essential to cultivate and hone
 
 The renowned [Stanford CS144: Computer Network](计算机网络/CS144.md) includes 8 projects that guide you in implementing the entire TCP/IP protocol stack.
 
-If you're mainly interested in gaining a theoretical understanding of computer networks, it's recommended to read the [textbook](https://textbook.cs168.io/) that accompanies the course [UCB CS168](计算机网络/CS168.md).
+If you're mainly interested in gaining a theoretical understanding of computer networks, read the [textbook](https://textbook.cs168.io/) accompanying [UCB CS168](计算机网络/CS168.md); for graduate research in datacenter networks, BBR, and SDN, see [Stanford CS244](计算机网络/CS244.md).
 
 
 ### Database Systems
@@ -302,13 +310,17 @@ For advanced study of modern analytical (OLAP) databases, vectorized execution, 
 
 > There’s nothing like writing your own compiler to deepen your understanding of compilers.
 
-[Stanford CS143: Compilers](编译原理/CS143.md) guides you through the process of writing a compiler.
+[Stanford CS143: Compilers](编译原理/CS143.md) guides you through writing a compiler from scratch. For modern middle-end/back-end optimizations (SSA, data-flow analysis, LLVM, accelerator DSLs), continue with [Cornell CS 6120: Advanced Compilers](编译原理/CS6120.md).
 
-### Web Development
+### Theory of Computation & Formal Verification
 
-Front-end and back-end development are often overlooked in standard computer science curricula, but in reality, having these skills can be extremely beneficial—for example, creating your own personal website or building a polished demo page for a course project.
+- [MIT 18.404J / 6.5400: Theory of Computation](理论与形式化验证/MIT18.404.md) (Taught by Michael Sipser)
+- [UPenn: Software Foundations (Rocq / Coq)](理论与形式化验证/SoftwareFoundations.md)
+- [Lean 4 & Mathematics in Lean](理论与形式化验证/Lean4.md) (Formal math & AI theorem proving)
 
-If you're looking for a quick, two-week crash course, I recommend the [MIT Web Development Course](Web开发/mitweb.md). For a comprehensive, continuously updated modern full-stack curriculum, start with the University of Helsinki's [Full Stack open](Web开发/fullstackopen.md) (React, Node, TypeScript, GraphQL, Docker, CI/CD), optionally paired with [CS571 Building UI](Web开发/CS571.md) or the classic [Stanford CS142: Web Applications](Web开发/CS142.md).
+### Web & Mobile Development
+
+For a quick crash course, try the [MIT Web Development Course](Web开发/mitweb.md). For modern full-stack engineering, choose [Full Stack open](Web开发/fullstackopen.md) (React/Node/TS/Docker) or [Harvard CS50W](Web开发/CS50W.md) (Python/Django/JS). For mobile engineering, see Apple-ecosystem classic [Stanford CS193p (SwiftUI)](Web开发/CS193p.md).
 
 ### Computer Graphics
 
@@ -318,11 +330,13 @@ I personally don't have much background in computer graphics, so I've collected 
 - [Games101](计算机图形学/GAMES101.md)
 - [Games103](计算机图形学/GAMES103.md)
 - [Games104 (Modern Game Engine)](计算机图形学/GAMES104.md)
+- [Games105 (Character Animation & RL Control)](计算机图形学/GAMES105.md)
+- [CMU 15-458 (Discrete Differential Geometry)](计算机图形学/CMU15-458.md)
 - [Games202](计算机图形学/GAMES202.md)
 
 ### Data Science
 
-Data science, machine learning, and deep learning are closely related, with a focus on practical application. Berkeley's [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) lets you master various data analysis tools and algorithms through extensive programming exercises. To master large-scale data engineering, pipelines, and modern data warehouses, continue with [UCB Data 101: Data Engineering](数据科学/Data101.md), or explore Stanford's [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/).
+Data science, machine learning, and deep learning are closely related, with a focus on practical application. Berkeley's [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) lets you master various data analysis tools and algorithms through extensive programming exercises. To master large-scale data engineering, inference, and causal decision-making, continue with [UCB Data 101: Data Engineering](数据科学/Data101.md), [UCB Data 102: Data, Inference, and Decisions](数据科学/Data102.md), and [Brady Neal: Introduction to Causal Inference](数据科学/CausalInference.md), or explore Stanford's [CS246](https://web.stanford.edu/class/cs246/).
 
 ### Artificial Intelligence
 
@@ -347,6 +361,8 @@ If you want rigorous fundamentals, start with CMU 11-785: it is dense, practical
 
 #### Fundamentals and Breadth
 
+- [MIT 6.S191: Introduction to Deep Learning](深度学习/MIT6.S191.md) (2025–2026 intensive bootcamp)
+- [fast.ai: Practical Deep Learning for Coders](深度学习/FastAI.md) (Code-first, top-down)
 - [CMU 11-785: Introduction to Deep Learning](深度学习/CMU11-785.md)
 - [MIT 6.7960: Deep Learning](深度学习/MIT6-7960.md)
 - [NYU DLSP21: NYU Deep Learning Spring 2021](深度学习/NYU-DLSP21.md)
@@ -360,10 +376,11 @@ If you want rigorous fundamentals, start with CMU 11-785: it is dense, practical
 
 - [Stanford CS224n: Natural Language Processing](深度学习/CS224n.md)
 
-#### Graph Neural Networks & Multimodal Learning
+#### Graph Neural Networks, Multimodal & AI for Science
 
 - [Stanford CS224w: Machine Learning with Graphs](深度学习/CS224w.md)
 - [CMU 11-777: Multimodal Machine Learning](深度学习/CMU11-777.md)
+- [MIT 18.337J: Scientific Machine Learning (AI for Science)](深度学习/MIT18.337.md)
 
 #### Reinforcement Learning
 
@@ -382,9 +399,14 @@ Explore our updated [Deep Generative Models & LLM Roadmap](./深度生成模型/
 
 Embodied AI bridges artificial intelligence with the physical world. A strong self-study progression combines:
 
+- **Hands-On Open Robotics & VLAs**: [Hugging Face Robotics Course & LeRobot](机器人与具身智能/HF-Robotics.md) (Imitation Learning, Diffusion Policy, SmolVLA / π0)
 - **3D Perception**: [CMU 16-825: Learning for 3D Vision](机器人与具身智能/CMU16-825.md) (NeRF, 3D Gaussian Splatting, differentiable rendering)
-- **Manipulation & Control**: [MIT 6.4210 & 6.8210: Robotic Manipulation & Underactuated Robotics](机器人与具身智能/MIT-Robotics.md) (Prof. Russ Tedrake's interactive textbooks and Drake labs)
+- **Manipulation & Optimal Control**: [MIT 6.4210 & 6.8210](机器人与具身智能/MIT-Robotics.md) and [CMU 16-745: Optimal Control & RL](机器人与具身智能/CMU16-745.md)
 - **Policy Learning**: [Stanford CS224R: Deep Reinforcement Learning](深度学习/CS224R.md) (Imitation learning, Offline RL, and Vision-Language-Action models)
+
+### Quantum Computing
+
+Accessible with solid linear algebra: [MIT 8.370 & IBM Quantum Learning](量子计算/Quantum.md) (combining MIT's theoretical rigor with real cloud Qiskit programming).
 
 ## Customize Your Course Map
 

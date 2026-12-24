@@ -14,6 +14,8 @@
 
 [翻墙](必学工具/翻墙.md)：由于一些众所周知的原因，谷歌、GitHub 等网站在大陆无法访问。然而很多时候，谷歌和 StackOverflow 可以解决你在开发过程中遇到的 99% 的问题。因此，学会翻墙几乎是一个内地 CSer 的必备技能。（考虑到法律问题，这个文档提供的翻墙方式仅对拥有北大邮箱的用户适用）。
 
+[开源与学术资源访问加速指南](必学工具/Mirror_Acceleration.md)：整理了国内合规高效的高校开源软件镜像（PyPI/`uv`/Rust/Go/npm/Linux）、Hugging Face 模型镜像与 arXiv 论文访问加速配置，解决日常配环境卡顿。
+
 命令行：熟练使用命令行是一种常常被忽视，或被认为难以掌握的技能，但实际上，它会极大地提高你作为工程师的灵活性以及生产力。[命令行的艺术](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md)是一份非常经典的教程，它源于 Quora 的一个提问，但在各路大神的贡献努力下已经成为了一个 GitHub 十万 stars 的顶流项目，被翻译成了十几种语言。教程不长，非常建议大家反复通读，在实践中内化吸收。同时，掌握 Shell 脚本编程也是一项不容忽视的技术，可以参考这个[教程](https://www.shellscript.sh/)。
 
 IDE (Integrated Development Environment)：集成开发环境，说白了就是你写代码的地方。作为一个码农，IDE 的重要性不言而喻，但由于很多 IDE 是为大型工程项目设计的，体量较大，功能也过于丰富。其实如今一些轻便的文本编辑器配合丰富的插件生态基本可以满足日常的轻量编程需求。个人常用的编辑器是 VS Code 和 Sublime（前者的插件配置非常简单，后者略显复杂但颜值很高）。当然对于大型项目我还是会采用略重型的 IDE，例如 Pycharm (Python)，IDEA (Java) 等等（免责申明：所有的 IDE 都是世界上最好的 IDE）。
@@ -88,7 +90,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 集合论、图论、概率论等等是算法推导与证明的重要工具，也是后续高阶数学课程的基础。但我觉得这类课程的讲授很容易落入理论化与形式化的窠臼，让课堂成为定理结论的堆砌，而无法使学生深刻把握理论的本质，进而造成学了就背，考了就忘的怪圈。如果能在理论教学中穿插算法运用实例，学生在拓展算法知识的同时也能窥见理论的力量和魅力。
 
-[UCB CS70 : discrete Math and probability theory](./数学进阶/CS70.md) 和 [UCB CS126 : Probability theory](./数学进阶/CS126.md) 是 UC Berkeley 的概率论课程，前者覆盖了离散数学和概率论基础，后者则涉及随机过程以及深入的理论内容。两者都非常注重理论和实践的结合，有丰富的算法实际运用实例，后者还有大量的 Python 编程作业来让学生运用概率论的知识解决实际问题。
+[UCB CS70 : discrete Math and probability theory](./数学进阶/CS70.md) 和 [UCB CS126 : Probability theory](./数学进阶/CS126.md) 是 UC Berkeley 的概率论课程，前者覆盖了离散数学和概率论基础，后者则涉及随机过程以及深入的理论内容。如果觉得 CS70/CS126 起步偏硬核，强烈推荐先学互动友好、紧密结合 CS 案例的 [Stanford CS109: Probability for Computer Scientists](./数学进阶/CS109.md)；想进一步把线性代数打通到 SVD、优化与深度学习，则推荐 Gilbert Strang 亲授的 18.06 续作 [MIT 18.065](./数学进阶/MIT18.065.md)。
 
 #### 数值分析
 
@@ -150,6 +152,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### Java
 
+- [University of Helsinki: Java Programming MOOC](编程入门/Java/Helsinki-Java.md)（现代 Java 首选，含本地自动评测）
 - [MIT 6.092: Introduction To Programming In Java](编程入门/Java/MIT%206.092.md)
 
 #### Python
@@ -165,7 +168,12 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### Rust
 
+- [Google: Comprehensive Rust](编程入门/Rust/Comprehensive-Rust.md)
 - [Stanford CS110L: Safety in Systems Programming](编程入门/Rust/CS110L.md)
+
+#### Go
+
+- [Go 语言实战入门 (A Tour of Go + Learn Go with Tests)](编程入门/Go/LearnGo.md)
 
 #### OCaml
 
@@ -175,7 +183,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### 电路基础
 
-作为计算机系的学生，了解一些基础的电路知识，感受从传感器收集数据到数据分析再到算法预测整条流水线，对于后续知识的学习以及计算思维的培养还是很有帮助的。[EE16A&B: Designing Information Devices and Systems I&II](./电子基础/EE16.md) 是伯克利 EE 学生的大一入门课，其中 EE16A 注重通过电路从实际环境中收集和分析数据，而 EE16B 则侧重从这些收集到的数据进行分析并做出预测行为。
+作为计算机系的学生，了解一些基础的电路知识，感受从传感器收集数据到数据分析再到算法预测整条流水线，对于后续知识的学习以及计算思维的培养还是很有帮助的。[EE16A&B: Designing Information Devices and Systems I&II](./电子基础/EE16.md) 是伯克利 EE 学生的大一入门课。若希望进一步深入 SystemVerilog、FPGA 硬件加速与芯片数字设计实战，推荐 [MIT 6.205 & UCB EECS 151](./电子基础/MIT6.205.md)。
 
 #### 信号与系统
 
@@ -193,7 +201,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 以上两门课程都是基于 Java 语言，如果你想学习 C/C++ 描述的版本，可以参考斯坦福的数据结构与基础算法课程 [Stanford CS106B/X: Programming Abstractions](编程入门/cpp/CS106B_CS106X.md)。偏好 Python 的同学可以学习 MIT 的算法入门课 [MIT 6.006: Introduction to Algorithms](数据结构与算法/6.006.md)
 
-对一些更高级的算法以及 NP 问题感兴趣的同学可以学习伯克利的算法设计与分析课程 [UCB CS170: Efficient Algorithms and Intractable Problems](数据结构与算法/CS170.md) 或者 MIT 的高阶算法 [MIT 6.046: Design and Analysis of Algorithms](数据结构与算法/6.046.md)。
+对一些更高级的算法以及 NP 问题感兴趣的同学可以学习伯克利的算法设计与分析课程 [UCB CS170: Efficient Algorithms and Intractable Problems](数据结构与算法/CS170.md) 或者 MIT 的高阶算法 [MIT 6.046: Design and Analysis of Algorithms](数据结构与算法/6.046.md)；想挑战研究生级数据结构前沿，还可攻读 Erik Demaine 教授的 [MIT 6.851: Advanced Data Structures](数据结构与算法/MIT6.851.md)。
 
 ### 软件工程
 
@@ -253,9 +261,9 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 #### 分布式系统
 
-在直接动手写高难度分布式实验前，非常推荐先学习 DDIA 作者 Martin Kleppmann 在剑桥大学亲授的 [Cambridge: Distributed Systems](并行与分布式系统/Kleppmann-DS.md)，用 2–3 周彻底建立起关于异步网络、时钟、复制、一致性模型与共识算法的清晰理论直觉。
+在直接动手写高难度分布式实验前，非常推荐先学习 DDIA 作者 Martin Kleppmann 在剑桥大学亲授的 [Cambridge: Distributed Systems](并行与分布式系统/Kleppmann-DS.md) 或 Lindsey Kuper 教授的 [UCSC CSE138](并行与分布式系统/CSE138.md)，建立关于异步网络、时钟、复制、一致性与共识的清晰理论直觉。
 
-随后可以挑战 [MIT 6.5840 (原 6.824): Distributed System](并行与分布式系统/MIT6.824.md)，它和 MIT 6.1810 一样出品自 MIT 大名鼎鼎的 PDOS 实验室，授课老师 Robert Morris 教授曾是一位顶尖黑客，世界上第一个蠕虫病毒 Morris 病毒就是出自他之手。这门课每节课都会精读一篇分布式系统领域的经典论文，并由此传授分布式系统设计与实现的重要原则和关键技术。同时其课程 Project 也是以难度之大而闻名遐迩，5 个编程作业循序渐进带你实现一个基于 Raft 共识算法的 KV-store 框架，让你在痛苦的 debug 中体会并行与分布式带来的随机性和复杂性。
+随后可以挑战 [MIT 6.5840 (原 6.824): Distributed System](并行与分布式系统/MIT6.824.md)，并可结合 [CMU 15-319/619: Cloud Computing](并行与分布式系统/CMU15-319.md) 补齐云原生、Kubernetes 与大规模弹性云架构工程视野。
 
 ### 系统安全
 
@@ -281,7 +289,7 @@ IDE (Integrated Development Environment)：集成开发环境，说白了就是�
 
 大名鼎鼎的 [Stanford CS144: Computer Network](计算机网络/CS144.md)，8 个 Project 带你实现整个 TCP/IP 协议栈。
 
-如果你只是想在理论上对计算机网络有所了解，那么推荐阅读 [UCB CS168](计算机网络/CS168.md) 这门课程配套的[教材](https://textbook.cs168.io/)。
+如果你只是想在理论上对计算机网络有所了解，那么推荐阅读 [UCB CS168](计算机网络/CS168.md) 这门课程配套的[教材](https://textbook.cs168.io/)；对数据中心网络、拥塞控制（BBR）与 SDN 前沿论文复现感兴趣的同学，推荐进阶 [Stanford CS244: Advanced Topics in Networking](计算机网络/CS244.md)。
 
 ### 数据库系统
 
@@ -297,11 +305,19 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 > 没有什么能比自己写个编译器更能加深对编译器的理解了。
 
-理论学习推荐阅读大名鼎鼎的《龙书》。当然动手实践才是掌握编译原理最好的方式，推荐[北京大学编译原理实践](./编译原理/PKU-Compilers.md)课程，丰富的实验配套和循序渐进的文档带你实现一个类C语言到 RISC-V 汇编的编译器。当然编译原理课程目录下也有众多其他优质实验供你选择。
+理论学习推荐阅读大名鼎鼎的《龙书》。当然动手实践才是掌握编译原理最好的方式，推荐[北京大学编译原理实践](./编译原理/PKU-Compilers.md)课程，丰富的实验配套和循序渐进的文档带你实现一个类C语言到 RISC-V 汇编的编译器。想进一步深入现代中后端编译器优化（SSA、数据流分析、LLVM 与加速器 DSL），强推自学神课 [Cornell CS 6120: Advanced Compilers](./编译原理/CS6120.md)。
 
-### Web 开发
+### 理论计算机与形式化验证
 
-前后端开发很少在计算机的培养方案里被重视，但其实掌握这项技能还是好处多多的，例如搭建自己的个人主页，抑或是给自己的课程项目做一个精彩的展示网页。如果你只是想两周速成，那么推荐 [MIT web development course](Web开发/mitweb.md)。如果想系统学习现代全栈开发，首推持续更新的赫尔辛基大学神课 [Full Stack open](Web开发/fullstackopen.md)（含官方中文版，覆盖 React、Node、TypeScript、GraphQL、Docker 与 CI/CD），也可结合 [CS571 Building UI](Web开发/CS571.md) 深入前端交互或参考经典的 [Stanford CS142](Web开发/CS142.md)。
+如果你想探究计算的理论边界、机器验证程序正确性，或切入 2025–2026 爆火的 AI 形式化数学推理，推荐以下三门标杆资源：
+
+- [MIT 18.404J / 6.5400: Theory of Computation](./理论与形式化验证/MIT18.404.md)（Michael Sipser 亲授《计算理论导引》）
+- [UPenn: Software Foundations (Rocq / Coq)](./理论与形式化验证/SoftwareFoundations.md)（形式化验证经典多卷交互教材）
+- [Lean 4 & Mathematics in Lean](./理论与形式化验证/Lean4.md)（现代定理证明与 AI 数学推理基础设施）
+
+### Web 与移动开发
+
+前后端与客户端开发能让你快速把想法变成可交互产品。如果你只是想两周速成，推荐 [MIT web development course](Web开发/mitweb.md)；系统学习现代全栈开发首推 [Full Stack open](Web开发/fullstackopen.md)（React/Node/TS/Docker）或 Python 路线的 [Harvard CS50W](Web开发/CS50W.md)（Django/JS/SQL）；想学习现代移动端开发，强推苹果生态传奇课程 [Stanford CS193p (SwiftUI)](Web开发/CS193p.md)。
 
 ### 计算机图形学
 
@@ -311,11 +327,13 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 - [Games101](计算机图形学/GAMES101.md)
 - [Games103](计算机图形学/GAMES103.md)
 - [Games104（现代游戏引擎）](计算机图形学/GAMES104.md)
+- [Games105（角色动画与物理/RL控制）](计算机图形学/GAMES105.md)
+- [CMU 15-458（Keenan Crane 离散微分几何）](计算机图形学/CMU15-458.md)
 - [Games202](计算机图形学/GAMES202.md)
 
 ### 数据科学
 
-其实数据科学和机器学习与深度学习有着很紧密的联系，但可能更侧重于实践。Berkeley 的 [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) 通过丰富的编程练习让你在实践中掌握各类数据分析工具和算法，并带领你体验从海量的数据集中提取出想要的结果，并对未来的数据或用户的行为做出相应的预测。进阶阶段强烈推荐其姊妹课 [UCB Data 101: Data Engineering](数据科学/Data101.md) 系统掌握大规模数据工程、现代数据仓库与管道设计；如果想学习工业级别的数据挖掘与分析技术，还可以尝试 Stanford 的大数据挖掘课程 [CS246: Mining Massive Data Sets](https://web.stanford.edu/class/cs246/)。
+其实数据科学和机器学习与深度学习有着很紧密的联系，但可能更侧重于实践。Berkeley 的 [UCB Data100: Principles and Techniques of Data Science](数据科学/Data100.md) 通过丰富的编程练习让你在实践中掌握各类数据分析工具和算法，并带领你体验从海量的数据集中提取出想要的结果，并对未来的数据或用户的行为做出相应的预测。进阶阶段强烈推荐其姊妹课 [UCB Data 101: Data Engineering](数据科学/Data101.md)（数据工程）与 [UCB Data 102: Data, Inference, and Decisions](数据科学/Data102.md)（贝叶斯决策、因果与 Bandits），并可配合 [Brady Neal: Introduction to Causal Inference](数据科学/CausalInference.md) 系统攻克因果推断；工业级大数据挖掘还可参考 Stanford [CS246](https://web.stanford.edu/class/cs246/)。
 
 ### 人工智能
 
@@ -340,6 +358,10 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 #### 综合与基础
 
+[MIT 6.S191: Introduction to Deep Learning](深度学习/MIT6.S191.md)（2025–2026 一周高密度全景速通）
+
+[fast.ai: Practical Deep Learning for Coders](深度学习/FastAI.md)（代码先行、自顶向下实战）
+
 [CMU 11-785: Introduction to Deep Learning](深度学习/CMU11-785.md)
 
 [MIT 6.7960: Deep Learning](深度学习/MIT6-7960.md)
@@ -356,11 +378,13 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 [Stanford CS224n: Natural Language Processing](深度学习/CS224n.md)
 
-#### 图神经网络与多模态
+#### 图神经网络、多模态与 AI for Science
 
 [Stanford CS224w: Machine Learning with Graphs](深度学习/CS224w.md)
 
 [CMU 11-777: Multimodal Machine Learning](深度学习/CMU11-777.md)
+
+[MIT 18.337J: Scientific Machine Learning (AI for Science)](深度学习/MIT18.337.md)
 
 #### 强化学习
 
@@ -381,9 +405,14 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 具身智能（Embodied AI）正在成为连接人工智能与物理世界的下一个主战场。如果你希望切入机器人感知、控制与决策方向，建议按以下路线组合学习：
 
+- **低门槛动手实战与 VLA**：[Hugging Face Robotics Course & LeRobot](机器人与具身智能/HF-Robotics.md)（模仿学习、Diffusion Policy、SmolVLA / π0）
 - **三维感知与空间智能**：[CMU 16-825: Learning for 3D Vision](机器人与具身智能/CMU16-825.md)（掌握 NeRF、3D Gaussian Splatting 与可微渲染）
-- **机器人操作与物理控制**：[MIT 6.4210 & 6.8210: Robotic Manipulation & Underactuated Robotics](机器人与具身智能/MIT-Robotics.md)（Russ Tedrake 开源交互式教材与 Drake 仿真）
+- **机器人操作、最优控制与动力学**：[MIT 6.4210 & 6.8210](机器人与具身智能/MIT-Robotics.md) 与 [CMU 16-745: Optimal Control & RL](机器人与具身智能/CMU16-745.md)
 - **决策与策略学习**：[Stanford CS224R: Deep Reinforcement Learning](深度学习/CS224R.md)（覆盖模仿学习、Offline RL 与机器人 VLA 策略）
+
+### 量子计算
+
+面向未来十年的交叉前沿，只要具备线性代数基础即可直接从计算视角入门：[MIT 8.370 & IBM Quantum Learning](量子计算/Quantum.md)（融合 MIT 理论体系与 Qiskit 真机实战）。
 
 
 

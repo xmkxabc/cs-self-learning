@@ -4,7 +4,7 @@
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.0.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.0.0)：2026 全面焕新 —— 全站扩展至 165 个导航条目、100% 中英双语覆盖，新增 27 门 2025–2026 前沿 AI / 具身智能 / 硬核系统新课 🎉🎉**
+**🎉🎉 [Release v2.1.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.1.0)：2026 全面扩容 —— 全站扩展至 192 个导航条目、100% 中英双语覆盖，新增「理论与形式化验证」「量子计算」「AI for Science」「LeRobot 具身实战」「Go/现代Java/Rust」等 27 项新内容 🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
@@ -18,8 +18,9 @@
 | **转码 / 查漏补缺核心系统底座** | 精刷 [CMU CSAPP](./计算机系统基础/CSAPP.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [清华 rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) |
 | **冲刺 2025–2026 大模型与 AI Agents** | 直达 [深度生成模型与大语言模型路线](./深度生成模型/roadmap.md) → [Stanford CS336](./深度生成模型/大语言模型/CS336.md) → [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) → [Hugging Face 实战矩阵](./深度生成模型/大语言模型/HF-Courses.md) → [ARENA AI 安全](./深度生成模型/大语言模型/ARENA.md) |
 | **切入 AI Infra / GPU / MLSys** | [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940](./机器学习系统/EML.md) |
-| **探索机器人与具身智能** | [CMU 16-825 (3D 视觉 / 3DGS)](./机器人与具身智能/CMU16-825.md) → [MIT 6.4210 & 6.8210 (操作与控制)](./机器人与具身智能/MIT-Robotics.md) → [Stanford CS224R (现代 RL / VLA)](./深度学习/CS224R.md) |
-| **升级 AI 时代开发工作流** | [AI 时代开发与学习工具链](./必学工具/AI_Tools.md) → [Stanford CS146S (AI-Native SE)](./软件工程/CS146S.md) → [CMU 17-445 (AI Engineering)](./软件工程/CMU17-445.md) |
+| **探索机器人与具身智能** | [Hugging Face LeRobot 实战](./机器人与具身智能/HF-Robotics.md) → [CMU 16-825 (3D 视觉 / 3DGS)](./机器人与具身智能/CMU16-825.md) → [MIT 6.4210 & 6.8210](./机器人与具身智能/MIT-Robotics.md) / [CMU 16-745](./机器人与具身智能/CMU16-745.md) → [Stanford CS224R](./深度学习/CS224R.md) |
+| **理论计算机、形式化验证与 AI4Science** | [MIT 18.404 (计算理论)](./理论与形式化验证/MIT18.404.md) → [Software Foundations (Rocq)](./理论与形式化验证/SoftwareFoundations.md) → [Lean 4](./理论与形式化验证/Lean4.md) / [MIT 18.337 (SciML)](./深度学习/MIT18.337.md) / [量子计算](./量子计算/Quantum.md) |
+| **升级 AI 时代开发工作流** | [AI 时代工具链](./必学工具/AI_Tools.md) + [开源资源加速指南](./必学工具/Mirror_Acceleration.md) → [Stanford CS146S](./软件工程/CS146S.md) → [CMU 17-445](./软件工程/CMU17-445.md) |
 
 ---
 
@@ -29,7 +30,7 @@
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 140+ 门顶级开源 CS 课程**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 170+ 门顶级开源 CS 课程**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 
