@@ -1,0 +1,40 @@
+name: link-check
+
+on:
+  schedule:
+    # Monthly on the 1st at 04:00 UTC
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  linkChecker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check external links with lychee
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --max-retries 2
+            --timeout 20
+            --accept 200,204,206,403,429
+            --exclude "wallesspku\.space"
+            --exclude "127\.0\.0\.1|localhost"
+            docs/**/*.md README.md
+          fail: false
+
+      - name: Create or update broken-link issue
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "[Maintenance] Monthly External Link Check Report"
+          content-filepath: ./lychee/out.md
+          labels: maintenance, broken-links

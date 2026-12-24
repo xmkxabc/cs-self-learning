@@ -23,10 +23,12 @@ theme:
     - header.autohide
     - navigation.tracking
     - navigation.top
+    - navigation.footer
     - search.highlight
     - search.share
     - search.suggest
     - content.code.annotate
+    - content.code.copy
 
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -56,6 +58,20 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - footnotes
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 plugins:
   - i18n:
@@ -170,7 +186,7 @@ nav:
       - "MIT 18.065: Matrix Methods in Data Analysis & ML": "数学进阶/MIT18.065.md"
       - "UCB CS70: discrete Math and probability theory": "数学进阶/CS70.md"
       - "UCB CS126: probability theory": "数学进阶/CS126.md"
-      - "MIT 6.042J: Mathematics for Computer Science": "数学进阶/6.042J.md"
+      - "MIT 6.1200J (6.042J): Mathematics for Computer Science": "数学进阶/6.042J.md"
       - "MIT18.330: Introduction to numerical analysis": "数学进阶/numerical.md"
       - "Standford EE364A: Convex Optimization": "数学进阶/convex.md"
       - "The Information Theory, Pattern Recognition, and Neural Networks": "数学进阶/The_Information_Theory_Pattern_Recognition_and_Neural_Networks.md"
@@ -210,14 +226,15 @@ nav:
       - "UCB CS61B: Data Structures and Algorithms": "数据结构与算法/CS61B.md"
       - "Coursera: Algorithms I & II": "数据结构与算法/Algo.md"
       - "MIT 6.006: Introduction to Algorithms": "数据结构与算法/6.006.md"
-      - "MIT 6.046: Design and Analysis of Algorithms": "数据结构与算法/6.046.md"
+      - "MIT 6.1220 (6.046): Design and Analysis of Algorithms": "数据结构与算法/6.046.md"
       - "UCB CS170: Efficient Algorithms and Intractable Problems": "数据结构与算法/CS170.md"
       - "MIT 6.851: Advanced Data Structures": "数据结构与算法/MIT6.851.md"
   - 软件工程:
-      - "MIT 6.031: Software Construction": "软件工程/6031.md"
+      - "MIT 6.1020 (6.031): Software Construction": "软件工程/6031.md"
       - "UCB CS169: software engineering": "软件工程/CS169.md"
       - "Stanford CS146S: The Modern Software Developer": "软件工程/CS146S.md"
       - "CMU 17-445/645: Machine Learning in Production / AI Engineering": "软件工程/CMU17-445.md"
+      - "综合项目实战与系统设计 (Projects & System Design)": "软件工程/Projects_SystemDesign.md"
       - "CMU 17-803: Empirical Methods": "软件工程/17803.md"
   - 计算机系统基础:
       - "CMU 15-213: CSAPP": "计算机系统基础/CSAPP.md"
@@ -247,7 +264,8 @@ nav:
       - "Stanford CS253: Web Security": "系统安全/CS253.md"
       - "MIT 6.1600: Foundations of Computer Security": "系统安全/MIT6.1600.md"
       - "MIT 6.5610: Applied Cryptography": "系统安全/MIT6.5610.md"
-      - "MIT 6.858: Computer System Security": "系统安全/MIT6.858.md"
+      - "Stanford CS251: Cryptocurrencies & Blockchain Technologies": "系统安全/CS251.md"
+      - "MIT 6.5660 (6.858): Computer System Security": "系统安全/MIT6.858.md"
       - "ASU CSE365: Introduction to Cybersecurity": "系统安全/CSE365.md"
       - "ASU CSE466: Computer Systems Security": "系统安全/CSE466.md"
       - "SU SEED Labs": "系统安全/SEEDLabs.md"
@@ -298,6 +316,7 @@ nav:
       - "Stanford CS142: Web Applications": "Web开发/CS142.md"
       - "CS571 Building UI (React & React Native)": "Web开发/CS571.md"
       - "Stanford CS193p: Developing Apps for iOS (SwiftUI)": "Web开发/CS193p.md"
+      - "Stanford CS147 & MIT 6.831: HCI & UI Design": "Web开发/HCI.md"
   - 数据科学:
       - "UCB Data100: Principles and Techniques of Data Science": "数据科学/Data100.md"
       - "UCB Data101: Data Engineering": "数据科学/Data101.md"
@@ -334,6 +353,7 @@ nav:
       - "Stanford CS224n: Natural Language Processing": "深度学习/CS224n.md"
       - "Stanford CS224w: Machine Learning with Graphs": "深度学习/CS224w.md"
       - "CMU 11-777: Multimodal Machine Learning": "深度学习/CMU11-777.md"
+      - "CMU 11-751: Speech Recognition & Understanding": "深度学习/CMU11-751.md"
       - "MIT 18.337J: Scientific Machine Learning (AI for Science)": "深度学习/MIT18.337.md"
       - "UCB CS285: Deep Reinforcement Learning": "深度学习/CS285.md"
       - "Stanford CS224R: Deep Reinforcement Learning": "深度学习/CS224R.md"
