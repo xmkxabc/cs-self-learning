@@ -71,6 +71,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/CS571/"/>
     </url>
     <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/Web%E5%BC%80%E5%8F%91/HCI/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/Web%E5%BC%80%E5%8F%91/HCI/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/HCI/"/>
+    </url>
+    <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/Web%E5%BC%80%E5%8F%91/fullstackopen/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -666,6 +673,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/roadmap/"/>
     </url>
     <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-751/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-751/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-751/"/>
+    </url>
+    <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-777/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -923,6 +937,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS161/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS161/"/>
+    </url>
+    <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS251/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS251/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS251/"/>
     </url>
     <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS253/</loc>
@@ -1338,6 +1359,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/CS169/"/>
     </url>
     <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Projects_SystemDesign/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Projects_SystemDesign/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Projects_SystemDesign/"/>
+    </url>
+    <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97/Quantum/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -1413,6 +1441,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/CS571/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/Web%E5%BC%80%E5%8F%91/CS571/"/>
+    </url>
+    <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/HCI/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/HCI/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/Web%E5%BC%80%E5%8F%91/HCI/"/>
     </url>
     <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/fullstackopen/</loc>
@@ -2010,6 +2045,13 @@
         <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%BF%9B%E9%98%B6/roadmap/"/>
     </url>
     <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/en/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-751/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-751/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-751/"/>
+    </url>
+    <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/en/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CMU11-777/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -2267,6 +2309,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS161/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS161/"/>
+    </url>
+    <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/en/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS251/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS251/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS251/"/>
     </url>
     <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/en/%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/CS253/</loc>
@@ -2680,6 +2729,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/CS169/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/CS169/"/>
+    </url>
+    <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Projects_SystemDesign/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Projects_SystemDesign/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/Projects_SystemDesign/"/>
     </url>
     <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/en/%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97/Quantum/</loc>
