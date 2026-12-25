@@ -88,6 +88,7 @@ plugins:
             首页: Home
             如何使用这本书: How To Use The Book
             一个仅供参考的CS学习规划: Guideline
+            课程总表与进度: Course Catalog & Progress
             必学工具: Productivity Toolkit
             翻墙: GFW
             开源与学术资源访问加速指南: Resource Acceleration & Mirrors
@@ -150,6 +151,12 @@ plugins:
       minify_html: true
   - open-in-new-tab:
 
+extra_css:
+  - assets/catalog.css
+
+extra_javascript:
+  - assets/catalog.js
+
 extra:
   social:
     - icon: fontawesome/brands/github
@@ -159,6 +166,7 @@ nav:
   - 首页: "index.md"
   - 如何使用这本书: "使用指南.md"
   - 一个仅供参考的CS学习规划: "CS学习规划.md"
+  - 课程总表与进度: "课程总表与进度.md"
   - 必学工具:
       - 翻墙: "必学工具/翻墙.md"
       - 开源与学术资源访问加速指南: "必学工具/Mirror_Acceleration.md"

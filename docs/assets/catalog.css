@@ -1,0 +1,171 @@
+.csdiy-catalog {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.csdiy-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.csdiy-stat-card {
+  padding: 0.85rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-code-bg-color);
+}
+
+.csdiy-stat-label {
+  font-size: 0.72rem;
+  color: var(--md-default-fg-color--light);
+  margin-bottom: 0.25rem;
+}
+
+.csdiy-stat-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--md-primary-fg-color);
+}
+
+.csdiy-progress-wrap {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--md-default-fg-color--lightest);
+  overflow: hidden;
+  margin-bottom: 1.1rem;
+}
+
+.csdiy-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: var(--md-primary-fg-color);
+  transition: width 0.25s ease;
+}
+
+.csdiy-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+
+.csdiy-controls input[type="search"],
+.csdiy-controls select {
+  padding: 0.45rem 0.65rem;
+  border-radius: 0.35rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.8rem;
+}
+
+.csdiy-controls input[type="search"] {
+  flex: 1 1 220px;
+  min-width: 180px;
+}
+
+.csdiy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.csdiy-btn {
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.35rem;
+  border: 1px solid var(--md-primary-fg-color);
+  background: transparent;
+  color: var(--md-primary-fg-color);
+  cursor: pointer;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.csdiy-btn:hover {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+.csdiy-btn-danger {
+  border-color: #d9534f;
+  color: #d9534f;
+}
+
+.csdiy-btn-danger:hover {
+  background: #d9534f;
+  color: #fff;
+}
+
+.csdiy-count-hint {
+  margin-left: auto;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.78rem;
+}
+
+.csdiy-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.45rem;
+}
+
+.csdiy-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 !important;
+}
+
+.csdiy-table th,
+.csdiy-table td {
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.csdiy-table th {
+  background: var(--md-code-bg-color);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.csdiy-cat-badge {
+  display: inline-block;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  background: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  white-space: nowrap;
+}
+
+.csdiy-status-select {
+  padding: 0.25rem 0.4rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.75rem;
+}
+
+.csdiy-status-done {
+  border-color: #2e7d32 !important;
+  color: #2e7d32 !important;
+  font-weight: 600;
+}
+
+.csdiy-status-doing {
+  border-color: #ef6c00 !important;
+  color: #ef6c00 !important;
+  font-weight: 600;
+}
+
+.csdiy-status-plan {
+  border-color: #1565c0 !important;
+  color: #1565c0 !important;
+}
