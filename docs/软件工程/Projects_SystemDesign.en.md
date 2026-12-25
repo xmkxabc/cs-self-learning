@@ -2,9 +2,11 @@
 
 ## Overview
 
+- Offered by: Curated Open-Source Community
 - Target Audience: Learners who have completed core foundations (DSA + at least one systems/DB/networking course) and want portfolio-grade projects or systematic preparation for engineering interviews
 - Programming Languages: Any production language (C++, Go, Rust, Python, TypeScript, Java)
 - Difficulty: 🌟🌟🌟 – 🌟🌟🌟🌟🌟
+- Estimated Hours: Self-paced (30–100+ hours)
 - Last Verified: 2026
 - Status: Actively Maintained
 

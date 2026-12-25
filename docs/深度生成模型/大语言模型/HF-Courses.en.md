@@ -24,5 +24,6 @@ Complementing theory-heavy university lectures, Hugging Face's 2025–2026 open 
 
 - AI Agents Course: <https://huggingface.co/learn/agents-course>
 - MCP Course: <https://huggingface.co/learn/mcp-course>
-- Reasoning Course: <https://huggingface.co/learn/reasoning-course> (Portal: <https://huggingface.co/reasoning-course>)
+- Reasoning Course (Portal & Open-R1 Curriculum): <https://huggingface.co/reasoning-course>
+- LLM Course (Foundations & Fine-Tuning): <https://huggingface.co/learn/llm-course>
 - Smol Course (GitHub): <https://github.com/huggingface/smol-course>

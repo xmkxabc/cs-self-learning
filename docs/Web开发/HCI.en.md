@@ -18,5 +18,5 @@ Great engineers understand not only how systems work internally, but how humans 
 
 ## Course Resources
 
-- Stanford CS147 Website: <https://hci.stanford.edu/courses/cs147/>
-- MIT 6.831 Course Portal & Notes: <http://web.mit.edu/6.831/>
+- Stanford CS147 Website: <https://hci.stanford.edu/courses/cs147/2026/au/>
+- MIT 6.813 / 6.831 Lecture Notes: <https://web.mit.edu/6.813/www/sp18/> (MIT OCW Archive: <https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/>)

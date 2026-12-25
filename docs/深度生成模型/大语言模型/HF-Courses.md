@@ -24,5 +24,6 @@
 
 - AI Agents Course：<https://huggingface.co/learn/agents-course>
 - MCP Course：<https://huggingface.co/learn/mcp-course>
-- Reasoning Course：<https://huggingface.co/learn/reasoning-course>（组织主页：<https://huggingface.co/reasoning-course>）
+- Reasoning Course（组织主页与 Open-R1 教材）：<https://huggingface.co/reasoning-course>
+- LLM Course（基础与微调总入口）：<https://huggingface.co/learn/llm-course>
 - Smol Course（GitHub 开源课程）：<https://github.com/huggingface/smol-course>

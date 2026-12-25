@@ -13,7 +13,7 @@ scoop install nodejs
 
 ## 安装 Scoop
 
-Scoop 需要 [Windows PowerShell 5.1](https://aka.ms/wmf5download) 或者 [PowerShell](https://aka.ms/powershell) 作为运行环境，如果你使用的是 Windows 10 及以上版本，Windows PowerShell 是内置在系统中的。而 Windows 7 内置的 Windows PowerShell 版本过于陈旧，你需要手动安装新版本的 PowerShell。
+Scoop 需要 [PowerShell](https://learn.microsoft.com/powershell/)（Windows 10/11 内置 Windows PowerShell 5.1，或新版 PowerShell 7+）作为运行环境。如果你仍在使用旧版系统，请先从微软官方文档安装最新 PowerShell。
 
 > 由于发现很多同学在设置 Windows 用户时使用了中文用户名，导致了用户目录也变成了中文名。如果按照 Scoop 的默认方式将软件安装到用户目录下，可能会造成部分软件执行错误。所以这里推荐安装到自定义目录，如果需要其他安装方式请参考： [ScoopInstaller/Install](https://github.com/ScoopInstaller/Install)
 

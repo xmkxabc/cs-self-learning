@@ -18,5 +18,5 @@
 
 ## 课程资源
 
-- Stanford CS147 课程主页：<https://hci.stanford.edu/courses/cs147/>
-- MIT 6.831 开源课程讲义与资料：<http://web.mit.edu/6.831/>
+- Stanford CS147 课程主页：<https://hci.stanford.edu/courses/cs147/2026/au/>
+- MIT 6.813 / 6.831 开源课程讲义：<https://web.mit.edu/6.813/www/sp18/>（MIT OCW 存档：<https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/>）
