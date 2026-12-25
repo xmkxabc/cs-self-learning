@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xmkxabc.github.io/cs-self-learning/sitemap.xml
+# LLM-friendly index: https://xmkxabc.github.io/cs-self-learning/llms.txt
