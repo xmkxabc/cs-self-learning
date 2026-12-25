@@ -5,26 +5,26 @@
 
 .csdiy-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 0.75rem;
-  margin-bottom: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 0.9rem;
 }
 
 .csdiy-stat-card {
-  padding: 0.85rem 1rem;
+  padding: 0.75rem 0.9rem;
   border-radius: 0.5rem;
   border: 1px solid var(--md-default-fg-color--lightest);
   background: var(--md-code-bg-color);
 }
 
 .csdiy-stat-label {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   color: var(--md-default-fg-color--light);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.2rem;
 }
 
 .csdiy-stat-value {
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--md-primary-fg-color);
 }
@@ -45,6 +45,104 @@
   transition: width 0.25s ease;
 }
 
+/* Personalized Study Plan Generator */
+.csdiy-planner {
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  background: var(--md-code-bg-color);
+  overflow: hidden;
+}
+
+.csdiy-planner > summary {
+  cursor: pointer;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--md-default-fg-color);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.csdiy-planner > summary::-webkit-details-marker {
+  display: none;
+}
+
+.csdiy-planner-body {
+  padding: 0 1rem 1rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.csdiy-planner-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  margin: 0.85rem 0;
+}
+
+.csdiy-planner-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.csdiy-planner-controls select {
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.35rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.78rem;
+}
+
+.csdiy-planner-controls input[type="range"] {
+  width: 130px;
+  accent-color: var(--md-primary-fg-color);
+}
+
+.csdiy-planner-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  margin-bottom: 0.75rem;
+  font-size: 0.78rem;
+}
+
+.csdiy-planner-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.csdiy-planner-list li {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.csdiy-planner-tag {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+}
+
+/* Catalog filters & table */
 .csdiy-controls {
   display: flex;
   flex-wrap: wrap;
@@ -90,6 +188,15 @@
 .csdiy-btn:hover {
   background: var(--md-primary-fg-color);
   color: var(--md-primary-bg-color);
+}
+
+.csdiy-btn-primary {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+.csdiy-btn-primary:hover {
+  opacity: 0.9;
 }
 
 .csdiy-btn-danger {
@@ -168,4 +275,81 @@
 .csdiy-status-plan {
   border-color: #1565c0 !important;
   color: #1565c0 !important;
+}
+
+/* Inline Course Detail Page Progress Bar */
+.csdiy-inline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.85rem;
+  margin: 0.5rem 0 1.25rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-code-bg-color);
+  font-size: 0.76rem;
+}
+
+.csdiy-inline-label {
+  font-weight: 700;
+  color: var(--md-default-fg-color--light);
+  margin-right: 0.25rem;
+}
+
+.csdiy-inline-pills {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.csdiy-pill {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  font-size: 0.73rem;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.csdiy-pill:hover {
+  border-color: var(--md-primary-fg-color);
+}
+
+.csdiy-pill.active[data-status="none"] {
+  background: var(--md-default-fg-color--light);
+  border-color: var(--md-default-fg-color--light);
+  color: var(--md-default-bg-color);
+  font-weight: 600;
+}
+
+.csdiy-pill.active[data-status="plan"] {
+  background: #1565c0;
+  border-color: #1565c0;
+  color: #fff;
+  font-weight: 600;
+}
+
+.csdiy-pill.active[data-status="doing"] {
+  background: #ef6c00;
+  border-color: #ef6c00;
+  color: #fff;
+  font-weight: 600;
+}
+
+.csdiy-pill.active[data-status="done"] {
+  background: #2e7d32;
+  border-color: #2e7d32;
+  color: #fff;
+  font-weight: 600;
+}
+
+.csdiy-inline-link {
+  margin-left: auto;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: none;
 }

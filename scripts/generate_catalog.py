@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Generate interactive course catalog pages (zh/en) and docs/llms.txt from mkdocs.yml and docs/.
+"""Generate interactive course catalog pages (zh/en), course index JSON, and docs/llms.txt.
 
 Outputs:
   - docs/课程总表与进度.md
   - docs/课程总表与进度.en.md
+  - docs/assets/courses-index.json
   - docs/llms.txt
 
 Usage:
-  python scripts/generate_catalog.py
+  python scripts/generate_catalog.py          # Generate/update files
+  python scripts/generate_catalog.py --check  # Verify files are up to date (CI gate)
 """
 
 from __future__ import annotations
@@ -15,12 +17,21 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 from urllib.parse import quote
 import yaml
 
 
 SITE_BASE = "https://xmkxabc.github.io/cs-self-learning/"
-SKIP_SECTIONS = {"首页", "如何使用这本书", "一个仅供参考的CS学习规划", "课程总表与进度", "必学工具", "好书推荐", "致敬原著"}
+SKIP_SECTIONS = {
+    "首页",
+    "如何使用这本书",
+    "一个仅供参考的CS学习规划",
+    "课程总表与进度",
+    "必学工具",
+    "好书推荐",
+    "致敬原著",
+}
 
 
 class SafeTagLoader(yaml.SafeLoader):
@@ -32,8 +43,36 @@ SafeTagLoader.add_multi_constructor(
 )
 
 
+def parse_hours_num(hours_str: str) -> int:
+    """Parse an estimated study-hour integer from free-form ZH/EN text (0 if unspecified)."""
+    if not hours_str or hours_str == "—":
+        return 0
+    s = hours_str.replace("～", "-").replace("–", "-").replace("—", "-").replace("至", "-")
+    # Handle "每周 X 小时 ... 持续 N 周" / "X hrs/week ... N weeks"
+    wk_m = re.search(r"(\d+)\s*(?:周|weeks?)", s, re.IGNORECASE)
+    if wk_m and ("每周" in s or "/week" in s.lower()):
+        weeks = int(wk_m.group(1))
+        nums = [int(x) for x in re.findall(r"\d+", s) if int(x) != weeks]
+        if nums:
+            avg_per_wk = sum(nums[:2]) / min(len(nums), 2) if len(nums) >= 2 else nums[0]
+            return int(round(avg_per_wk * weeks))
+    # Range like "50-70"
+    rng = re.search(r"(\d+)\s*-\s*(\d+)", s)
+    if rng:
+        a, b = int(rng.group(1)), int(rng.group(2))
+        if 1 <= a <= 500 and 1 <= b <= 500:
+            return int(round((a + b) / 2))
+    # Single number like "100 小时", "50h+", "约 19 小时"
+    m = re.search(r"(\d+)", s)
+    if m:
+        val = int(m.group(1))
+        if 1 <= val <= 500:
+            return val
+    return 0
+
+
 def extract_metadata(md_text: str, is_en: bool) -> dict[str, object]:
-    """Extract university, languages, difficulty, hours, status, and summary from a course page."""
+    """Extract university, languages, difficulty, hours, and summary from a course page."""
     lines = md_text.splitlines()
 
     def find_field(patterns: list[str]) -> str:
@@ -43,7 +82,6 @@ def extract_metadata(md_text: str, is_en: bool) -> dict[str, object]:
                 m = re.match(rf"^(?:{pat})\s*[:：]\s*(.+)$", cleaned, re.IGNORECASE)
                 if m:
                     val = m.group(1).strip()
-                    # Strip markdown links [text](url) -> text
                     val = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", val)
                     return val
         return ""
@@ -68,11 +106,11 @@ def extract_metadata(md_text: str, is_en: bool) -> dict[str, object]:
             stars = int(m.group(1))
     stars = min(max(stars, 0), 5)
 
-    hours = find_field(["预计学时", "课程时长", "Class Hours?", "Estimated Hours", "Estimated Study Time"])
-    if not hours:
-        hours = "—"
+    hours_full = find_field(["预计学时", "课程时长", "Class Hours?", "Estimated Hours", "Estimated Study Time", "Estimated Workload", "Learning Hours", "Estimated Time Commitment"])
+    hours = hours_full if hours_full else "—"
     if len(hours) > 28:
         hours = hours[:26].rstrip(" ,;，；") + "…"
+    hours_num = parse_hours_num(hours_full)
 
     # Normalize language buckets from untruncated text for clean dropdown filtering
     lang_low = lang_full.lower()
@@ -123,12 +161,12 @@ def extract_metadata(md_text: str, is_en: bool) -> dict[str, object]:
         "langTags": lang_tags,
         "stars": stars,
         "hours": hours,
+        "hoursNum": hours_num,
         "summary": summary,
     }
 
 
 def make_relative_url(rel_md_path: str) -> str:
-    """Convert docs-relative .md path into a clean relative directory URL from a top-level page."""
     if rel_md_path == "index.md":
         return "../"
     no_ext = rel_md_path[:-3]
@@ -144,7 +182,6 @@ def make_abs_url(rel_md_path: str, lang: str = "zh") -> str:
 
 
 def collect_nav_items(cfg: dict) -> tuple[list[dict], list[tuple[str, list[tuple[str, str]]]]]:
-    """Return (flat_courses, all_sections_for_llms)."""
     translations: dict[str, str] = {}
     for plugin in cfg.get("plugins", []):
         if isinstance(plugin, dict) and "i18n" in plugin:
@@ -155,7 +192,7 @@ def collect_nav_items(cfg: dict) -> tuple[list[dict], list[tuple[str, list[tuple
     courses: list[dict] = []
     all_sections: list[tuple[str, list[tuple[str, str]]]] = []
 
-    def flatten(node, top_zh: str, sub_zh: str = "") -> list[tuple[str, str]]:
+    def flatten(node, top_zh: str) -> list[tuple[str, str]]:
         items: list[tuple[str, str]] = []
         if isinstance(node, list):
             for entry in node:
@@ -164,7 +201,7 @@ def collect_nav_items(cfg: dict) -> tuple[list[dict], list[tuple[str, list[tuple
                         if isinstance(v, str):
                             items.append((k, v))
                         else:
-                            items.extend(flatten(v, top_zh, k))
+                            items.extend(flatten(v, top_zh))
         elif isinstance(node, str):
             items.append((top_zh, node))
         return items
@@ -185,6 +222,7 @@ def collect_nav_items(cfg: dict) -> tuple[list[dict], list[tuple[str, list[tuple
                 courses.append(
                     {
                         "id": path,
+                        "slug": path[:-3],
                         "catZh": section_zh,
                         "catEn": section_en,
                         "titleZh": title_zh,
@@ -202,11 +240,12 @@ def render_catalog_page(courses_data: list[dict], is_en: bool) -> str:
 
 本页面由 [scripts/generate_catalog.py](https://github.com/xmkxabc/cs-self-learning/blob/main/scripts/generate_catalog.py) 自动从全站课程文档解析生成，收录全部 **{len(courses_data)} 门** 开源课程。
 
-!!! tip "本地进度自动保存"
-    点击任意课程右侧的状态下拉框，即可标记 **未开始 / 想学 / 在学 / 已通关**。所有记录保存在浏览器本地 `localStorage`（中英文页面共享同一份进度），支持随时导出 JSON 备份或跨设备导入恢复。
+!!! tip "全站联动打卡 & 个性化计划生成"
+    1. **本地进度同步**：无论在本页表格还是在**任意单门课程详情页顶部**标记 **未开始 / 想学 / 在学 / 已通关**，进度都会实时同步至浏览器 `localStorage`（中英文站点共享），并自动汇总已投入/计划学时；
+    2. **个性化学习计划生成器**：展开下方「🧭 个性化学习计划生成器」，选择目标赛道与每周可投入时长，即可估算完成周期、一键加入「想学」或导出为 Markdown / Notion 清单。
 
 <div id="csdiy-catalog-app" class="csdiy-catalog" data-lang="zh">
-  <noscript>请启用 JavaScript 以使用交互式筛选与学习进度追踪功能。</noscript>
+  <noscript>请启用 JavaScript 以使用交互式筛选、学习计划生成与进度追踪功能。</noscript>
 </div>
 
 <script id="csdiy-catalog-data" type="application/json">
@@ -217,11 +256,12 @@ def render_catalog_page(courses_data: list[dict], is_en: bool) -> str:
 
 Auto-generated from the repository's course catalog via [scripts/generate_catalog.py](https://github.com/xmkxabc/cs-self-learning/blob/main/scripts/generate_catalog.py), indexing all **{len(courses_data)}** curated open CS courses.
 
-!!! tip "Local-First Progress Tracking"
-    Mark any course as **Not Started / Planned / In Progress / Completed**. Your progress is stored locally in your browser's `localStorage` (shared across Chinese and English views) and can be exported or imported as JSON anytime.
+!!! tip "Site-Wide Progress Sync & Personalized Study Planner"
+    1. **Local-First Progress Tracking**: Mark any course as **Not Started / Planned / In Progress / Completed** either here or directly from the **inline progress bar at the top of any course page**. Progress syncs locally via `localStorage` (shared across ZH/EN) with automatic hour totals and JSON backup;
+    2. **Study Plan Generator**: Open the **🧭 Personalized Study Plan Generator** below to pick your track and weekly hours, estimate weeks to completion, add courses to *Planned* in one click, or export a Markdown checklist.
 
 <div id="csdiy-catalog-app" class="csdiy-catalog" data-lang="en">
-  <noscript>Please enable JavaScript to use the interactive filter and progress tracker.</noscript>
+  <noscript>Please enable JavaScript to use the interactive filter, study planner, and progress tracker.</noscript>
 </div>
 
 <script id="csdiy-catalog-data" type="application/json">
@@ -232,7 +272,6 @@ Auto-generated from the repository's course catalog via [scripts/generate_catalo
 
 def render_llms_txt(
     all_sections: list[tuple[str, list[tuple[str, str]]]],
-    docs_dir: str,
     course_meta: dict[str, dict],
 ) -> str:
     out: list[str] = [
@@ -270,6 +309,7 @@ def render_llms_txt(
 
 
 def main() -> int:
+    check_mode = "--check" in sys.argv[1:]
     repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     mkdocs_path = os.path.join(repo_root, "mkdocs.yml")
     docs_dir = os.path.join(repo_root, "docs")
@@ -281,6 +321,7 @@ def main() -> int:
 
     zh_records: list[dict] = []
     en_records: list[dict] = []
+    index_by_slug: dict[str, dict] = {}
     meta_by_path: dict[str, dict] = {}
 
     for c in courses:
@@ -294,6 +335,9 @@ def main() -> int:
         m_en = extract_metadata(en_txt, is_en=True)
         meta_by_path[c["id"]] = m_zh
 
+        hours_num = m_zh["hoursNum"] or m_en["hoursNum"] or 0
+        stars = m_zh["stars"] or m_en["stars"]
+
         zh_records.append(
             {
                 "id": c["id"],
@@ -303,8 +347,9 @@ def main() -> int:
                 "org": m_zh["org"],
                 "lang": m_zh["lang"],
                 "langTags": m_zh["langTags"],
-                "stars": m_zh["stars"] or m_en["stars"],
+                "stars": stars,
                 "hours": m_zh["hours"],
+                "hoursNum": hours_num,
             }
         )
         en_records.append(
@@ -316,23 +361,49 @@ def main() -> int:
                 "org": m_en["org"] if m_en["org"] != "—" else m_zh["org"],
                 "lang": m_en["lang"] if m_en["lang"] != "—" else m_zh["lang"],
                 "langTags": m_en["langTags"] if m_en["lang"] != "—" else m_zh["langTags"],
-                "stars": m_en["stars"] or m_zh["stars"],
+                "stars": stars,
                 "hours": m_en["hours"] if m_en["hours"] != "—" else m_zh["hours"],
+                "hoursNum": hours_num,
             }
         )
+        index_by_slug[c["slug"]] = {
+            "id": c["id"],
+            "hoursNum": hours_num,
+        }
 
-    zh_out = os.path.join(docs_dir, "课程总表与进度.md")
-    en_out = os.path.join(docs_dir, "课程总表与进度.en.md")
-    llms_out = os.path.join(docs_dir, "llms.txt")
+    expected_files = {
+        os.path.join(docs_dir, "课程总表与进度.md"): render_catalog_page(zh_records, is_en=False),
+        os.path.join(docs_dir, "课程总表与进度.en.md"): render_catalog_page(en_records, is_en=True),
+        os.path.join(docs_dir, "assets", "courses-index.json"): json.dumps(
+            index_by_slug, ensure_ascii=False, separators=(",", ":")
+        ) + "\n",
+        os.path.join(docs_dir, "llms.txt"): render_llms_txt(all_sections, meta_by_path),
+    }
 
-    with open(zh_out, "w", encoding="utf-8", newline="\n") as f:
-        f.write(render_catalog_page(zh_records, is_en=False))
-    with open(en_out, "w", encoding="utf-8", newline="\n") as f:
-        f.write(render_catalog_page(en_records, is_en=True))
-    with open(llms_out, "w", encoding="utf-8", newline="\n") as f:
-        f.write(render_llms_txt(all_sections, docs_dir, meta_by_path))
+    if check_mode:
+        drifted: list[str] = []
+        for path, expected in expected_files.items():
+            if not os.path.isfile(path):
+                drifted.append(os.path.relpath(path, repo_root))
+                continue
+            actual = open(path, encoding="utf-8").read().replace("\r\n", "\n")
+            if actual != expected:
+                drifted.append(os.path.relpath(path, repo_root))
+        if drifted:
+            print("ERROR: Generated catalog / llms.txt files are out of sync:")
+            for p in drifted:
+                print(f"  - {p}")
+            print("Run `python scripts/generate_catalog.py` and commit the updated files.")
+            return 1
+        print(f"Catalog & llms.txt sync check passed ({len(courses)} courses).")
+        return 0
 
-    print(f"Generated catalog ({len(courses)} courses) and docs/llms.txt successfully.")
+    for path, content in expected_files.items():
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(content)
+
+    print(f"Generated catalog ({len(courses)} courses), courses-index.json, and docs/llms.txt successfully.")
     return 0
 
 
