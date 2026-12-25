@@ -1,0 +1,76 @@
+name: 推荐新课程 / Recommend a Course
+description: 推荐优质开源 CS 课程加入《CS自学指南》（2025–2026 前沿或经典课程）
+title: "[Course] "
+labels: ["course-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐优质开源课程！请尽可能提供可直接公开访问的官网、视频与实验链接，便于快速核验与中英双语收录。
+  - type: input
+    id: course_name
+    attributes:
+      label: 课程全称与编号 / Course Name & Code
+      placeholder: 例如：Stanford CS336: Language Modeling from Scratch
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: 开设院校或机构 / Institution
+      placeholder: 例如：Stanford / MIT / CMU / UC Berkeley / Hugging Face
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属板块 / Category
+      options:
+        - 必学工具 / Productivity Toolkit
+        - 数学基础与进阶 / Mathematics
+        - 编程入门 / Fundamental Programming
+        - 数据结构与算法 / DSA
+        - 软件工程 / Software Engineering
+        - 计算机系统与体系结构 / Systems & Architecture
+        - 操作系统 / Operating Systems
+        - 并行与分布式系统 / Parallel & Distributed Systems
+        - 计算机系统安全 / Computer Security
+        - 计算机网络 / Computer Networking
+        - 数据库系统 / Database Systems
+        - 编译原理与编程语言 / Compilers & PL
+        - 理论与形式化验证 / Theory & Formal Verification
+        - 计算机图形学 / Computer Graphics
+        - Web 与移动开发 / Web & Mobile Development
+        - 数据科学 / Data Science
+        - 人工智能与机器学习 / AI & ML
+        - 机器学习系统 / ML Systems
+        - 深度学习 / Deep Learning
+        - 深度生成模型与大语言模型 / Deep Generative Models & LLMs
+        - 机器人与具身智能 / Robotics & Embodied AI
+        - 量子计算 / Quantum Computing
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: 课程主页链接 / Official Course Homepage
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: 公开资源链接 / Open Resources (Videos, Assignments, Textbooks, GitHub)
+      placeholder: |
+        - 视频链接：...
+        - 作业/实验仓库：...
+        - 配套讲义/教材：...
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由与课程亮点 / Why this course?
+      placeholder: 请简述课程内容、前置要求、预计学时以及为何值得推荐给自学者。
+    validations:
+      required: true

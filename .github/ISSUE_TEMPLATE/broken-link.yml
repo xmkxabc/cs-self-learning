@@ -1,0 +1,33 @@
+name: 反馈失效链接或过期内容 / Report Broken Link or Outdated Info
+description: 反馈课程官网 404、视频下架、作业失效或需要更新到新学期版本
+title: "[Broken Link] "
+labels: ["broken-links"]
+body:
+  - type: input
+    id: page_path
+    attributes:
+      label: 问题所在页面 / Page URL or Markdown Path
+      placeholder: 例如：docs/数据库系统/15445.md 或 https://xmkxabc.github.io/cs-self-learning/...
+    validations:
+      required: true
+  - type: input
+    id: broken_url
+    attributes:
+      label: 失效或过期链接 / Broken or Outdated URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: replacement_url
+    attributes:
+      label: 新链接建议（可选）/ Suggested Replacement URL (optional)
+      placeholder: https://...
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充说明 / Additional Context
+      placeholder: 例如：返回 404、已迁移至 2026 春季学期主页、中文/英文页不同步等。
+    validations:
+      required: false

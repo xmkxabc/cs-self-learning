@@ -14,7 +14,7 @@ jobs:
   linkChecker:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Check external links with lychee
         id: lychee
@@ -23,18 +23,33 @@ jobs:
           args: >-
             --verbose
             --no-progress
+            --scheme http
+            --scheme https
+            --extensions md
             --max-retries 2
             --timeout 20
             --accept 200,204,206,403,429
             --exclude "wallesspku\.space"
             --exclude "127\.0\.0\.1|localhost"
-            docs/**/*.md README.md
+            docs README.md
           fail: false
 
-      - name: Create or update broken-link issue
-        if: steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@v5
-        with:
-          title: "[Maintenance] Monthly External Link Check Report"
-          content-filepath: ./lychee/out.md
-          labels: maintenance, broken-links
+      - name: Print lychee markdown summary
+        if: always()
+        run: |
+          if [ -f ./lychee/out.md ]; then
+            cat ./lychee/out.md
+          fi
+
+      - name: Open or comment broken-link issue on scheduled runs
+        if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="[Maintenance] Monthly External Link Check Report"
+          EXISTING=$(gh issue list --state open --search "in:title \"${TITLE}\"" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file ./lychee/out.md
+          else
+            gh issue create --title "$TITLE" --body-file ./lychee/out.md
+          fi
