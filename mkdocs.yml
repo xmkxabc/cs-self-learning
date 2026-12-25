@@ -6,6 +6,7 @@ site_description: >-
 
 repo_name: cs-self-learning
 repo_url: https://github.com/xmkxabc/cs-self-learning/
+edit_uri: edit/main/docs/
 
 copyright: Copyright &copy; 2021-present <a href="https://github.com/PKUFlyingPig" target="_blank" rel="noopener noreferrer">PKUFlyingPig</a> &amp; <a href="https://github.com/xmkxabc" target="_blank" rel="noopener noreferrer">xmkxabc</a>
 
@@ -24,11 +25,14 @@ theme:
     - navigation.tracking
     - navigation.top
     - navigation.footer
+    - toc.follow
     - search.highlight
     - search.share
     - search.suggest
     - content.code.annotate
     - content.code.copy
+    - content.action.edit
+    - content.action.view
 
   palette:
     - media: "(prefers-color-scheme: light)"

@@ -41,11 +41,11 @@
 - **硬核系统、数学/数据科学、高阶编译与图形学补齐**
   - 新增 **清华大学 rCore / ArceOS**、**“一生一芯 (YSYX)” & NJU PA**、**MIT 6.205 & UCB EECS 151 (FPGA/IC)**、**Stanford CS111**、**Cornell CS 6120 (高级编译器)**、**MIT 6.851 (高级数据结构)**、**CMU 15-721**、**Cambridge Distributed Systems**、**UCSC CSE138**、**CMU 15-319 (云计算)**、**Stanford CS244**、**MIT 18.065**、**Stanford CS109**、**UCB Data 101 & Data 102**、**Brady Neal 因果推断**、**GAMES104 & GAMES105**、**CMU 15-458 (离散微分几何)**、**MIT 6.S191**、**fast.ai**、**Stanford CS253** 与 **MIT 6.5610**。
   - 全面刷新 **CMU 15-445**、**Stanford CS224n**、**UCB CS285**、**NJU OS**、**MIT 6.5940**、**Full Stack open**、**Data 100** 及全部机器学习进阶页面。
-- **产品化交互体验、AI 索引与工程化门禁**
-  - 新增 **[交互式课程总表与学习进度追踪](./docs/课程总表与进度.md)**：由 [scripts/generate_catalog.py](./scripts/generate_catalog.py) 自动生成，支持关键词搜索、板块 / 编程语言 / 难度星级 / 学习状态多维筛选，内置浏览器 `localStorage` 本地进度打卡（中英双语互通）与 JSON 导入导出。
-  - 新增符合 `llmstxt.org` 规范的 **[docs/llms.txt](./docs/llms.txt)**，支持直接投喂给 ChatGPT / Claude / Gemini / Cursor 等 AI 助手规划个性化自学路径。
-  - 启用 Material for MkDocs **Mermaid 可视化路线图**、**代码块一键复制**、Admonition 提示框与底部上下页导航，大幅提升在线浏览体验。
-  - 新增自动化校验脚本 [scripts/check_docs.py](./scripts/check_docs.py)、GitHub Actions PR 严格构建门禁（[.github/workflows/ci.yml](./.github/workflows/ci.yml)）、月度定时外部死链巡检工作流（[.github/workflows/link-check.yml](./.github/workflows/link-check.yml)）以及结构化 Issue / PR 贡献模板。
+- **产品化交互体验、学习计划生成、AI 索引与工程化门禁**
+  - 新增 **[交互式课程总表与学习进度追踪](./docs/课程总表与进度.md)** 与**全站 172 个课程详情页内联进度条**：支持在总表或任意课程页一键标记进度（浏览器 `localStorage` 中英互通）、自动汇总已学/待学估算学时，并内置**个性化学习计划生成器**（按 6 大方向与每周学时估算周数、一键加入「想学」或导出 Markdown 清单）。
+  - 新增符合 `llmstxt.org` 规范的 **[docs/llms.txt](./docs/llms.txt)** 与 [robots.txt](./docs/robots.txt)、Open Graph 社交分享卡片，支持直接投喂给 ChatGPT / Claude / Gemini / Cursor 等 AI 助手规划个性化自学路径。
+  - 启用 Material for MkDocs **Mermaid 可视化路线图**、**代码块一键复制**、`toc.follow`、每页右上角「在 GitHub 编辑 / 查看源码」按钮、Admonition 提示框与底部上下页导航。
+  - 新增自动化校验脚本 [scripts/check_docs.py](./scripts/check_docs.py)、总表与 `llms.txt` 防漂移 CI 门禁（`generate_catalog.py --check`）、GitHub Actions Node 24 PR 严格构建门禁（[.github/workflows/ci.yml](./.github/workflows/ci.yml)）、月度定时外部死链巡检工作流（[.github/workflows/link-check.yml](./.github/workflows/link-check.yml)）以及结构化 Issue / PR 贡献模板。
   - 补齐 [综合项目实战与系统设计](./docs/软件工程/Projects_SystemDesign.md)、**Stanford CS147 & MIT 6.831 (HCI)**、**CMU 11-751 (Speech AI)** 与 **Stanford CS251 (Blockchain & Cryptography)**，并全面更新实用工具箱与现代书单。
 
 ---

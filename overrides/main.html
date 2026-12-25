@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% set og_title = page.title ~ " - " ~ config.site_name if page and page.title else config.site_name %}
+  {% set og_desc = page.meta.description if page and page.meta and page.meta.description else "CS自学指南（2026 独立焕新版）— 100% 中英双语顶级开源计算机科学与 AI 课程导航、交互式进度追踪与学习计划生成器。" %}
+  {% set og_url = page.canonical_url if page and page.canonical_url else config.site_url %}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{{ config.site_name }}" />
+  <meta property="og:title" content="{{ og_title }}" />
+  <meta property="og:description" content="{{ og_desc }}" />
+  <meta property="og:url" content="{{ og_url }}" />
+  <meta property="og:image" content="https://xmkxabc.github.io/cs-self-learning/images/title.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ og_title }}" />
+  <meta name="twitter:description" content="{{ og_desc }}" />
+  <meta name="twitter:image" content="https://xmkxabc.github.io/cs-self-learning/images/title.png" />
+{% endblock %}

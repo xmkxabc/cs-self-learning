@@ -4,7 +4,7 @@
 
 # CS Self-Learning Guide (2026 Independent Edition)
 
-**🎉🎉 [Release v2.3.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.3.0): Interactive Course Catalog, Progress Tracker & `llms.txt` — 197 bilingual entries (172 courses with multi-facet search & local-first progress tracking + JSON backup), `llms.txt` AI index, and full external link audit 🎉🎉**
+**🎉🎉 [Release v2.4.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.4.0): Inline Course Progress Bars, Personalized Study Plan Generator & Zero-404 Audit — One-click progress sync on all 172 course pages, track & weekly-pace Markdown plan exporter, GitHub edit actions, Open Graph cards & CI drift gate 🎉🎉**
 
 Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
 
