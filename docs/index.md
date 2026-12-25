@@ -4,9 +4,12 @@
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.2.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.2.0)：全站体验与品质升级 —— 扩展至 196 个条目（100% 双语）、新增 Mermaid 可视化路线图、代码块一键复制、月度自动死链巡检与综合项目/系统设计/HCI/语音/密码学专题 🎉🎉**
+**🎉🎉 [Release v2.3.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.3.0)：交互式课程总表与学习进度追踪正式上线 —— 全站 197 个双语条目（172 门课程支持多维筛选与本地 `localStorage` 打卡/导入导出）、新增 `llms.txt` AI 友好索引，并完成首次全站外链自动体检 🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
+
+- 📊 **想一站式检索 172 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
+- 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 直接提供 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**
 
 ---
 

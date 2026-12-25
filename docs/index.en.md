@@ -4,9 +4,12 @@
 
 # CS Self-Learning Guide (2026 Independent Edition)
 
-**🎉🎉 [Release v2.2.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.2.0): UX, Automation & Polish Edition — 196 bilingual entries, interactive Mermaid roadmaps, one-click code copy, automated monthly link checking, plus Projects/System Design, HCI, Speech AI & Blockchain Crypto 🎉🎉**
+**🎉🎉 [Release v2.3.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.3.0): Interactive Course Catalog, Progress Tracker & `llms.txt` — 197 bilingual entries (172 courses with multi-facet search & local-first progress tracking + JSON backup), `llms.txt` AI index, and full external link audit 🎉🎉**
 
 Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
+
+- 📊 **Browse all 172 courses & track your progress:** Open the **[Interactive Course Catalog & Progress Tracker](./课程总表与进度.md)** (filter by category, language, difficulty & export/import JSON)
+- 🤖 **Feed the entire curriculum to your AI assistant:** Point any LLM or agent at **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**
 
 ---
 
