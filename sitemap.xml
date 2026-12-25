@@ -43,6 +43,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90/"/>
     </url>
     <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A1%A8%E4%B8%8E%E8%BF%9B%E5%BA%A6/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A1%A8%E4%B8%8E%E8%BF%9B%E5%BA%A6/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A1%A8%E4%B8%8E%E8%BF%9B%E5%BA%A6/"/>
+    </url>
+    <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/Web%E5%BC%80%E5%8F%91/CS142/</loc>
         <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
@@ -1413,6 +1420,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90/"/>
+    </url>
+    <url>
+        <loc>https://xmkxabc.github.io/cs-self-learning/en/%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A1%A8%E4%B8%8E%E8%BF%9B%E5%BA%A6/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://xmkxabc.github.io/cs-self-learning/en/%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A1%A8%E4%B8%8E%E8%BF%9B%E5%BA%A6/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://xmkxabc.github.io/cs-self-learning/%E8%AF%BE%E7%A8%8B%E6%80%BB%E8%A1%A8%E4%B8%8E%E8%BF%9B%E5%BA%A6/"/>
     </url>
     <url>
         <loc>https://xmkxabc.github.io/cs-self-learning/en/Web%E5%BC%80%E5%8F%91/CS142/</loc>
