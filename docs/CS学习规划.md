@@ -303,7 +303,7 @@ flowchart TD
 掌握这些理论知识之后，还需要在实践中培养和锻炼这些“黑客素养”。[CTF 夺旗赛](https://ctf-wiki.org/)是一项比较热门的系统安全比赛，赛题中会融会贯通地考察你对计算机各个领域知识的理解和运用。北大每年会举办[相关赛事](https://geekgame.pku.edu.cn/)，鼓励大家踊跃参与，在实践中提高自己。下面列举一些我平时学习（摸鱼）用到的资源：
 
 - [CTF-wiki](https://ctf-wiki.org/)
-- [CTF-101](https://ctf101.org/)
+- [pwn.college](https://pwn.college/)
 - [Hacker-101](https://ctf.hacker101.com/)
 
 ### 计算机网络

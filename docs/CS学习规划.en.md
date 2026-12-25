@@ -305,7 +305,7 @@ Whether you chose computer science because of a youthful dream of becoming a hac
 After mastering this theoretical knowledge, it's essential to cultivate and hone these "hacker skills" in practice. [CTF competitions](https://ctf-wiki.org/) are a popular way to comprehensively test your understanding and application of computer knowledge in various fields. Peking University also successfully held the [0th and 1st editions](https://geekgame.pku.edu.cn/), encouraging participation to improve skills through practice. Here are some resources I use for learning (and relaxing):
 
 - [CTF-wiki](https://ctf-wiki.org/)
-- [CTF-101](https://ctf101.org/)
+- [pwn.college](https://pwn.college/)
 - [Hacker-101](https://ctf.hacker101.com/)
 
 ### Computer Networks
