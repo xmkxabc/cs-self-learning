@@ -4,12 +4,12 @@
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.4.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.4.0)：课程详情页内联打卡、个性化学习计划生成器与全站零死链打磨 —— 172 门课程详情页一键标记进度、按方向与每周学时生成 Markdown 计划、开启每页 GitHub 编辑入口、SEO/社交卡片与 CI 漂移门禁 🎉🎉**
+**🎉🎉 [Release v2.5.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.5.0)：六维 CS 能力雷达图、PNG 进度分享卡片、`llms-full.txt` 全文 AI 语料与轻量 PWA 离线支持正式上线 🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
 - 📊 **想一站式检索 172 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
-- 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 直接提供 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**
+- 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 轻量索引请用 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**，导入 NotebookLM / Claude / Gemini 深度问答请用 **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)**
 
 ---
 
