@@ -18,7 +18,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.5.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.5.0)：六维 CS 能力雷达图、PNG 进度分享卡片、`llms-full.txt` 全文 AI 语料与轻量 PWA 离线支持正式上线 🎉🎉**
+**🎉🎉 [Release v2.6.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.6.0)：全站导航、学习规划与使用指南全景对齐 —— 首页三标签 16 条经典+前沿快速入口、16 赛道个性化计划生成器、2026 新版《使用指南》精华课表，搭配六维能力雷达图、PNG 分享卡片与 `llms-full.txt` 🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
@@ -70,7 +70,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 170+ 门顶级开源 CS 课程**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 172 门顶级开源 CS 课程（197 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 
@@ -122,19 +122,32 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E4%BD%BF%E7%94%A8%E6%8C%87
 
 如果你已经本科毕业开始读研或者走上了工作岗位，亦或是从事着其他领域的工作想要利用业余时间转码，那么你也许并没有充足的业余时间来系统地学完 [一份仅供参考的CS学习规划](./CS学习规划.md) 里的内容，但又想弥补本科时期欠下的基础。考虑到这部分读者通常有一定的编程经验，入门课程没有必要再重复学习。而且从实用角度来说，由于工作的大体方向已经确定，确实没有太大必要对于每个计算机分支都有特别深入的研究，更应该侧重一些通用性的原则和技能。因此我结合自身经历，选取了个人感觉最重要也是质量最高的几门核心专业课，希望能更好地加深读者对计算机的理解。学完这些课程，无论你具体从事的是什么工作，我相信你将不可能沦为一个普通的调包侠，而是对计算机的底层运行逻辑有更深入的了解。
 
-|课程方向      |课程名                                            |
+|课程方向      |课程名（2026 精华版）                             |
 |-------------|-------------------------------------------------|
-|离散数学和概率论|[UCB CS70 : discrete Math and probability theory](./数学进阶/CS70.md)|
-|数据结构与算法 |[Coursera: Algorithms I & II](数据结构与算法/Algo.md)|
-|软件工程      |[MIT 6.031: Software Construction](软件工程/6031.md)|
-|全栈开发      |[MIT web development course](Web开发/mitweb.md)|
-|计算机系统导论 |[CMU CS15213: CSAPP](计算机系统基础/CSAPP.md)|
-|体系结构入门   |[Coursera: Nand2Tetris](./体系结构/N2T.md)       |
-|体系结构进阶   |[CS61C: Great Ideas in Computer Architecture](./体系结构/CS61C.md)|
-|数据库原理     |[CMU 15-445: Introduction to Database System](数据库系统/15445.md)|
-|计算机网络     |[Computer Networking: A Top-Down Approach](./计算机网络/topdown.md)|
-|人工智能      |[Harvard CS50: Introduction to AI with Python](人工智能/CS50.md)|
-|深度学习      |[Coursera: Deep Learning](深度学习/CS230.md)|
+|离散数学和概率论|[UCB CS70 : discrete Math and probability theory](./数学进阶/CS70.md) / [Stanford CS109](./数学进阶/CS109.md)|
+|数据结构与算法 |[UCB CS61B](./数据结构与算法/CS61B.md) / [Coursera: Algorithms I & II](./数据结构与算法/Algo.md)|
+|软件工程      |[MIT 6.1020 (6.031): Software Construction](./软件工程/6031.md) & [Stanford CS146S](./软件工程/CS146S.md)|
+|现代全栈开发   |[Full Stack open](./Web开发/fullstackopen.md) / [Harvard CS50W](./Web开发/CS50W.md)|
+|计算机系统导论 |[CMU CS15213: CSAPP](./计算机系统基础/CSAPP.md)|
+|体系结构      |[Coursera: Nand2Tetris](./体系结构/N2T.md) → [UCB CS61C](./体系结构/CS61C.md)|
+|操作系统      |[MIT 6.1810 (6.S081)](./操作系统/MIT6.S081.md) / [清华大学 rCore](./操作系统/rCore.md)|
+|数据库原理     |[CMU 15-445: Database Systems](./数据库系统/15445.md)|
+|计算机网络     |[Stanford CS144](./计算机网络/CS144.md) / [Top-Down Approach](./计算机网络/topdown.md)|
+|分布式系统     |[Cambridge Distributed Systems](./并行与分布式系统/Kleppmann-DS.md) → [MIT 6.5840 (6.824)](./并行与分布式系统/MIT6.824.md)|
+|机器学习与深度学习|[Neural Networks: Zero to Hero](./人工智能/Neural%20Networks%EF%BC%9AZero%20to%20Hero.md) / [Stanford CS229](./机器学习/CS229.md) / [MIT 6.S191](./深度学习/MIT6.S191.md)|
+|大模型与 AI Agents|[Stanford CS336](./深度生成模型/大语言模型/CS336.md) / [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) / [HF 实战矩阵](./深度生成模型/大语言模型/HF-Courses.md)|
+|机器学习系统   |[Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) / [CMU 10-414](./机器学习系统/CMU10-414.md)|
+|项目与系统设计 |[综合项目实战与系统设计](./软件工程/Projects_SystemDesign.md)|
+
+## 🧰 善用本站交互工具（2026 新功能）
+
+除了按左侧目录逐页阅读，本站还内置了一套**零注册、纯本地运行**的自学效率工具链：
+
+1. **[课程总表与学习进度追踪](./课程总表与进度.md)**：一站式检索全部 172 门课，支持按板块 / 语言 / 难度 / 进度多维筛选，所有打卡保存在浏览器本地 `localStorage`（中英站点互通），随时可导出/导入 JSON 备份；
+2. **课程详情页内联打卡**：打开任意一门课程页，标题下方会自动出现「未开始 / 想学 / 在学 / 已通关」快捷切换条，边学边打卡；
+3. **六维能力雷达图 & PNG 分享卡片**：在总表页实时查看六大方向的知识版图覆盖率，支持一键导出高清进度分享卡片；
+4. **16 赛道个性化学习计划生成器**：选定方向与每周可投入时长，自动扣除已学课程、估算完成周数，一键加入「想学」或导出为 Markdown / Notion 清单；
+5. **AI 助手联动 & 离线 PWA**：将 [`llms.txt`](https://xmkxabc.github.io/cs-self-learning/llms.txt) 或全文版 [`llms-full.txt`](https://xmkxabc.github.io/cs-self-learning/llms-full.txt) 喂给 AI 制定专属答疑计划；手机端可将本站「添加到主屏幕」离线查阅。
 
 ## AI 时代如何自学 CS（2026 更新）
 
@@ -486,13 +499,13 @@ CMU 的著名数据库神课 [CMU 15-445: Introduction to Database System](数�
 
 Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB CS186: Introduction to Database System](数据库系统/CS186.md) 会让你用 Java 语言实现一个支持 SQL 并发查询、B+ 树索引和故障恢复的关系型数据库。
 
-完成基础数据库内核学习后，如果想深入现代 OLAP 分析型数据库、向量化执行引擎与云原生数据架构（如 DuckDB、Snowflake、Photon），可以进一步攻读进阶课程 [CMU 15-721: Advanced Database Systems](数据库系统/15721.md)。
+完成基础数据库内核学习后，如果想深入现代 OLAP 分析型数据库、向量化执行引擎与云原生数据架构（如 DuckDB、Snowflake、Photon），可以进一步攻读进阶课程 [CMU 15-721: Advanced Database Systems](数据库系统/15721.md) 与专题课 [CMU 15-799](数据库系统/15799.md)；偏好从零手写紧凑内核的同学亦可参考 [Caltech CS122](数据库系统/CS122.md) 与 [Stanford CS346](数据库系统/CS346.md)。
 
 ### 编译原理
 
 > 没有什么能比自己写个编译器更能加深对编译器的理解了。
 
-理论学习推荐阅读大名鼎鼎的《龙书》。当然动手实践才是掌握编译原理最好的方式，推荐[北京大学编译原理实践](./编译原理/PKU-Compilers.md)课程，丰富的实验配套和循序渐进的文档带你实现一个类C语言到 RISC-V 汇编的编译器。想进一步深入现代中后端编译器优化（SSA、数据流分析、LLVM 与加速器 DSL），强推自学神课 [Cornell CS 6120: Advanced Compilers](./编译原理/CS6120.md)。
+理论学习推荐阅读大名鼎鼎的《龙书》。当然动手实践才是掌握编译原理最好的方式，入门首推 [北京大学编译原理实践](./编译原理/PKU-Compilers.md) 与经典名课 [Stanford CS143: Compilers](./编译原理/CS143.md)（国内优质开源实现亦包括 [NJU 编译原理](./编译原理/NJU-Compilers.md)、[USTC 编译原理](./编译原理/USTC-Compilers.md)、[SJTU 编译原理](./编译原理/SJTU-Compilers.md) 及 Rust 路线的 [KAIST CS420](./编译原理/CS420.md)）。想进一步深入现代中后端编译器优化（SSA、数据流分析、LLVM 与加速器 DSL），强推自学神课 [Cornell CS 6120: Advanced Compilers](./编译原理/CS6120.md)。
 
 ### 编程语言设计与软件分析
 
@@ -523,6 +536,7 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 - [Games104（现代游戏引擎）](计算机图形学/GAMES104.md)
 - [Games105（角色动画与物理/RL控制）](计算机图形学/GAMES105.md)
 - [CMU 15-458（Keenan Crane 离散微分几何）](计算机图形学/CMU15-458.md)
+- [CMU 15-462: Computer Graphics](计算机图形学/15462.md) & [USTC Computer Graphics](计算机图形学/USTC%20ComputerGraphics.md)
 - [Games202](计算机图形学/GAMES202.md)
 
 ### 数据科学
@@ -590,11 +604,11 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 ### 机器学习与深度学习系统
 
-随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
+随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、陈天奇主讲的 [Machine Learning Compilation (MLC)](./机器学习系统/MLC.md)、国科大 [智能计算系统 (AICS)](./机器学习系统/AICS.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
 
 ### 深度生成模型与大语言模型
 
-随着大语言模型、推理模型（Reasoning Models）与 AI Agents 成为计算机时代的核心主线，强烈建议参考本书全面更新的[深度生成模型与大语言模型学习路线](./深度生成模型/roadmap.md)，系统攻克从零手写大模型（[Stanford CS336](./深度生成模型/大语言模型/CS336.md)）、[UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md)、[Hugging Face 实战课程矩阵](./深度生成模型/大语言模型/HF-Courses.md)、AI 安全与机械可解释性（[ARENA](./深度生成模型/大语言模型/ARENA.md)）以及扩散/流模型（[MIT 6.S184](./深度生成模型/MIT6.S184.md)、[MIT 6.S978](./深度生成模型/MIT6.S978.md)、[Stanford CS236](./深度生成模型/CS236.md)）。
+随着大语言模型、推理模型（Reasoning Models）与 AI Agents 成为计算机时代的核心主线，强烈建议参考本书全面更新的[深度生成模型与大语言模型学习路线](./深度生成模型/roadmap.md)，系统攻克从零手写大模型（[Stanford CS336](./深度生成模型/大语言模型/CS336.md)）、人类偏好对齐（[Stanford CS329H](./深度生成模型/大语言模型/CS329H.md)）、[UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) 与自进化智能体（[Stanford CS329A](./深度生成模型/大语言模型/CS329A.md)）、[Hugging Face 实战课程矩阵](./深度生成模型/大语言模型/HF-Courses.md)、[CMU 11-667](./深度生成模型/大语言模型/CMU11-667.md) / [CMU 11-711](./深度生成模型/大语言模型/CMU11-711.md)、AI 安全与机械可解释性（[ARENA](./深度生成模型/大语言模型/ARENA.md)）以及扩散/流模型（[MIT 6.S184](./深度生成模型/MIT6.S184.md)、[MIT 6.S978](./深度生成模型/MIT6.S978.md)、[Stanford CS236](./深度生成模型/CS236.md)）。
 
 ### 机器人与具身智能
 
@@ -615,7 +629,7 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 > 授人以鱼不如授人以渔。
 
-以上的课程规划难免带有强烈的个人偏好，不一定适合所有人，更多是起到抛砖引玉的作用。如果你想挑选自己感兴趣的方向和内容加以学习，可以参考我在下面列出来的资源。
+以上的课程规划难免带有强烈的个人偏好，不一定适合所有人，更多是起到抛砖引玉的作用。你可以直接使用本站内置的 **[交互式课程总表与 16 赛道学习计划生成器](./课程总表与进度.md)** 自由筛选课程并自动排期，也可参考以下顶级高校官方课程目录：
 
 - [MIT OpenCourseWare](https://ocw.mit.edu/): 麻省理工学院的课程资源开放共享项目，收录了数以千计的各科课程资源，其中计算机类的课号是 6.xxx。
 - [MIT CS Course List](http://student.mit.edu/catalog/m6a.html): 麻省理工学院的 CS 课程列表。

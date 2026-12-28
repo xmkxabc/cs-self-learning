@@ -174,6 +174,53 @@
         "体系结构/CA.md",
       ],
     },
+    mathdata: {
+      zh: "数学基础、概率统计与数据科学",
+      en: "Math Foundations, Probability & Data Science",
+      ids: [
+        "数学基础/MITLA.md",
+        "数学进阶/MIT18.065.md",
+        "数学进阶/CS109.md",
+        "数据科学/Data100.md",
+        "数据科学/Data101.md",
+        "数据科学/Data102.md",
+        "数据科学/CausalInference.md",
+      ],
+    },
+    algo: {
+      zh: "数据结构、算法与系统设计面试",
+      en: "Algorithms, DSA & System Design Interviews",
+      ids: [
+        "数据结构与算法/CS61B.md",
+        "数据结构与算法/6.006.md",
+        "数据结构与算法/6.046.md",
+        "数据结构与算法/CS170.md",
+        "数据结构与算法/MIT6.851.md",
+        "软件工程/Projects_SystemDesign.md",
+      ],
+    },
+    diffusion: {
+      zh: "深度生成模型（Diffusion / Flow Matching）",
+      en: "Deep Generative Models (Diffusion & Flow Matching)",
+      ids: [
+        "深度生成模型/MIT6.S184.md",
+        "深度生成模型/MIT6.S978.md",
+        "深度生成模型/CS236.md",
+        "机器学习进阶/STAT8201.md",
+      ],
+    },
+    languages: {
+      zh: "现代编程语言精进（Rust / Go / C++ / FP）",
+      en: "Modern Systems & Functional Languages (Rust/Go/C++/FP)",
+      ids: [
+        "编程入门/Rust/Comprehensive-Rust.md",
+        "编程入门/Rust/CS110L.md",
+        "编程入门/Go/LearnGo.md",
+        "编程入门/cpp/CS106L.md",
+        "编程入门/Functional/CS3110.md",
+        "操作系统/rCore.md",
+      ],
+    },
   };
 
   const I18N = {
