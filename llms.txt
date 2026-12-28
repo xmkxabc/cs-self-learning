@@ -3,6 +3,7 @@
 > A comprehensive, 100% bilingual (Chinese/English) open-source Computer Science & AI self-learning curriculum covering foundational systems, mathematics, compilers, formal verification, modern LLMs, AI Agents, ML Systems, Robotics/Embodied AI, AI for Science, and Quantum Computing.
 > Live site (ZH): https://xmkxabc.github.io/cs-self-learning/
 > Live site (EN): https://xmkxabc.github.io/cs-self-learning/en/
+> Full-text edition: https://xmkxabc.github.io/cs-self-learning/llms-full.txt
 > Repository: https://github.com/xmkxabc/cs-self-learning
 
 ## 首页

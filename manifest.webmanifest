@@ -1,0 +1,18 @@
+{
+  "name": "CS自学指南 (2026 独立焕新版)",
+  "short_name": "CS自学指南",
+  "description": "100% 中英双语顶级开源计算机科学与 AI 课程导航、交互式进度追踪与能力雷达图。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#03a9f4",
+  "icons": [
+    {
+      "src": "images/mobile_icon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
