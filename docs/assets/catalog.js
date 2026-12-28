@@ -7,6 +7,15 @@
     ? SCRIPT_SRC.replace(/\/assets\/catalog\.js(?:\?.*)?$/, "/")
     : "/";
 
+  const RADAR_DIMS = [
+    { key: "math", zh: "数学与数据", en: "Math & Data" },
+    { key: "systems", zh: "底层系统与安全", en: "Systems & Sec" },
+    { key: "algo", zh: "算法与理论", en: "Algo & Theory" },
+    { key: "swe", zh: "工程与图形", en: "SWE & Graphics" },
+    { key: "ai", zh: "AI 与大模型", en: "AI & LLMs" },
+    { key: "frontier", zh: "Infra 与前沿", en: "MLSys & Frontier" },
+  ];
+
   const TRACKS = {
     zero: {
       zh: "零基础 / 大一大二 CS 入门",
@@ -118,6 +127,12 @@
       showing: (n, t) => `当前显示 ${n} / ${t} 门课程`,
       cols: ["板块", "课程名称", "所属机构", "语言", "难度", "学时", "我的进度"],
       empty: "没有符合筛选条件的课程，请尝试放宽关键词或筛选条件。",
+      radarTitle: "📊 六维 CS 能力雷达图 & 进度分享卡片",
+      radarToggle: "点击展开 / 收起",
+      shareCardBtn: "🖼️ 生成进度分享卡片 (PNG)",
+      radarHint: "按六大方向统计已通关课程覆盖率（随打卡实时点亮）",
+      cardHeader: "CS 自学指南 · 2026 学习进度卡片",
+      cardSub: "xmkxabc.github.io/cs-self-learning",
       plannerTitle: "🧭 个性化学习计划生成器（按方向 & 每周学时估算周期）",
       plannerToggle: "点击展开 / 收起",
       trackLabel: "目标赛道：",
@@ -159,6 +174,12 @@
       showing: (n, t) => `Showing ${n} of ${t} courses`,
       cols: ["Category", "Course", "Institution", "Language", "Difficulty", "Hours", "Progress"],
       empty: "No courses match your current filters.",
+      radarTitle: "📊 6-Axis CS Skill Radar & PNG Share Card",
+      radarToggle: "Expand / Collapse",
+      shareCardBtn: "🖼️ Download Progress Share Card (PNG)",
+      radarHint: "Completion coverage across 6 core CS domains (updates live as you track)",
+      cardHeader: "CS Self-Learning Guide · 2026 Progress Card",
+      cardSub: "xmkxabc.github.io/cs-self-learning",
       plannerTitle: "🧭 Personalized Study Plan Generator (Track & Weekly Hours)",
       plannerToggle: "Expand / Collapse",
       trackLabel: "Track:",
@@ -205,6 +226,18 @@
     return /\/en(\/|$)/.test(window.location.pathname);
   }
 
+  function registerPwaServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    const isSecure =
+      window.location.protocol === "https:" ||
+      window.location.hostname === "localhost" ||
+      window.location.hostname === "127.0.0.1";
+    if (!isSecure) return;
+    navigator.serviceWorker
+      .register(SITE_ROOT + "sw.js", { scope: SITE_ROOT })
+      .catch(() => {});
+  }
+
   function initCatalog() {
     const root = document.getElementById("csdiy-catalog-app");
     const dataEl = document.getElementById("csdiy-catalog-data");
@@ -231,6 +264,23 @@
     root.innerHTML = `
       <div class="csdiy-stats" id="csdiy-stats"></div>
       <div class="csdiy-progress-wrap"><div class="csdiy-progress-bar" id="csdiy-pbar"></div></div>
+
+      <details class="csdiy-radar-card" id="csdiy-radar-card" open>
+        <summary>
+          <span>${esc(t.radarTitle)}</span>
+          <span style="font-size:0.74rem;font-weight:500;opacity:0.75">${esc(t.radarToggle)}</span>
+        </summary>
+        <div class="csdiy-radar-body">
+          <div class="csdiy-radar-svg-wrap" id="csdiy-radar-svg-wrap"></div>
+          <div>
+            <div class="csdiy-radar-bars" id="csdiy-radar-bars"></div>
+            <div class="csdiy-radar-footer">
+              <button type="button" class="csdiy-btn csdiy-btn-primary" id="csdiy-share-png">${esc(t.shareCardBtn)}</button>
+              <span style="font-size:0.72rem;color:var(--md-default-fg-color--light)">${esc(t.radarHint)}</span>
+            </div>
+          </div>
+        </div>
+      </details>
 
       <details class="csdiy-planner" id="csdiy-planner">
         <summary>
@@ -309,41 +359,278 @@
     const pbarEl = root.querySelector("#csdiy-pbar");
     const countEl = root.querySelector("#csdiy-count");
     const tbodyEl = root.querySelector("#csdiy-tbody");
+    const radarSvgWrap = root.querySelector("#csdiy-radar-svg-wrap");
+    const radarBarsEl = root.querySelector("#csdiy-radar-bars");
     const planStatsEl = root.querySelector("#csdiy-plan-stats");
     const planListEl = root.querySelector("#csdiy-plan-list");
     const planWeeklyVal = root.querySelector("#csdiy-plan-weekly-val");
 
-    function renderStats() {
+    function computeMetrics() {
       let done = 0;
       let doing = 0;
       let plan = 0;
       let doneHours = 0;
       let planHours = 0;
+      const dims = RADAR_DIMS.map((d) => ({
+        key: d.key,
+        label: d[lang],
+        total: 0,
+        done: 0,
+        doing: 0,
+        pct: 0,
+      }));
+      const dimMap = new Map(dims.map((d) => [d.key, d]));
+
       for (const c of courses) {
         const s = progress[c.id] || "none";
         const h = Number(c.hoursNum) || 0;
+        const dim = dimMap.get(c.radar || "systems");
+        if (dim) dim.total++;
         if (s === "done") {
           done++;
           doneHours += h;
+          if (dim) dim.done++;
         } else if (s === "doing") {
           doing++;
           planHours += h;
+          if (dim) dim.doing++;
         } else if (s === "plan") {
           plan++;
           planHours += h;
         }
       }
+      for (const d of dims) {
+        d.pct = d.total ? Math.round((d.done / d.total) * 1000) / 10 : 0;
+      }
       const pct = courses.length ? Math.round((done / courses.length) * 1000) / 10 : 0;
+      return { done, doing, plan, doneHours, planHours, pct, dims };
+    }
+
+    function renderStatsAndRadar() {
+      const m = computeMetrics();
       statsEl.innerHTML = `
         <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.total)}</div><div class="csdiy-stat-value">${courses.length}</div></div>
-        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.done)}</div><div class="csdiy-stat-value">${done}</div></div>
-        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.doing)}</div><div class="csdiy-stat-value">${doing}</div></div>
-        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.plan)}</div><div class="csdiy-stat-value">${plan}</div></div>
-        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.doneHrs)}</div><div class="csdiy-stat-value">~${doneHours}h</div></div>
-        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.planHrs)}</div><div class="csdiy-stat-value">~${planHours}h</div></div>
-        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.rate)}</div><div class="csdiy-stat-value">${pct}%</div></div>
+        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.done)}</div><div class="csdiy-stat-value">${m.done}</div></div>
+        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.doing)}</div><div class="csdiy-stat-value">${m.doing}</div></div>
+        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.plan)}</div><div class="csdiy-stat-value">${m.plan}</div></div>
+        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.doneHrs)}</div><div class="csdiy-stat-value">~${m.doneHours}h</div></div>
+        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.planHrs)}</div><div class="csdiy-stat-value">~${m.planHours}h</div></div>
+        <div class="csdiy-stat-card"><div class="csdiy-stat-label">${esc(t.rate)}</div><div class="csdiy-stat-value">${m.pct}%</div></div>
       `;
-      pbarEl.style.width = `${pct}%`;
+      pbarEl.style.width = `${m.pct}%`;
+
+      // Build pure SVG 6-axis hexagonal radar chart
+      const cx = 140;
+      const cy = 128;
+      const maxR = 84;
+      const n = m.dims.length;
+      const angleOf = (i) => -Math.PI / 2 + (i * 2 * Math.PI) / n;
+      const pt = (r, i) => [cx + r * Math.cos(angleOf(i)), cy + r * Math.sin(angleOf(i))];
+
+      const rings = [0.25, 0.5, 0.75, 1].map((frac) => {
+        const pts = m.dims.map((_, i) => pt(maxR * frac, i).map((v) => v.toFixed(1)).join(",")).join(" ");
+        return `<polygon class="csdiy-radar-grid" points="${pts}" />`;
+      });
+
+      const axes = m.dims.map((d, i) => {
+        const [x2, y2] = pt(maxR, i);
+        const [lx, ly] = pt(maxR + 22, i);
+        const anchor = Math.abs(lx - cx) < 8 ? "middle" : lx > cx ? "start" : "end";
+        const dy = Math.abs(ly - cy) < 8 ? "0.35em" : ly < cy ? "0em" : "0.75em";
+        return `
+          <line class="csdiy-radar-axis" x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" />
+          <text class="csdiy-radar-label" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${anchor}" dy="${dy}">${esc(d.label)}</text>
+        `;
+      });
+
+      const valPts = m.dims.map((d, i) => {
+        const ratio = Math.max(0.06, Math.min(1, d.pct / 100));
+        return pt(maxR * ratio, i);
+      });
+      const polyStr = valPts.map((p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ");
+      const dots = valPts
+        .map((p) => `<circle class="csdiy-radar-dot" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.2" />`)
+        .join("");
+
+      radarSvgWrap.innerHTML = `
+        <svg class="csdiy-radar-svg" viewBox="0 0 280 256" role="img" aria-label="CS Skill Radar">
+          ${rings.join("")}
+          ${axes.join("")}
+          <polygon class="csdiy-radar-poly" points="${polyStr}" />
+          ${dots}
+        </svg>
+      `;
+
+      radarBarsEl.innerHTML = m.dims
+        .map((d) => {
+          const doingTag = d.doing ? ` (+${d.doing} ${t.sDoing})` : "";
+          return `
+            <div>
+              <div class="csdiy-radar-row-head">
+                <strong>${esc(d.label)}</strong>
+                <span>${d.done}/${d.total} (${d.pct}%)${esc(doingTag)}</span>
+              </div>
+              <div class="csdiy-radar-bar-track">
+                <div class="csdiy-radar-bar-fill" style="width:${Math.min(100, d.pct)}%"></div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function downloadShareCardPng() {
+      const m = computeMetrics();
+      const W = 1200;
+      const H = 630;
+      const canvas = document.createElement("canvas");
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
+      // Background gradient
+      const bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, "#0f172a");
+      bg.addColorStop(1, "#1e293b");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle glow accent
+      const glow = ctx.createRadialGradient(260, 350, 20, 260, 350, 280);
+      glow.addColorStop(0, "rgba(56, 189, 248, 0.22)");
+      glow.addColorStop(1, "rgba(56, 189, 248, 0)");
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, W, H);
+
+      // Header
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "bold 36px system-ui, -apple-system, 'Segoe UI', sans-serif";
+      ctx.fillText(t.cardHeader, 56, 74);
+
+      const today = new Date().toISOString().slice(0, 10);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "18px system-ui, -apple-system, 'Segoe UI', sans-serif";
+      ctx.fillText(`${t.cardSub}  ·  ${today}`, 56, 108);
+
+      // KPI row
+      const kpis = [
+        [t.done, `${m.done} / ${courses.length}`],
+        [t.doing, `${m.doing}`],
+        [t.doneHrs, `~${m.doneHours}h`],
+        [t.rate, `${m.pct}%`],
+      ];
+      kpis.forEach(([lbl, val], idx) => {
+        const x = 56 + idx * 278;
+        const y = 132;
+        ctx.fillStyle = "rgba(255,255,255,0.06)";
+        ctx.strokeStyle = "rgba(148,163,184,0.22)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.roundRect(x, y, 258, 76, 12);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = "#94a3b8";
+        ctx.font = "15px system-ui, -apple-system, 'Segoe UI', sans-serif";
+        ctx.fillText(lbl, x + 18, y + 28);
+
+        ctx.fillStyle = "#38bdf8";
+        ctx.font = "bold 28px system-ui, -apple-system, 'Segoe UI', sans-serif";
+        ctx.fillText(val, x + 18, y + 60);
+      });
+
+      // Left: Radar chart on canvas
+      const cx = 290;
+      const cy = 415;
+      const maxR = 132;
+      const n = m.dims.length;
+      const ang = (i) => -Math.PI / 2 + (i * 2 * Math.PI) / n;
+
+      [0.25, 0.5, 0.75, 1].forEach((f) => {
+        ctx.beginPath();
+        m.dims.forEach((_, i) => {
+          const x = cx + maxR * f * Math.cos(ang(i));
+          const y = cy + maxR * f * Math.sin(ang(i));
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        });
+        ctx.closePath();
+        ctx.strokeStyle = "rgba(148,163,184,0.25)";
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+      });
+
+      m.dims.forEach((d, i) => {
+        const x = cx + maxR * Math.cos(ang(i));
+        const y = cy + maxR * Math.sin(ang(i));
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        ctx.lineTo(x, y);
+        ctx.strokeStyle = "rgba(148,163,184,0.22)";
+        ctx.stroke();
+
+        const lx = cx + (maxR + 30) * Math.cos(ang(i));
+        const ly = cy + (maxR + 26) * Math.sin(ang(i));
+        ctx.fillStyle = "#e2e8f0";
+        ctx.font = "600 16px system-ui, -apple-system, 'Segoe UI', sans-serif";
+        ctx.textAlign = Math.abs(lx - cx) < 12 ? "center" : lx > cx ? "left" : "right";
+        ctx.fillText(d.label, lx, ly + 5);
+      });
+      ctx.textAlign = "left";
+
+      // Radar polygon
+      ctx.beginPath();
+      m.dims.forEach((d, i) => {
+        const r = maxR * Math.max(0.08, Math.min(1, d.pct / 100));
+        const x = cx + r * Math.cos(ang(i));
+        const y = cy + r * Math.sin(ang(i));
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.closePath();
+      ctx.fillStyle = "rgba(56, 189, 248, 0.30)";
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 3;
+      ctx.fill();
+      ctx.stroke();
+
+      // Right: 6 Dimension progress bars
+      const bx = 590;
+      const bw = 550;
+      m.dims.forEach((d, idx) => {
+        const y = 264 + idx * 54;
+        ctx.fillStyle = "#f1f5f9";
+        ctx.font = "600 18px system-ui, -apple-system, 'Segoe UI', sans-serif";
+        ctx.fillText(d.label, bx, y);
+
+        ctx.fillStyle = "#94a3b8";
+        ctx.textAlign = "right";
+        ctx.fillText(`${d.done}/${d.total} (${d.pct}%)`, bx + bw, y);
+        ctx.textAlign = "left";
+
+        ctx.fillStyle = "rgba(148,163,184,0.22)";
+        ctx.beginPath();
+        ctx.roundRect(bx, y + 10, bw, 12, 6);
+        ctx.fill();
+
+        const fillW = Math.max(d.pct > 0 ? 12 : 0, (bw * Math.min(100, d.pct)) / 100);
+        if (fillW > 0) {
+          ctx.fillStyle = "#38bdf8";
+          ctx.beginPath();
+          ctx.roundRect(bx, y + 10, fillW, 12, 6);
+          ctx.fill();
+        }
+      });
+
+      canvas.toBlob((blob) => {
+        if (!blob) return;
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `cs-self-learning-card-${today}.png`;
+        a.click();
+        URL.revokeObjectURL(a.href);
+      }, "image/png");
     }
 
     function getPlanCourses() {
@@ -439,10 +726,12 @@
       else progress[id] = val;
       saveProgress(progress);
       sel.className = "csdiy-status-select" + (val !== "none" ? ` csdiy-status-${val}` : "");
-      renderStats();
+      renderStatsAndRadar();
       renderPlanner();
       if (state.status) renderRows();
     });
+
+    root.querySelector("#csdiy-share-png").addEventListener("click", downloadShareCardPng);
 
     root.querySelector("#csdiy-plan-track").addEventListener("change", (e) => {
       planState.track = e.target.value;
@@ -463,7 +752,7 @@
         }
       }
       saveProgress(progress);
-      renderStats();
+      renderStatsAndRadar();
       renderPlanner();
       renderRows();
       alert(t.addPlanDone(added));
@@ -535,7 +824,7 @@
           if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
             progress = parsed;
             saveProgress(progress);
-            renderStats();
+            renderStatsAndRadar();
             renderPlanner();
             renderRows();
           } else {
@@ -553,12 +842,12 @@
       if (!confirm(t.resetConfirm)) return;
       progress = {};
       saveProgress(progress);
-      renderStats();
+      renderStatsAndRadar();
       renderPlanner();
       renderRows();
     });
 
-    renderStats();
+    renderStatsAndRadar();
     renderPlanner();
     renderRows();
     return true;
@@ -649,6 +938,7 @@
   }
 
   function bootstrap() {
+    registerPwaServiceWorker();
     if (!initCatalog()) {
       initCourseInlineBar();
     }

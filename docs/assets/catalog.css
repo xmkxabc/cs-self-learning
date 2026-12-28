@@ -45,6 +45,123 @@
   transition: width 0.25s ease;
 }
 
+/* 6-Axis Skill Radar & Share Card */
+.csdiy-radar-card {
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  background: var(--md-code-bg-color);
+  overflow: hidden;
+}
+
+.csdiy-radar-card > summary {
+  cursor: pointer;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--md-default-fg-color);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.csdiy-radar-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+.csdiy-radar-body {
+  padding: 0.85rem 1rem 1rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) 1fr;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .csdiy-radar-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.csdiy-radar-svg-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.csdiy-radar-svg {
+  width: 100%;
+  max-width: 268px;
+  height: auto;
+  overflow: visible;
+}
+
+.csdiy-radar-grid {
+  fill: none;
+  stroke: var(--md-default-fg-color--lightest);
+  stroke-width: 1;
+}
+
+.csdiy-radar-axis {
+  stroke: var(--md-default-fg-color--lightest);
+  stroke-width: 1;
+}
+
+.csdiy-radar-poly {
+  fill: var(--md-primary-fg-color);
+  fill-opacity: 0.24;
+  stroke: var(--md-primary-fg-color);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  transition: all 0.25s ease;
+}
+
+.csdiy-radar-dot {
+  fill: var(--md-primary-fg-color);
+}
+
+.csdiy-radar-label {
+  fill: var(--md-default-fg-color);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.csdiy-radar-bars {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.csdiy-radar-row-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  margin-bottom: 0.2rem;
+}
+
+.csdiy-radar-bar-track {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--md-default-fg-color--lightest);
+  overflow: hidden;
+}
+
+.csdiy-radar-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--md-primary-fg-color);
+  transition: width 0.25s ease;
+}
+
+.csdiy-radar-footer {
+  margin-top: 0.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
 /* Personalized Study Plan Generator */
 .csdiy-planner {
   margin-bottom: 1.2rem;
