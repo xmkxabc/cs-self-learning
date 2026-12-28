@@ -4,7 +4,7 @@
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.5.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.5.0)：六维 CS 能力雷达图、PNG 进度分享卡片、`llms-full.txt` 全文 AI 语料与轻量 PWA 离线支持正式上线 🎉🎉**
+**🎉🎉 [Release v2.6.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.6.0)：全站导航、学习规划与使用指南全景对齐 —— 首页三标签 16 条经典+前沿快速入口、16 赛道个性化计划生成器、2026 新版《使用指南》精华课表，搭配六维能力雷达图、PNG 分享卡片与 `llms-full.txt` 🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
@@ -56,7 +56,7 @@
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 170+ 门顶级开源 CS 课程**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 172 门顶级开源 CS 课程（197 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 

@@ -4,7 +4,7 @@
 
 # CS Self-Learning Guide (2026 Independent Edition)
 
-**🎉🎉 [Release v2.5.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.5.0): 6-Axis CS Skill Radar, PNG Progress Share Cards, Full-Text `llms-full.txt` Corpus & Lightweight Offline PWA Support 🎉🎉**
+**🎉🎉 [Release v2.6.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.6.0): Unified 16-Track Quick Start, 16-Track Study Planner & Modernized Guides — Tabbed Classic + 2026 Frontier tracks, refreshed User Guide & Guideline coverage, 6-Axis Skill Radar, PNG Share Cards & `llms-full.txt` 🎉🎉**
 
 Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
 
@@ -56,7 +56,7 @@ Explore **16 curated tracks** spanning timeless CS foundations, 2025–2026 AI &
 - **[CS Learning Guideline](./CS学习规划.md)**: End-to-end roadmap across mathematics, systems, software engineering, data, AI, and robotics;
 - **[Productivity Toolkit](./必学工具/AI_Tools.md)**: From Git, Vim, Docker, and Shell to modern **Agentic Coding, MCP, `uv`, `Ruff`, and WSL2** workflows;
 - **[Book Recommendations](./好书推荐.md)**: Classic and modern open-access textbooks (*Understanding Deep Learning*, *MLSysBook*, *OSTEP*, *DDIA*, and more);
-- **170+ Curated Open Courses**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, Cornell, UPenn, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
+- **172 Curated Open Courses (197 Bilingual Pages)**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, Cornell, UPenn, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
 
 ---
 

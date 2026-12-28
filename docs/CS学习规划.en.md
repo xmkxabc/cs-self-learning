@@ -325,13 +325,13 @@ CMU's famous database course [CMU 15-445: Introduction to Database System](数�
 
 Berkeley, as the birthplace of the famous open-source database PostgreSQL, has its own course [UCB CS186: Introduction to Database System](数据库系统/CS186.md) where you will implement a relational database in Java that supports SQL concurrent queries, B+ tree indexing, and fault recovery.
 
-For advanced study of modern analytical (OLAP) databases, vectorized execution, and cloud-native engines (DuckDB, Snowflake, Photon), continue with [CMU 15-721: Advanced Database Systems](数据库系统/15721.md).
+For advanced study of modern analytical (OLAP) databases, vectorized execution, and cloud-native engines (DuckDB, Snowflake, Photon), continue with [CMU 15-721: Advanced Database Systems](数据库系统/15721.md) and [CMU 15-799](数据库系统/15799.md) (or build compact engines via [Caltech CS122](数据库系统/CS122.md) / [Stanford CS346](数据库系统/CS346.md)).
 
 ### Compiler Theory
 
 > There’s nothing like writing your own compiler to deepen your understanding of compilers.
 
-[Stanford CS143: Compilers](编译原理/CS143.md) guides you through writing a compiler from scratch. For modern middle-end/back-end optimizations (SSA, data-flow analysis, LLVM, accelerator DSLs), continue with [Cornell CS 6120: Advanced Compilers](编译原理/CS6120.md).
+[Stanford CS143: Compilers](编译原理/CS143.md) and [PKU Compilers](编译原理/PKU-Compilers.md) guide you through writing a compiler from scratch (see also [NJU](编译原理/NJU-Compilers.md), [USTC](编译原理/USTC-Compilers.md), [SJTU](编译原理/SJTU-Compilers.md), and Rust-based [KAIST CS420](编译原理/CS420.md)). For modern middle-end/back-end optimizations (SSA, data-flow analysis, LLVM, accelerator DSLs), continue with [Cornell CS 6120: Advanced Compilers](编译原理/CS6120.md).
 
 ### Programming Language Design & Program Analysis
 
@@ -358,6 +358,7 @@ I personally don't have much background in computer graphics, so I've collected 
 - [Games104 (Modern Game Engine)](计算机图形学/GAMES104.md)
 - [Games105 (Character Animation & RL Control)](计算机图形学/GAMES105.md)
 - [CMU 15-458 (Discrete Differential Geometry)](计算机图形学/CMU15-458.md)
+- [CMU 15-462: Computer Graphics](计算机图形学/15462.md) & [USTC Computer Graphics](计算机图形学/USTC%20ComputerGraphics.md)
 - [Games202](计算机图形学/GAMES202.md)
 
 ### Data Science
@@ -366,7 +367,7 @@ Data science, machine learning, and deep learning are closely related, with a fo
 
 ### Artificial Intelligence
 
-Artificial intelligence has been one of the hottest fields in computer science over the past decade. If you're not content with just hearing about AI advancements in the media and want to delve into the subject, I highly recommend Harvard's renowned CS50 series AI course [Harvard CS50: Introduction to AI with Python](人工智能/CS50.md). The course is concise and covers several major branches of traditional AI, supplemented with rich and interesting Python programming exercises to reinforce your understanding of AI algorithms. However, the content is somewhat simplified for online learners and doesn't delve into deep mathematical theories. For a more systematic and in-depth study, consider an undergraduate-level course like Berkeley's [UCB CS188: Introduction to Artificial Intelligence](人工智能/CS188.md). This course's projects feature the classic game "Pac-Man," allowing you to use AI algorithms to play the game, which is very fun.
+Artificial intelligence has been one of the hottest fields in computer science over the past decade. For an intuitive, code-first foundation in neural networks and GPT internals, start with Andrej Karpathy's [Neural Networks: Zero to Hero](人工智能/Neural%20Networks：Zero%20to%20Hero.md). For classical AI foundations, try [Harvard CS50: Introduction to AI with Python](人工智能/CS50.md) and [UCB CS188: Introduction to Artificial Intelligence](人工智能/CS188.md) (featuring the famous Pac-Man search & RL projects).
 
 ### Machine Learning
 
@@ -416,11 +417,11 @@ If you want rigorous fundamentals, start with CMU 11-785: it is dense, practical
 
 ### Machine Learning & Deep Learning Systems
 
-As AI models scale, optimizing training and serving infrastructure has become critical. Start with the open-access full-stack curriculum [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) or [CMU 15-442/642](./机器学习系统/CMU15-442.md), and build a deep learning library from scratch in [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md). For deeper hardware, compression, and LLM systems specialization, continue with [MIT 6.5940: EfficientML](./机器学习系统/EML.md), [Stanford CS229S](./机器学习系统/CS229S.md), [GPU MODE](./机器学习系统/GPU-MODE.md), [UCSD CSE234](./机器学习系统/CSE234.md), [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md), and [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md).
+As AI models scale, optimizing training and serving infrastructure has become critical. Start with the open-access full-stack curriculum [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) or [CMU 15-442/642](./机器学习系统/CMU15-442.md), and build a deep learning library from scratch in [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md). For deeper hardware, compilation, compression, and LLM systems specialization, continue with [MIT 6.5940: EfficientML](./机器学习系统/EML.md), [Stanford CS229S](./机器学习系统/CS229S.md), [Machine Learning Compilation (MLC)](./机器学习系统/MLC.md), [Intelligent Computing Systems (AICS)](./机器学习系统/AICS.md), [GPU MODE](./机器学习系统/GPU-MODE.md), [UCSD CSE234](./机器学习系统/CSE234.md), [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md), and [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md).
 
 ### Deep Generative Models & Large Language Models
 
-Explore our updated [Deep Generative Models & LLM Roadmap](./深度生成模型/roadmap.md), covering building LLMs from scratch ([Stanford CS336](./深度生成模型/大语言模型/CS336.md)), [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md), [Hugging Face Practical Courses](./深度生成模型/大语言模型/HF-Courses.md), AI safety & interpretability ([ARENA](./深度生成模型/大语言模型/ARENA.md)), and diffusion/flow models ([MIT 6.S184](./深度生成模型/MIT6.S184.md), [MIT 6.S978](./深度生成模型/MIT6.S978.md), [Stanford CS236](./深度生成模型/CS236.md)).
+Explore our updated [Deep Generative Models & LLM Roadmap](./深度生成模型/roadmap.md), covering building LLMs from scratch ([Stanford CS336](./深度生成模型/大语言模型/CS336.md)), human preference alignment ([Stanford CS329H](./深度生成模型/大语言模型/CS329H.md)), [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) and self-improving agents ([Stanford CS329A](./深度生成模型/大语言模型/CS329A.md)), [Hugging Face Practical Courses](./深度生成模型/大语言模型/HF-Courses.md), [CMU 11-667](./深度生成模型/大语言模型/CMU11-667.md) / [CMU 11-711](./深度生成模型/大语言模型/CMU11-711.md), AI safety & interpretability ([ARENA](./深度生成模型/大语言模型/ARENA.md)), and diffusion/flow models ([MIT 6.S184](./深度生成模型/MIT6.S184.md), [MIT 6.S978](./深度生成模型/MIT6.S978.md), [Stanford CS236](./深度生成模型/CS236.md)).
 
 ### Robotics & Embodied AI
 
@@ -439,7 +440,7 @@ Accessible with solid linear algebra: [MIT 8.370 & IBM Quantum Learning](量子�
 
 > Better to teach fishing than to give fish.
 
-The course map above inevitably carries strong personal preferences and may not suit everyone. It is more intended to serve as a starting point for exploration. If you want to select your own areas of interest for study, you can refer to the following resources:
+The course map above inevitably carries strong personal preferences and may not suit everyone. You can directly use our **[Interactive Course Catalog & 16-Track Study Plan Generator](./课程总表与进度.md)** to customize and schedule your own path, or browse official university catalogs below:
 
 - [MIT OpenCourseWare](https://ocw.mit.edu/): MIT's open-sharing project for course resources, featuring thousands of courses from various disciplines, including computer science courses numbered 6.xxx.
 - [MIT CS Course List](http://student.mit.edu/catalog/m6a.html): List of CS courses at MIT.
