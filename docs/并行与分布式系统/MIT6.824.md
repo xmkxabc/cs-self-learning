@@ -5,8 +5,9 @@
 - 所属大学：MIT
 - 先修要求：计算机体系结构，并行编程
 - 编程语言：Go
-- 课程难度：🌟🌟🌟🌟🌟🌟
+- 课程难度：🌟🌟🌟🌟🌟
 - 预计学时：200 小时
+- 最新核验年份：2026
 
 这门课自 2023 年春季学期起，课程编号由 6.824 变更为 6.5840，课程内容保持不变。
 
@@ -18,7 +19,7 @@
 
 ## 课程资源
 
-- 课程网站：<https://pdos.csail.mit.edu/6.5840/schedule.html>
+- 课程网站：[最新官网 (6.5840 / 6.824)](https://pdos.csail.mit.edu/6.824/)（日程：<https://pdos.csail.mit.edu/6.5840/schedule.html>）
 - 课程视频：参见课程网站链接
 - 课程视频中文翻译：<https://mit-public-courses-cn-translatio.gitbook.io/mit6-824/>
 - 课程教材：无，以阅读论文为主

@@ -4,11 +4,11 @@
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.6.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.6.0)：全站导航、学习规划与使用指南全景对齐 —— 首页三标签 16 条经典+前沿快速入口、16 赛道个性化计划生成器、2026 新版《使用指南》精华课表，搭配六维能力雷达图、PNG 分享卡片与 `llms-full.txt` 🎉🎉**
+**🎉🎉 [Release v2.7.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.7.0)：新增 Harvard CS2680 (Fall 2026 Agents & Serving 全栈) 与 Stanford CS107，并将 15 门经典招牌课全面刷新至 2025–2026 最新学期（全站 199 个双语条目 / 174 门课）🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
-- 📊 **想一站式检索 173 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
+- 📊 **想一站式检索 174 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
 - 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 轻量索引请用 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**，导入 NotebookLM / Claude / Gemini 深度问答请用 **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)**
 
 ---
@@ -24,7 +24,7 @@
     | **零基础 / 编程启蒙** | [如何使用这本书](./使用指南.md) → [MIT Missing Semester (2026)](./编程入门/MIT-Missing-Semester.md) → [Harvard CS50x](./编程入门/C/CS50.md) / [UCB CS61A](./编程入门/Python/CS61A.md) → [CS 学习规划](./CS学习规划.md) |
     | **数学基础与数据科学** | [MIT 18.06 (线代)](./数学基础/MITLA.md) → [MIT 18.065 (矩阵与 ML)](./数学进阶/MIT18.065.md) → [Stanford CS109 (概率)](./数学进阶/CS109.md) → [UCB Data 100](./数据科学/Data100.md) / [Data 101](./数据科学/Data101.md) / [Data 102](./数据科学/Data102.md) → [因果推断](./数据科学/CausalInference.md) |
     | **算法、数据结构与系统设计** | [UCB CS61B](./数据结构与算法/CS61B.md) → [MIT 6.006](./数据结构与算法/6.006.md) → [MIT 6.1220 (6.046)](./数据结构与算法/6.046.md) / [UCB CS170](./数据结构与算法/CS170.md) → [综合项目实战与系统设计](./软件工程/Projects_SystemDesign.md) |
-    | **核心系统底座（OS / DB / Net / 分布式）** | [CMU CSAPP](./计算机系统基础/CSAPP.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [NJU OS](./操作系统/NJUOS.md) / [清华 rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) → [CMU 15-319 (云原生)](./并行与分布式系统/CMU15-319.md) |
+    | **核心系统底座（OS / DB / Net / 分布式）** | [CMU CSAPP](./计算机系统基础/CSAPP.md) / [Stanford CS107](./计算机系统基础/CS107.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [NJU OS](./操作系统/NJUOS.md) / [清华 rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) → [CMU 15-319 (云原生)](./并行与分布式系统/CMU15-319.md) |
     | **体系结构、FPGA 与芯片设计** | [Nand2Tetris](./体系结构/N2T.md) → [UCB CS61C](./体系结构/CS61C.md) → [一生一芯 (YSYX) & NJU PA](./体系结构/YSYX.md) → [MIT 6.205 & UCB EECS 151](./电子基础/MIT6.205.md) → [ETH Zürich DDCA](./体系结构/DDCA.md) & [CA](./体系结构/CA.md) |
     | **现代编程语言精进（Rust / Go / C++ / FP）** | [Google Comprehensive Rust](./编程入门/Rust/Comprehensive-Rust.md) / [Stanford CS110L](./编程入门/Rust/CS110L.md) · [Learn Go with Tests](./编程入门/Go/LearnGo.md) · [Stanford CS106L (现代 C++)](./编程入门/cpp/CS106L.md) · [Cornell CS3110 (OCaml)](./编程入门/Functional/CS3110.md) |
 
@@ -56,7 +56,7 @@
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 173 门顶级开源 CS 课程（198 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 174 门顶级开源 CS 课程（199 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 

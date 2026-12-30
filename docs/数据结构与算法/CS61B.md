@@ -7,6 +7,7 @@
 - 编程语言：Java
 - 课程难度：🌟🌟🌟
 - 预计学时：60 小时
+- 最新核验年份：2026
 
 伯克利 CS61 系列的第二门课程，注重数据结构与算法的设计，同时让学生有机会接触上千行的工程代码，通过 Java 初步领会软件工程的思想。
 
@@ -22,7 +23,7 @@
 
 ## 课程资源
 
-- 课程网站：[spring2024](https://sp24.datastructur.es/), [fall2023](https://fa23.datastructur.es/), [spring2023](https://sp23.datastructur.es/), [spring2021](https://sp21.datastructur.es/), [spring2018](https://sp18.datastructur.es/)
+- 课程网站：[Spring 2026 (最新)](https://sp26.datastructur.es/), [Fall 2025](https://fa25.datastructur.es/), [Spring 2025](https://sp25.datastructur.es/), [Spring 2024](https://sp24.datastructur.es/), [Spring 2021](https://sp21.datastructur.es/)
 - 课程视频：原版视频参见课程网站，B站有中文翻译搬运。
 - 课程教材：无
 - 课程作业：每年略有不同，18 年春季学期有 14 个 Lab，10 个 Homework以及 3 个 Project，具体要求详见课程网站。

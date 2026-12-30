@@ -4,11 +4,11 @@
 
 # CS Self-Learning Guide (2026 Independent Edition)
 
-**🎉🎉 [Release v2.6.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.6.0): Unified 16-Track Quick Start, 16-Track Study Planner & Modernized Guides — Tabbed Classic + 2026 Frontier tracks, refreshed User Guide & Guideline coverage, 6-Axis Skill Radar, PNG Share Cards & `llms-full.txt` 🎉🎉**
+**🎉🎉 [Release v2.7.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.7.0): Added Harvard CS2680 (Fall 2026 Agents & Serving) & Stanford CS107 + Refreshed 15 Flagship Courses to Verified 2025–2026 Editions (199 Bilingual Entries / 174 Courses) 🎉🎉**
 
 Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
 
-- 📊 **Browse all 173 courses & track your progress:** Open the **[Interactive Course Catalog & Progress Tracker](./课程总表与进度.md)** (filter by category, language, difficulty & export/import JSON)
+- 📊 **Browse all 174 courses & track your progress:** Open the **[Interactive Course Catalog & Progress Tracker](./课程总表与进度.md)** (filter by category, language, difficulty & export/import JSON)
 - 🤖 **Feed the entire curriculum to your AI assistant:** Use **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)** for compact navigation or **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)** for full-text NotebookLM / Gemini / Claude ingestion
 
 ---
@@ -24,7 +24,7 @@ Explore **16 curated tracks** spanning timeless CS foundations, 2025–2026 AI &
     | **Zero-to-One CS & Programming** | [How To Use The Book](./使用指南.md) → [MIT Missing Semester (2026)](./编程入门/MIT-Missing-Semester.md) → [Harvard CS50x](./编程入门/C/CS50.md) / [UCB CS61A](./编程入门/Python/CS61A.md) → [CS Learning Guideline](./CS学习规划.md) |
     | **Math Foundations & Data Science** | [MIT 18.06 (Linear Algebra)](./数学基础/MITLA.md) → [MIT 18.065 (Matrix Methods)](./数学进阶/MIT18.065.md) → [Stanford CS109 (Probability)](./数学进阶/CS109.md) → [UCB Data 100](./数据科学/Data100.md) / [Data 101](./数据科学/Data101.md) / [Data 102](./数据科学/Data102.md) → [Causal Inference](./数据科学/CausalInference.md) |
     | **Algorithms, DSA & System Design** | [UCB CS61B](./数据结构与算法/CS61B.md) → [MIT 6.006](./数据结构与算法/6.006.md) → [MIT 6.1220 (6.046)](./数据结构与算法/6.046.md) / [UCB CS170](./数据结构与算法/CS170.md) → [Projects & System Design](./软件工程/Projects_SystemDesign.md) |
-    | **Core Systems (OS / DB / Net / Distributed)** | [CMU CSAPP](./计算机系统基础/CSAPP.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [NJU OS](./操作系统/NJUOS.md) / [Tsinghua rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) → [CMU 15-319 (Cloud)](./并行与分布式系统/CMU15-319.md) |
+    | **Core Systems (OS / DB / Net / Distributed)** | [CMU CSAPP](./计算机系统基础/CSAPP.md) / [Stanford CS107](./计算机系统基础/CS107.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [NJU OS](./操作系统/NJUOS.md) / [Tsinghua rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) → [CMU 15-319 (Cloud)](./并行与分布式系统/CMU15-319.md) |
     | **Architecture, FPGA & Chip Design** | [Nand2Tetris](./体系结构/N2T.md) → [UCB CS61C](./体系结构/CS61C.md) → [YSYX & NJU PA](./体系结构/YSYX.md) → [MIT 6.205 & UCB EECS 151](./电子基础/MIT6.205.md) → [ETH Zürich DDCA](./体系结构/DDCA.md) & [CA](./体系结构/CA.md) |
     | **Modern Languages (Rust / Go / C++ / FP)** | [Google Comprehensive Rust](./编程入门/Rust/Comprehensive-Rust.md) / [Stanford CS110L](./编程入门/Rust/CS110L.md) · [Learn Go with Tests](./编程入门/Go/LearnGo.md) · [Stanford CS106L (Modern C++)](./编程入门/cpp/CS106L.md) · [Cornell CS3110 (OCaml)](./编程入门/Functional/CS3110.md) |
 
@@ -56,7 +56,7 @@ Explore **16 curated tracks** spanning timeless CS foundations, 2025–2026 AI &
 - **[CS Learning Guideline](./CS学习规划.md)**: End-to-end roadmap across mathematics, systems, software engineering, data, AI, and robotics;
 - **[Productivity Toolkit](./必学工具/AI_Tools.md)**: From Git, Vim, Docker, and Shell to modern **Agentic Coding, MCP, `uv`, `Ruff`, and WSL2** workflows;
 - **[Book Recommendations](./好书推荐.md)**: Classic and modern open-access textbooks (*Understanding Deep Learning*, *MLSysBook*, *OSTEP*, *DDIA*, and more);
-- **173 Curated Open Courses (198 Bilingual Pages)**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, Cornell, UPenn, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
+- **174 Curated Open Courses (199 Bilingual Pages)**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, Cornell, UPenn, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
 
 ---
 

@@ -23,7 +23,7 @@
 
 ## ✨ 2026 焕新亮点
 
-相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **198 个导航条目 / 173 门独立课程**，实现 **198 / 198 全站中英双语覆盖**）：
+相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **199 个导航条目 / 174 门独立课程**，实现 **199 / 199 全站中英双语覆盖**）：
 
 - **大语言模型、后训练与 AI Agents 全景体系**
   - 新增 **Stanford CS336**（从零构建大模型）、**UC Berkeley CS194/294 Agentic AI MOOC**、**Stanford CS329A**（自进化智能体）、**Stanford CS329H**（人类偏好对齐）、**Hugging Face 开源实战课程矩阵**（Agents / MCP / Reasoning / Smol）与 **ARENA**（AI 安全与机械可解释性）。
@@ -39,8 +39,8 @@
   - 补齐 **Go 语言（Learn Go with Tests）**、**现代 Java（University of Helsinki MOOC）**、**Google Comprehensive Rust**、**Harvard CS50W** 与 **Stanford CS193p (SwiftUI)**。
   - 在 [使用指南](./docs/使用指南.md) 中新增《AI 时代如何自学 CS》章节，并全面重写 **MIT Missing Semester (IAP 2026)** 与 **李宏毅 2025–2026 生成式 AI 课程**。
 - **硬核系统、数学/数据科学、高阶编译与图形学补齐**
-  - 新增 **清华大学 rCore / ArceOS**、**“一生一芯 (YSYX)” & NJU PA**、**MIT 6.205 & UCB EECS 151 (FPGA/IC)**、**Stanford CS111**、**Cornell CS 6120 (高级编译器)**、**MIT 6.851 (高级数据结构)**、**CMU 15-721**、**Cambridge Distributed Systems**、**UCSC CSE138**、**CMU 15-319 (云计算)**、**Stanford CS244**、**MIT 18.065**、**Stanford CS109**、**UCB Data 101 & Data 102**、**Brady Neal 因果推断**、**GAMES104 & GAMES105**、**CMU 15-458 (离散微分几何)**、**MIT 6.S191**、**fast.ai**、**Stanford CS253** 与 **MIT 6.5610**。
-  - 全面刷新 **CMU 15-445**、**Stanford CS224n**、**UCB CS285**、**NJU OS**、**MIT 6.5940**、**Full Stack open**、**Data 100** 及全部机器学习进阶页面。
+  - 新增 **清华大学 rCore / ArceOS**、**“一生一芯 (YSYX)” & NJU PA**、**MIT 6.205 & UCB EECS 151 (FPGA/IC)**、**Stanford CS107 & CS111**、**Cornell CS 6120 (高级编译器)**、**MIT 6.851 (高级数据结构)**、**CMU 15-721**、**Cambridge Distributed Systems**、**UCSC CSE138**、**CMU 15-319 (云计算)**、**Stanford CS244**、**MIT 18.065**、**Stanford CS109**、**UCB Data 101 & Data 102**、**Brady Neal 因果推断**、**GAMES104 & GAMES105**、**CMU 15-458 (离散微分几何)**、**MIT 6.S191**、**fast.ai**、**Stanford CS253** 与 **MIT 6.5610**。
+  - 全面刷新 **Harvard CS50x / CS50P / CS50 AI**、**UCB CS61B & CS126**、**MIT 6.1020 / 6.1810 / 6.5840 / 6.1600 / 6.5660**、**ETH Zürich DDCA & CA**、**Stanford CS231n & CS224n**、**CMU 15-445**、**UCB CS285**、**NJU OS**、**MIT 6.5940**、**Full Stack open**、**Data 100** 及全部机器学习进阶页面至 2025–2026 最新学期。
 - **产品化交互体验、可视化能力雷达、AI 全文语料与离线 PWA**
   - 新增 **[交互式课程总表与学习进度追踪](./docs/课程总表与进度.md)** 与**全站 172 个课程详情页内联进度条**：支持在总表或任意课程页一键标记进度（浏览器 `localStorage` 中英互通）、实时绘制**六维 CS 能力雷达图**并支持一键生成 **PNG 进度分享卡片**；内置 **16 赛道个性化学习计划生成器**（与首页三标签 16 条快速开始路线 1:1 对齐，支持每周学时估算、一键加入「想学」与 Markdown 导出）。
   - 新增符合 `llmstxt.org` 规范的 **[docs/llms.txt](./docs/llms.txt)** 与全文版 **[docs/llms-full.txt](./docs/llms-full.txt)**，配合 [robots.txt](./docs/robots.txt)、Open Graph 社交分享卡片与轻量 **PWA 离线缓存**（[manifest.webmanifest](./docs/manifest.webmanifest) + [sw.js](./docs/sw.js)），手机端支持添加到主屏幕离线查阅。

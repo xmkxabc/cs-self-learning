@@ -7,6 +7,7 @@
 - 编程语言：C, Python
 - 课程难度：🌟🌟🌟🌟🌟
 - 预计学时：150 小时
+- 最新核验年份：2026
 
 MIT 的计算机系统安全课程，实验环境是一个 Web Application Zoobar。学生学习攻防技术并应用于该 Web Application。
 
@@ -21,7 +22,7 @@ MIT 的计算机系统安全课程，实验环境是一个 Web Application Zooba
 
 ## 课程资源
 
-- 课程网站：<http://css.csail.mit.edu/6.858/2022/>
+- 课程网站：[最新官网 (MIT 6.5660)](https://css.csail.mit.edu/6.5660/)（经典 2022 归档：<https://css.csail.mit.edu/6.858/>）
 - 课程视频：参见课程网站
 - 课程教材：无
 - 课程作业：4 个 Lab + Final Project / Lab5

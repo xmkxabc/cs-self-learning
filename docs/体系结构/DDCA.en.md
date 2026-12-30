@@ -7,6 +7,7 @@
 - Programming Languages: C, Verilog, MIPS, LC3
 - Difficulty: 🌟🌟🌟
 - Class Hour: 100 hours
+- Last Verified: 2026
 
 In this course, Onur Mutlu, a great expert in the field of Computer Architecture, will teach you about digital circuits and computer architecture. The course is entirely from the perspective of a computer designer, starting with transistors and logic gates and extending to microarchitecture, caches, and virtual memory. It also covers many of the latest research advances in the field of computer architecture. After learning, you will master digital circuits, hardware description language Verilog, MIPS instruction set, CPU design and performance analysis, pipelining, cache, virtual memory, and so on.
 
@@ -14,7 +15,7 @@ There are 9 labs in the course. You will use the Basys 3 FPGA board and [Vivado]
 
 ## Course Resources
 
-- Course Website: <https://safari.ethz.ch/digitaltechnik/spring2020/>
+- Course Website: [Spring 2026 (Latest)](https://safari.ethz.ch/ddca/spring2026/doku.php?id=start), [Spring 2025](https://safari.ethz.ch/ddca/spring2025/doku.php?id=start)
 - Recordings: <https://www.youtube.com/playlist?list=PL5Q2soXY2Zi_FRrloMa2fUYWPGiZUBQo2>
 - Textbook1: Patt and Patel, Introduction to Computing Systems
 - Textbook2: Harris and Harris, Digital Design and Computer Architecture (MIPS Edition)

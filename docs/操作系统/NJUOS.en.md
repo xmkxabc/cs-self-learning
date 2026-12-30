@@ -7,6 +7,7 @@
 - **Programming Language**: C
 - **Course Difficulty**: 🌟🌟🌟🌟
 - **Estimated Study Time**: 150 hours
+- **Last Verified**: 2026
 
 I had always heard that the operating system course taught by Professor Yanyan Jiang at Nanjing University was excellent. This semester, I had the opportunity to watch his lectures on Bilibili and gained a lot. As a young professor with rich coding experience, his teaching is full of a hacker's spirit. Often in class, he would start coding in the command line on a whim, and many important points were illustrated with vivid and straightforward code examples. What struck me most was when he implemented a mini executable file and a series of binary tools to help students better understand the design philosophy of dynamic link libraries, solving many problems that had puzzled me for years.
 
@@ -20,7 +21,7 @@ Finally, I want to thank Professor Jiang again for designing and offering such a
 
 ## Course Resources
 
-- Course Website: [Yanyan's Wiki (for latest 2025 / 2026 Spring offerings)](https://jyywiki.cn/) | [2022 Classic Archive](https://jyywiki.cn/OS/2022/index.html)
+- Course Website: [Spring 2026 (Latest)](https://jyywiki.cn/OS/2026/) | [Spring 2025](https://jyywiki.cn/OS/2025/) | [Yanyan's Wiki](https://jyywiki.cn/) | [2022 Archive](https://jyywiki.cn/OS/2022/index.html)
 - Course Videos: [Official Bilibili Channel](https://space.bilibili.com/202224425) | [2022 Playlist](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498)
 - Course Textbook: <http://pages.cs.wisc.edu/~remzi/OSTEP/>
 - Course Assignments: Refer to the corresponding semester page on `jyywiki.cn`

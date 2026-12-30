@@ -7,6 +7,7 @@
 - 编程语言：C 语言
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：150 小时
+- 最新核验年份：2026
 
 之前一直听说南大的蒋炎岩老师开设的操作系统课程讲得很好，久闻不如一见，这学期有幸在 B 站观看了蒋老师的课程视频，确实收获良多。蒋老师作为非常年轻的老师，有着丰富的一线代码的经验，因此课程讲授有着满满的 Hacker 风格，课上经常“一言不合”就在命令行里开始写代码，很多重要知识点也都配有生动直白的代码示例。让我印象最为深刻的就是老师为了让学生更好地理解动态链接库的设计思想，甚至专门实现了一个迷你的可执行文件与一系列的二进制工具，让很多困扰我多年的问题都得到了解答。
 
@@ -20,7 +21,7 @@
 
 ## 课程资源
 
-- 课程网站：[Yanyan's Wiki 主页（含 2025 / 2026 最新春季学期）](https://jyywiki.cn/) | [2022 经典版归档](https://jyywiki.cn/OS/2022/index.html)
+- 课程网站：[2026 春季最新](https://jyywiki.cn/OS/2026/) | [2025 春季](https://jyywiki.cn/OS/2025/) | [Yanyan's Wiki 总站](https://jyywiki.cn/) | [2022 经典版归档](https://jyywiki.cn/OS/2022/index.html)
 - 课程视频：[B 站官方频道（含历年最新录像）](https://space.bilibili.com/202224425) | [2022 合集](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498)
 - 课程教材：<http://pages.cs.wisc.edu/~remzi/OSTEP/>
 - 课程作业：详见 `jyywiki.cn` 对应年份课程主页

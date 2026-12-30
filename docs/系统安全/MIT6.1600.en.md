@@ -7,6 +7,7 @@
 - Programming Languages: Python3
 - Difficulty: 🌟🌟🌟
 - Class Hour: 50 hours
+- Last Verified: 2026
 
 MIT6.1600 is the undergraduate course on computer system security at MIT. The course is divided into five modules: authentication, transport security, platform security, software security, and human/end-user security. The organization of the course is quite clear: the authentication module focuses on authentication security, that is, how to prove that the "you" in the computer world is indeed "you". It then moves to the topic on communication security, such as data encryption and decryption, key exchange, etc. However, transport is only one aspect; the code ultimately needs to run on a device, which involves the security of the platform on which the code runs and even the software code itself. The course will also cover some content about privacy security, discussing group information security from a sociological perspective. 
 
@@ -14,7 +15,7 @@ After completing this course, you will master many important fundamental concept
 
 ## Course Resources
 
-- Course Website: [fall23](https://61600.csail.mit.edu/2023/), [fall22](https://61600.csail.mit.edu/2022/)
+- Course Website: [Latest Official Portal](https://61600.csail.mit.edu/) ([Fall 2023](https://61600.csail.mit.edu/2023/), [Fall 2022](https://61600.csail.mit.edu/2022/))
 - Recordings: Refer to the course website.
 - Textbooks: There is no required textbook, but the lecture notes are good reading materials.
 - Assignments: 6 labs in total.

@@ -5,8 +5,9 @@
 - Offered by: MIT
 - Prerequisites: Computer Architecture, Parallel Computing
 - Programming Languages: Go
-- Difficulty: 🌟🌟🌟🌟🌟🌟
+- Difficulty: 🌟🌟🌟🌟🌟
 - Class Hour: 200 hours
+- Last Verified: 2026
 
 Since Spring 2023, this course has been renumbered from 6.824 to 6.5840. The content remains the same.
 
@@ -18,7 +19,7 @@ This course is so famous that you can easily have access to the project solution
 
 ## Resources
 
-- Course Website: <https://pdos.csail.mit.edu/6.5840/schedule.html>
+- Course Website: [Latest Official Portal (6.5840 / 6.824)](https://pdos.csail.mit.edu/6.824/) (Schedule: <https://pdos.csail.mit.edu/6.5840/schedule.html>)
 - Assignments: refer to the course website.
 - Textbook: None
 - Assignments: 5 torturing projects, the course website has specific requirements.

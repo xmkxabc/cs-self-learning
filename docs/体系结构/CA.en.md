@@ -7,6 +7,7 @@
 - Programming Language: C/C++, Verilog
 - Difficulty Level: 🌟🌟🌟🌟
 - Estimated Study Time: 70+ hours
+- Last Verified: 2026
 
 This course, taught by Professor Onur Mutlu, delves into computer architecture. It appears to be an advanced course following [DDCA](./DDCA.md), aimed at teaching how to design control and data paths hardware for a MIPS-like processor, how to execute machine instructions concurrently through pipelining and simple superscalar execution, and how to design fast memory and storage systems. According to student feedback, the course is at least more challenging than CS61C, and some of its content is cutting-edge. Bilibili uploaders recommend it as a supplement to Carnegie Mellon University's 18-447 course. The reading materials provided are extensive, akin to attending a semester's worth of lectures.
 
@@ -17,7 +18,7 @@ The programming practice involves using Verilog to design and simulate RT implem
 
 ## Course Resources
 
-- Course Website: [2020 Fall](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start), [2022 Fall](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start)
+- Course Website: [Fall 2025 (Latest)](https://safari.ethz.ch/architecture/fall2025/doku.php?id=start), [Fall 2024](https://safari.ethz.ch/architecture/fall2024/doku.php?id=start), [Fall 2022](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start)
 - Course Videos: Official videos available on the course website. A [2020 version is available on Bilibili](https://www.bilibili.com/video/BV1Vf4y1i7YG/?vd_source=77d47fcb2bac41ab4ad02f265b3273cf).
 - Course Textbooks: No designated textbook; each lecture has an extensive bibliography for reading.
 - Course Assignments: 5 Projects, mostly related to memory and cache, detailed on the [lab page of the course website](https://safari.ethz.ch/architecture/fall2022/doku.php?id=labs).

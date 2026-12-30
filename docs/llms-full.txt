@@ -18,11 +18,11 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
 
 # CS 自学指南（2026 独立焕新版）
 
-**🎉🎉 [Release v2.6.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.6.0)：全站导航、学习规划与使用指南全景对齐 —— 首页三标签 16 条经典+前沿快速入口、16 赛道个性化计划生成器、2026 新版《使用指南》精华课表，搭配六维能力雷达图、PNG 分享卡片与 `llms-full.txt` 🎉🎉**
+**🎉🎉 [Release v2.7.0](https://github.com/xmkxabc/cs-self-learning/releases/tag/v2.7.0)：新增 Harvard CS2680 (Fall 2026 Agents & Serving 全栈) 与 Stanford CS107，并将 15 门经典招牌课全面刷新至 2025–2026 最新学期（全站 199 个双语条目 / 174 门课）🎉🎉**
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
-- 📊 **想一站式检索 173 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
+- 📊 **想一站式检索 174 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
 - 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 轻量索引请用 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**，导入 NotebookLM / Claude / Gemini 深度问答请用 **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)**
 
 ---
@@ -38,7 +38,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
     | **零基础 / 编程启蒙** | [如何使用这本书](./使用指南.md) → [MIT Missing Semester (2026)](./编程入门/MIT-Missing-Semester.md) → [Harvard CS50x](./编程入门/C/CS50.md) / [UCB CS61A](./编程入门/Python/CS61A.md) → [CS 学习规划](./CS学习规划.md) |
     | **数学基础与数据科学** | [MIT 18.06 (线代)](./数学基础/MITLA.md) → [MIT 18.065 (矩阵与 ML)](./数学进阶/MIT18.065.md) → [Stanford CS109 (概率)](./数学进阶/CS109.md) → [UCB Data 100](./数据科学/Data100.md) / [Data 101](./数据科学/Data101.md) / [Data 102](./数据科学/Data102.md) → [因果推断](./数据科学/CausalInference.md) |
     | **算法、数据结构与系统设计** | [UCB CS61B](./数据结构与算法/CS61B.md) → [MIT 6.006](./数据结构与算法/6.006.md) → [MIT 6.1220 (6.046)](./数据结构与算法/6.046.md) / [UCB CS170](./数据结构与算法/CS170.md) → [综合项目实战与系统设计](./软件工程/Projects_SystemDesign.md) |
-    | **核心系统底座（OS / DB / Net / 分布式）** | [CMU CSAPP](./计算机系统基础/CSAPP.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [NJU OS](./操作系统/NJUOS.md) / [清华 rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) → [CMU 15-319 (云原生)](./并行与分布式系统/CMU15-319.md) |
+    | **核心系统底座（OS / DB / Net / 分布式）** | [CMU CSAPP](./计算机系统基础/CSAPP.md) / [Stanford CS107](./计算机系统基础/CS107.md) → [MIT 6.1810 (xv6)](./操作系统/MIT6.S081.md) / [NJU OS](./操作系统/NJUOS.md) / [清华 rCore](./操作系统/rCore.md) → [CMU 15-445](./数据库系统/15445.md) → [Stanford CS144](./计算机网络/CS144.md) → [MIT 6.5840](./并行与分布式系统/MIT6.824.md) → [CMU 15-319 (云原生)](./并行与分布式系统/CMU15-319.md) |
     | **体系结构、FPGA 与芯片设计** | [Nand2Tetris](./体系结构/N2T.md) → [UCB CS61C](./体系结构/CS61C.md) → [一生一芯 (YSYX) & NJU PA](./体系结构/YSYX.md) → [MIT 6.205 & UCB EECS 151](./电子基础/MIT6.205.md) → [ETH Zürich DDCA](./体系结构/DDCA.md) & [CA](./体系结构/CA.md) |
     | **现代编程语言精进（Rust / Go / C++ / FP）** | [Google Comprehensive Rust](./编程入门/Rust/Comprehensive-Rust.md) / [Stanford CS110L](./编程入门/Rust/CS110L.md) · [Learn Go with Tests](./编程入门/Go/LearnGo.md) · [Stanford CS106L (现代 C++)](./编程入门/cpp/CS106L.md) · [Cornell CS3110 (OCaml)](./编程入门/Functional/CS3110.md) |
 
@@ -70,7 +70,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 173 门顶级开源 CS 课程（198 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 174 门顶级开源 CS 课程（199 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 
@@ -433,7 +433,7 @@ flowchart TD
 
 [MIT6.033: System Engineering](http://web.mit.edu/6.033/www/) 是 MIT 的系统入门课，主题涉及了操作系统、网络、分布式和系统安全，除了知识点的传授外，这门课还会讲授一些写作和表达上的技巧，让你学会如何设计并向别人介绍和分析自己的系统。这本书配套的教材 *Principles of Computer System Design: An Introduction* 也写得非常好，推荐大家阅读。
 
-[CMU 15-213: Introduction to Computer System](计算机系统基础/CSAPP.md) 是 CMU 的系统入门课，内容覆盖了体系结构、操作系统、链接、并行、网络等等，兼具广度和深度，配套的教材 *Computer Systems: A Programmer's Perspective* 也是质量极高，强烈建议阅读。完成 CSAPP 后，也可以通过斯坦福全新重构的核心系统课 [Stanford CS111: Operating Systems Principles](计算机系统基础/CS111.md)（已正式替代旧课 CS110）巩固文件系统、并发与虚拟内存工程。
+[CMU 15-213: Introduction to Computer System](计算机系统基础/CSAPP.md) 是 CMU 的系统入门课，内容覆盖了体系结构、操作系统、链接、并行、网络等等，兼具广度和深度，配套的教材 *Computer Systems: A Programmer's Perspective* 也是质量极高，强烈建议阅读；如果想先用更聚焦的 C 指针、x86-64 汇编、GDB/Valgrind 与手写堆分配器热身过渡，强烈推荐 [Stanford CS107: Computer Organization & Systems](计算机系统基础/CS107.md)。完成系统入门后，也可以通过斯坦福全新重构的核心系统课 [Stanford CS111: Operating Systems Principles](计算机系统基础/CS111.md)（已正式替代旧课 CS110）巩固文件系统、并发与虚拟内存工程。
 
 ### 操作系统
 
@@ -1744,6 +1744,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%95%B0%E5%AD%A6%E8%BF%9B
 - 编程语言：Python
 - 课程难度：🌟🌟🌟🌟🌟
 - 预计学时：100 小时
+- 最新核验年份：2026
 
 伯克利的概率论进阶课程，涉及到统计学、随机过程等理论相对深入的内容，需要相当的数学基础，我在上这门课的时候也感到有些吃力，不过坚持下来一定会让你对概率论的掌握达到一个新的高度。
 
@@ -1755,7 +1756,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%95%B0%E5%AD%A6%E8%BF%9B
 
 ## 课程资源
 
-- 课程网站：<https://inst.eecs.berkeley.edu/~ee126/fa20/content.html>
+- 课程网站：[最新官网](https://inst.eecs.berkeley.edu/~ee126/)（Fall 2020 归档：<https://inst.eecs.berkeley.edu/~ee126/fa20/content.html>）
 - 课程教材：[PDF], [Epub], [Jupyter Notebook][Jupyter_Notebook]
 - 课程作业：14 个书面作业 + 9 个编程作业，具体要求参见课程网站。
 
@@ -1985,6 +1986,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E7%BC%96%E7%A8%8B%E5%85%A5
 - 编程语言：Python
 - 课程难度：🌟🌟
 - 预计学时：30-40 hours
+- 最新核验年份：2026
 
 CS50的番外篇，依旧由 David J. Malan 授课。在该课程中你将学会 Python 的基础与进阶语法，以及各种 “Pythonic” 的编程方法。此外对于 Python 特色的代码库、代码测试以及错误处理，该课程也会较为深入地探究。
 
@@ -1992,10 +1994,10 @@ CS50的番外篇，依旧由 David J. Malan 授课。在该课程中你将学会
 
 ## 课程资源
 
-- 课程网站：[2022](https://cs50.harvard.edu/python/2022/)
-- 课程视频：[2022](https://www.bilibili.com/video/BV1z5411X7wX)
+- 课程网站：[最新官网](https://cs50.harvard.edu/python/)（2022 归档：[2022](https://cs50.harvard.edu/python/2022/)）
+- 课程视频：官网免费公开高清录像（B 站参考：[2022](https://www.bilibili.com/video/BV1z5411X7wX)）
 - 课程教材：无
-- 课程作业：[2022](https://cs50.harvard.edu/python/2022/)
+- 课程作业：<https://cs50.harvard.edu/python/>
 
 ## 资源汇总
 
@@ -2042,12 +2044,13 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E7%BC%96%E7%A8%8B%E5%85%A5
 - 编程语言：C, Python, SQL, HTML, CSS, JavaScript
 - 课程难度：🌟🌟
 - 预计学时：20 小时
+- 最新核验年份：2026
 
 连续多年被哈佛大学学生评为最受欢迎的公选课程。Malan 教授上课非常有激情，撕黄页讲二分法的场面让人记忆犹新（笑）。但因为它的入门以及全校公选的属性，课程内容难度比较温和，但是课程作业质量非常高而且全部免费开源，非常适合小白入门，或者大佬休闲。
 
 ## 课程资源
 
-- 课程网站：[2025](https://cs50.harvard.edu/x/2025/), [2024](https://cs50.harvard.edu/x/2024/), [2023](https://cs50.harvard.edu/x/2023/), [2022](https://cs50.harvard.edu/x/2022/)
+- 课程网站：[最新官网 (2026)](https://cs50.harvard.edu/x/), [2025](https://cs50.harvard.edu/x/2025/), [2024](https://cs50.harvard.edu/x/2024/)
 - 课程视频：原版参考课程网站，也可以在 B 站找到[中文字幕版](https://www.bilibili.com/video/BV1HW4y1A7Yi/?spm_id_from=333.999.0.0&vd_source=a4d76d1247665a7e7bec15d15fd12349)。
 - 课程教材：无
 - 课程作业：参考课程网站。
@@ -2622,6 +2625,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%95%B0%E6%8D%AE%E7%BB%93
 - 编程语言：Java
 - 课程难度：🌟🌟🌟
 - 预计学时：60 小时
+- 最新核验年份：2026
 
 伯克利 CS61 系列的第二门课程，注重数据结构与算法的设计，同时让学生有机会接触上千行的工程代码，通过 Java 初步领会软件工程的思想。
 
@@ -2637,7 +2641,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%95%B0%E6%8D%AE%E7%BB%93
 
 ## 课程资源
 
-- 课程网站：[spring2024](https://sp24.datastructur.es/), [fall2023](https://fa23.datastructur.es/), [spring2023](https://sp23.datastructur.es/), [spring2021](https://sp21.datastructur.es/), [spring2018](https://sp18.datastructur.es/)
+- 课程网站：[Spring 2026 (最新)](https://sp26.datastructur.es/), [Fall 2025](https://fa25.datastructur.es/), [Spring 2025](https://sp25.datastructur.es/), [Spring 2024](https://sp24.datastructur.es/), [Spring 2021](https://sp21.datastructur.es/)
 - 课程视频：原版视频参见课程网站，B站有中文翻译搬运。
 - 课程教材：无
 - 课程作业：每年略有不同，18 年春季学期有 14 个 Lab，10 个 Homework以及 3 个 Project，具体要求详见课程网站。
@@ -2813,6 +2817,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E8%BD%AF%E4%BB%B6%E5%B7%A5
 - 编程语言：Java / TypeScript（新版已切换至 TypeScript）
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：100 小时
+- 最新核验年份：2026
 
 这门课的目标就是让学生学会如何写出高质量的代码，所谓高质量，则是满足下面三个目标（课程设计者原话复制，以防自己翻译曲解本意）：
 
@@ -2828,7 +2833,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E8%BD%AF%E4%BB%B6%E5%B7%A5
 
 ## 课程资源
 
-- 课程网站：[latest](https://web.mit.edu/6.031/), [Spring 2022](https://web.mit.edu/6.031/www/sp22/), [Spring 2021](https://web.mit.edu/6.031/www/sp21/), [Spring 2016](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-005-software-construction-spring-2016/)
+- 课程网站：[Spring 2026 (MIT 6.102 最新 TypeScript 版)](https://web.mit.edu/6.102/www/sp26/), [旧版 6.031 主页](https://web.mit.edu/6.031/), [Spring 2016 OCW](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-005-software-construction-spring-2016/)
 - 课程视频：无
 - 课程教材：参见课程网站的课程 notes
 - 课程作业：4 个编程作业 + 1 个 Project
@@ -3033,6 +3038,39 @@ CMU 大名鼎鼎的镇系神课，以其内容庞杂，Project 巨难而闻名�
 
 英语有困难的同学可以参考B站UP主[九曲阑干](https://space.bilibili.com/354767108/)对 CSAPP 的[中文讲解](https://www.bilibili.com/video/BV1cD4y1D7uR)（据说CMU的中国留学生也在CMU的课堂上看这个视频呢）。另外如果大家在看完 CSAPP 后对书中的第七章链接有一定的疑问，推荐阅读《程序员的自我修养》这本书，书的副标题是链接，装载与库。这本书能够帮助我们完善对程序链接的理解，相信你在看完这本书以后可以对程序的链接，ELF 文件，动态库都将有一个更加深入的理解。十分推荐在读完 CSAPP，对计算机系统有一定的了解以后作为补充资料来阅读。
 
+## Stanford CS107: Computer Organization & Systems
+URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/CS107/ | URL (EN): https://xmkxabc.github.io/cs-self-learning/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/CS107/
+
+# Stanford CS107: Computer Organization & Systems
+
+## 课程简介
+
+- 所属大学：Stanford University
+- 先修要求：编程抽象与基础数据结构（如 Stanford CS106B/X 或等价 C++/Python 编程经验）
+- 编程语言：C / x86-64 汇编
+- 课程难度：🌟🌟🌟🌟
+- 预计学时：70–100 小时
+- 最新核验年份：2026
+- 课程状态：持续更新（斯坦福本科系统课序列的核心桥梁课，每学期高频迭代）
+- 资源开放度：官网、教学大纲、全部 27 讲最新 Slides PDF、Lecture Code、全套 Unix/GDB/Valgrind/x86-64 工程指南与作业说明均公开（最新学期作业脚手架需校内 Myth 账号，可结合 CSAPP 教材与官方 Guides 自学）
+
+**Stanford CS107** 是斯坦福计算机系从“应用层编程（CS106B）”迈向“底层系统（[CS111](./CS111.md) / OS / 编译器 / 网络）”最关键的桥梁课程，核心目标只有一个：**彻底揭开“高级代码在真实机器上如何运行”的黑盒**。
+
+与大名鼎鼎但体量更庞大的 [CMU CSAPP](./CSAPP.md) 相比，CS107 更聚焦于 **C 语言底层工程手感、内存模型与 Unix 调试工具链**，主线非常清晰：
+
+1. **二进制表示与位运算**：补码、整数溢出、按位操作与数据底层编码；
+2. **C 字符串、指针与 `void *` 泛型**：深刻掌握内存地址、数组与指针关系、栈/堆内存生命周期、函数指针与 C 泛型编程；
+3. **x86-64 汇编与函数调用栈**：寄存器、条件码、控制流、栈帧结构与缓冲区溢出安全剖析；
+4. **堆内存分配器与性能优化**：终极压轴大作业要求从零实现一个完整的 **Heap Allocator（自定义 `malloc` / `realloc` / `free`）**，并在真实 Trace 上做吞吐量与内存利用率优化。
+
+**自学者最不可错过的宝藏**：CS107 官网公开了一整套全网质量最高的底层开发指南——**Unix Guide、GDB Debugger、Valgrind Guide、Callgrind Guide、x86-64 Guide、C Standard Library Guide 与 Debugging Guide**。即便你主刷的是 CMU CSAPP 或 MIT 6.1810，把 CS107 的这些 Guides 当作案头手册也会受益匪浅。
+
+## 课程资源
+
+- 课程官网（含最新学期全部 Slides PDF、Lecture Code、作业说明与日程）：<https://web.stanford.edu/class/cs107/>
+- 核心教材：*Computer Systems: A Programmer's Perspective (CSAPP, 3rd Ed.)*
+- 配套工程手册（官网 Handouts 栏直接访问）：Unix / GDB / Valgrind / Callgrind / x86-64 / C Standard Library / Debugging Guides
+
 ## Stanford CS111: Operating Systems Principles
 URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/CS111/ | URL (EN): https://xmkxabc.github.io/cs-self-learning/en/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80/CS111/
 
@@ -3215,6 +3253,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E4%BD%93%E7%B3%BB%E7%BB%93
 - 编程语言：C，Verilog，MIPS 汇编，LC3 汇编
 - 课程难度：🌟🌟🌟
 - 预计学时：100 小时
+- 最新核验年份：2026
 
 体系结构领域的大牛 Onur Mutlu 来教你数字电路和计算机体系结构。课程完全从计算机设计的角度出发，从晶体管、逻辑门开始，一直讲解到微架构、缓存和虚拟内存，还会介绍
 很多体系结构领域最新的研究进展。课程共有 9 个 lab，使用 Basys 3 FPGA 开发板（可自行购买）和 Xilinx 公司的  [Vivado 软件](https://china.xilinx.com/products/design-tools/vivado.html)（可在官网免费下载使用）进行电路设计，从组合电路
@@ -3222,7 +3261,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E4%BD%93%E7%B3%BB%E7%BB%93
 
 ## 课程资源
 
-- 课程网站：[2020](https://safari.ethz.ch/digitaltechnik/spring2020/),[2023](https://safari.ethz.ch/digitaltechnik/spring2023/)
+- 课程网站：[Spring 2026 (最新)](https://safari.ethz.ch/ddca/spring2026/doku.php?id=start), [Spring 2025](https://safari.ethz.ch/ddca/spring2025/doku.php?id=start), [2023](https://safari.ethz.ch/digitaltechnik/spring2023/)
 - 课程视频：[youtube](https://www.youtube.com/playlist?list=PL5Q2soXY2Zi_FRrloMa2fUYWPGiZUBQo2), [B站2020年版本搬运](https://www.bilibili.com/video/BV1MA411s7qq/?vd_source=77d47fcb2bac41ab4ad02f265b3273cf)
 - 课程教材1：Patt and Patel, Introduction to Computing Systems
 - 课程教材2：Harris and Harris, Digital Design and Computer Architecture (MIPS Edition)
@@ -3241,6 +3280,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E4%BD%93%E7%B3%BB%E7%BB%93
 - 编程语言：C/C++，verilog
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：70 小时 +
+- 最新核验年份：2026
 
 讲解计算机体系结构，授课教师是 Onur Mutlu 教授。本课程根据课程描述应该是[DDCA](./DDCA.md)的进阶课程，课程目标是学习如何为类MIPS处理器设计控制和数据通路硬件，如何通过流水线和简单的超标量执行使机器指令同时执行，以及如何设计快速的内存和存储系统。根据同学反馈，从课程本身的难度上说，至少高于 CS61C ，课程的部分内容十分前沿，B站搬运UP主建议大家作为卡内基梅隆大学18-447的补充。所提供的阅读材料十分丰富，相当于听了一学期讲座。
 
@@ -3252,7 +3292,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E4%BD%93%E7%B3%BB%E7%BB%93
 
 ## 课程资源
 
-- 课程网站：[2020 Fall](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start), [2022 Fall](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start)
+- 课程网站：[Fall 2025 (最新)](https://safari.ethz.ch/architecture/fall2025/doku.php?id=start), [Fall 2024](https://safari.ethz.ch/architecture/fall2024/doku.php?id=start), [Fall 2022](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start)
 - 课程视频：官方视频详见课程网站。B站有个[2020年版本搬运](https://www.bilibili.com/video/BV1Vf4y1i7YG/?vd_source=77d47fcb2bac41ab4ad02f265b3273cf)。
 - 课程教材：无指定教材，每个 lecture 都有大量文献可供阅读
 - 课程作业：5 个 Project ，大多与内存和cache相关，具体内容见[课程网站的lab界面](https://safari.ethz.ch/architecture/fall2022/doku.php?id=labs)
@@ -3276,6 +3316,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%93%8D%E4%BD%9C%E7%B3%BB
 - 编程语言：C, RISC-V
 - 课程难度：🌟🌟🌟🌟🌟
 - 预计学时：150 小时
+- 最新核验年份：2026
 
 这门课自 2022 年秋季学期起，课程编号由 6.S081 变更为 6.1810，课程内容保持不变。
 
@@ -3291,7 +3332,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%93%8D%E4%BD%9C%E7%B3%BB
 
 ## 课程资源
 
-- 课程网站：<https://pdos.csail.mit.edu/6.828/2021/schedule.html>（2021 年秋季版本，与下方中文翻译文档对应；最新一届见 <https://pdos.csail.mit.edu/6.1810/>）
+- 课程网站：[最新一届 (2026)](https://pdos.csail.mit.edu/6.1810/) | [2025](https://pdos.csail.mit.edu/6.1810/2025/) | [2021 经典版（与下方中文翻译对应）](https://pdos.csail.mit.edu/6.828/2021/schedule.html)
 - 课程视频：<https://www.youtube.com/watch?v=L6YqHxYHa7A>，每节课的链接详见课程网站
 - 课程视频翻译文档：<https://mit-public-courses-cn-translatio.gitbook.io/mit6-s081/>
 - 课程教材：<https://pdos.csail.mit.edu/6.828/2021/xv6/book-riscv-rev2.pdf>
@@ -3399,6 +3440,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%93%8D%E4%BD%9C%E7%B3%BB
 - 编程语言：C 语言
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：150 小时
+- 最新核验年份：2026
 
 之前一直听说南大的蒋炎岩老师开设的操作系统课程讲得很好，久闻不如一见，这学期有幸在 B 站观看了蒋老师的课程视频，确实收获良多。蒋老师作为非常年轻的老师，有着丰富的一线代码的经验，因此课程讲授有着满满的 Hacker 风格，课上经常“一言不合”就在命令行里开始写代码，很多重要知识点也都配有生动直白的代码示例。让我印象最为深刻的就是老师为了让学生更好地理解动态链接库的设计思想，甚至专门实现了一个迷你的可执行文件与一系列的二进制工具，让很多困扰我多年的问题都得到了解答。
 
@@ -3412,7 +3454,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%93%8D%E4%BD%9C%E7%B3%BB
 
 ## 课程资源
 
-- 课程网站：[Yanyan's Wiki 主页（含 2025 / 2026 最新春季学期）](https://jyywiki.cn/) | [2022 经典版归档](https://jyywiki.cn/OS/2022/index.html)
+- 课程网站：[2026 春季最新](https://jyywiki.cn/OS/2026/) | [2025 春季](https://jyywiki.cn/OS/2025/) | [Yanyan's Wiki 总站](https://jyywiki.cn/) | [2022 经典版归档](https://jyywiki.cn/OS/2022/index.html)
 - 课程视频：[B 站官方频道（含历年最新录像）](https://space.bilibili.com/202224425) | [2022 合集](https://space.bilibili.com/202224425/channel/collectiondetail?sid=192498)
 - 课程教材：<http://pages.cs.wisc.edu/~remzi/OSTEP/>
 - 课程作业：详见 `jyywiki.cn` 对应年份课程主页
@@ -3627,8 +3669,9 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E5%B9%B6%E8%A1%8C%E4%B8%8E
 - 所属大学：MIT
 - 先修要求：计算机体系结构，并行编程
 - 编程语言：Go
-- 课程难度：🌟🌟🌟🌟🌟🌟
+- 课程难度：🌟🌟🌟🌟🌟
 - 预计学时：200 小时
+- 最新核验年份：2026
 
 这门课自 2023 年春季学期起，课程编号由 6.824 变更为 6.5840，课程内容保持不变。
 
@@ -3640,7 +3683,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E5%B9%B6%E8%A1%8C%E4%B8%8E
 
 ## 课程资源
 
-- 课程网站：<https://pdos.csail.mit.edu/6.5840/schedule.html>
+- 课程网站：[最新官网 (6.5840 / 6.824)](https://pdos.csail.mit.edu/6.824/)（日程：<https://pdos.csail.mit.edu/6.5840/schedule.html>）
 - 课程视频：参见课程网站链接
 - 课程视频中文翻译：<https://mit-public-courses-cn-translatio.gitbook.io/mit6-824/>
 - 课程教材：无，以阅读论文为主
@@ -3766,12 +3809,13 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89
 - 编程语言：Python3
 - 课程难度：🌟🌟🌟
 - 预计学时：50小时
+- 最新核验年份：2026
 
 MIT 的计算机系统安全本科生课程，共分为 authentication, transport security, platform security, software security, 和 human/end-user security 五个模块。课程组织还是相当清晰的：authentication 关注于认证安全，即如何证明计算机世界的“你”确实是“你”。接着讲解大家了解较多的通信安全，例如数据传输的加密解密，密钥的交换等。但传输是一方面，代码最终需要在终端上执行，这就涉及到运行代码的平台本身甚至软件代码本身的安全性。最后课程还会讲一些关于隐私安全的内容，上升到社会学的范畴去讨论群体信息安全。学完该课程，你将会掌握计算机安全的很多重要基本概念，例如公钥私钥加密算法、哈希算法、电子签名、密钥交换算法等等。除了稍显复杂枯燥的数学和定理证明外，课程中还会结合具体知识点讲解很多现实发生的安全漏洞，让你对这些安全概念有更感性的认识。此外，还有6个课程实验让你通过编程实现很多漏洞的利用，在实际中加深对知识的理解，个人感觉还是很有意思的。
 
 ## 课程资源
 
-- 课程网站：[fall23](https://61600.csail.mit.edu/2023/), [fall22](https://61600.csail.mit.edu/2022/)
+- 课程网站：[最新官网](https://61600.csail.mit.edu/)（[Fall 2023](https://61600.csail.mit.edu/2023/)、[Fall 2022](https://61600.csail.mit.edu/2022/)）
 - 课程视频：参见课程网站
 - 课程教材：没有指定教材，每节课有 notes
 - 课程作业：一共6个实验，难度适中
@@ -3855,6 +3899,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E7%B3%BB%E7%BB%9F%E5%AE%89
 - 编程语言：C, Python
 - 课程难度：🌟🌟🌟🌟🌟
 - 预计学时：150 小时
+- 最新核验年份：2026
 
 MIT 的计算机系统安全课程，实验环境是一个 Web Application Zoobar。学生学习攻防技术并应用于该 Web Application。
 
@@ -3869,7 +3914,7 @@ MIT 的计算机系统安全课程，实验环境是一个 Web Application Zooba
 
 ## 课程资源
 
-- 课程网站：<http://css.csail.mit.edu/6.858/2022/>
+- 课程网站：[最新官网 (MIT 6.5660)](https://css.csail.mit.edu/6.5660/)（经典 2022 归档：<https://css.csail.mit.edu/6.858/>）
 - 课程视频：参见课程网站
 - 课程教材：无
 - 课程作业：4 个 Lab + Final Project / Lab5
@@ -4215,6 +4260,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%95%B0%E6%8D%AE%E5%BA%93
 - 编程语言：C++
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：100 小时
+- 最新核验年份：2026
 
 作为 CMU 数据库的入门课，这门课由数据库领域的大牛 Andy Pavlo 讲授（“这个世界上我只在乎两件事，一是我的老婆，二就是数据库”）。
 
@@ -5559,15 +5605,16 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E4%BA%BA%E5%B7%A5%E6%99%BA
 - 编程语言：Python
 - 课程难度：🌟🌟🌟
 - 预计学时：30 小时
+- 最新核验年份：2026
 
 一门非常基础的 AI 入门课，让人眼前一亮的是 12 个设计精巧的编程作业，都会用学到的 AI 知识去实现一个简易的游戏 AI，比如用强化学习训练一个 Nim 游戏的 AI，用 alpha-beta 剪枝去扫雷等等，非常适合新手入门或者大佬休闲。
 
 ## 课程资源
 
-- 课程网站：[2024](https://cs50.harvard.edu/ai/2024/)、[2020](https://cs50.harvard.edu/ai/2020/)
-- 课程视频：[2024](https://cs50.harvard.edu/ai/2024/)、[2020](https://cs50.harvard.edu/ai/2020/)
+- 课程网站：[最新官网](https://cs50.harvard.edu/ai/)（[2024](https://cs50.harvard.edu/ai/2024/)）
+- 课程视频：参见 [官网最新录像](https://cs50.harvard.edu/ai/)
 - 课程教材：无
-- 课程作业：[2024](https://cs50.harvard.edu/ai/2024/)、[2020](https://cs50.harvard.edu/ai/2020/)，12个精巧的编程作业
+- 课程作业：[官网作业入口](https://cs50.harvard.edu/ai/)，12 个精巧的编程作业
 
 ## 资源汇总
 
@@ -6341,27 +6388,29 @@ UMich 的 Computer Vision 课，课程视频和作业质量极高，涵盖的主
 ## 资源汇总
 @Michael-Jetson 本人所做的二三十万字的笔记（并没有包括作业等），可以当做一个参考[Michael-Jetson/ML_DL_CV_with_pytorch](https://github.com/Michael-Jetson/ML_DL_CV_with_pytorch)
 
-## Stanford CS231n: CNN for Visual Recognition
+## Stanford CS231n: Deep Learning for Computer Vision
 URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS231/ | URL (EN): https://xmkxabc.github.io/cs-self-learning/en/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS231/
 
-# CS231n: CNN for Visual Recognition
+# Stanford CS231n: Deep Learning for Computer Vision
 
 ## 课程简介
 
-- 所属大学：Stanford
-- 先修要求：机器学习基础
-- 编程语言：Python
+- 所属大学：Stanford University
+- 先修要求：机器学习基础、线性代数与 Python/PyTorch
+- 编程语言：Python / PyTorch
 - 课程难度：🌟🌟🌟🌟
 - 预计学时：80 小时
+- 最新核验年份：2026
+- 课程状态：持续更新（2025–2026 新版已全面升级覆盖 ViT、Diffusion / Rectified Flow、3D Vision 与 VLM 多模态）
 
-Stanford 的 CV 入门课，由计算机领域的巨佬李飞飞院士领衔教授（CV 领域划时代的著名数据集 ImageNet 的研究团队），但其内容相对基础且友好，如果上过 CS230 的话可以直接上手 Project 作为练习。
+Stanford 的计算机视觉殿堂级名课，由李飞飞院士领衔开创。早期版本以 CNN 图像识别闻名，而 **2025–2026 最新学期**已全面演进为现代视觉深度学习全景课程，涵盖反向传播、CNN、**Vision Transformers (ViT)、自监督/对比学习、生成模型（VAE / GAN / Diffusion / DiT / Rectified Flow）、视觉语言模型（CLIP / LLaVA / SAM）与 3D 视觉（NeRF / 3DGS）**，且配套的 3 个编程作业极具动手价值。
 
 ## 课程资源
 
-- 课程网站：<http://cs231n.stanford.edu/>
-- 课程视频：[spring 2017 Bilibili](https://www.bilibili.com/video/BV1nJ411z7fe), [spring 2025 YouTube (最新)](https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16)
-- 课程教材：无
-- 课程作业：<http://cs231n.stanford.edu/schedule.html>，3个编程作业
+- 课程网站：<https://cs231n.stanford.edu/>
+- 课程视频：[Spring 2025 官方最新 YouTube 录像](https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16), [Spring 2017 Bilibili 经典版](https://www.bilibili.com/video/BV1nJ411z7fe)
+- 课程教材：参见官网开源讲义 Notes
+- 课程作业：<https://cs231n.stanford.edu/schedule.html>（3 个高质量 PyTorch 编程作业）
 
 ## Stanford CS224n: Natural Language Processing
 URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS224n/ | URL (EN): https://xmkxabc.github.io/cs-self-learning/en/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CS224n/

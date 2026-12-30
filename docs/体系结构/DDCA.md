@@ -7,6 +7,7 @@
 - 编程语言：C，Verilog，MIPS 汇编，LC3 汇编
 - 课程难度：🌟🌟🌟
 - 预计学时：100 小时
+- 最新核验年份：2026
 
 体系结构领域的大牛 Onur Mutlu 来教你数字电路和计算机体系结构。课程完全从计算机设计的角度出发，从晶体管、逻辑门开始，一直讲解到微架构、缓存和虚拟内存，还会介绍
 很多体系结构领域最新的研究进展。课程共有 9 个 lab，使用 Basys 3 FPGA 开发板（可自行购买）和 Xilinx 公司的  [Vivado 软件](https://china.xilinx.com/products/design-tools/vivado.html)（可在官网免费下载使用）进行电路设计，从组合电路
@@ -14,7 +15,7 @@
 
 ## 课程资源
 
-- 课程网站：[2020](https://safari.ethz.ch/digitaltechnik/spring2020/),[2023](https://safari.ethz.ch/digitaltechnik/spring2023/)
+- 课程网站：[Spring 2026 (最新)](https://safari.ethz.ch/ddca/spring2026/doku.php?id=start), [Spring 2025](https://safari.ethz.ch/ddca/spring2025/doku.php?id=start), [2023](https://safari.ethz.ch/digitaltechnik/spring2023/)
 - 课程视频：[youtube](https://www.youtube.com/playlist?list=PL5Q2soXY2Zi_FRrloMa2fUYWPGiZUBQo2), [B站2020年版本搬运](https://www.bilibili.com/video/BV1MA411s7qq/?vd_source=77d47fcb2bac41ab4ad02f265b3273cf)
 - 课程教材1：Patt and Patel, Introduction to Computing Systems
 - 课程教材2：Harris and Harris, Digital Design and Computer Architecture (MIPS Edition)
