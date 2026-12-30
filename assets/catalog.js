@@ -35,6 +35,7 @@
       en: "Core Computer Systems Mastery",
       ids: [
         "计算机系统基础/CSAPP.md",
+        "计算机系统基础/CS107.md",
         "体系结构/CS61C.md",
         "操作系统/MIT6.S081.md",
         "计算机网络/CS144.md",
