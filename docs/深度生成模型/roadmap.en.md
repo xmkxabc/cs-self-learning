@@ -28,6 +28,7 @@ flowchart LR
 - **[CMU 11-667: LLMs: Methods and Applications](./大语言模型/CMU11-667.md)** & **[CMU 11-711: Advanced NLP](./大语言模型/CMU11-711.md)**: Research-oriented surveys with rich curated reading lists across modern NLP/LLM subfields.
 
 ### 2.2 LLM Systems & Inference Acceleration
+- **[Harvard CS2680: Modern AI Systems (Agents & Serving)](../机器学习系统/CS2680.md)** (⭐ Fall 2026): Vertical full-stack Harvard MaDSys course bridging agent loops and token optimization directly down to open-weight LLM serving (batching, KV-cache/prefix reuse, speculative decoding, quantization) via 5 progressive Mads labs.
 - **[CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md)**: Bridges high-level PyTorch models to CUDA/Triton kernels, FlashAttention, compiler optimizations, auto-parallelism, PagedAttention/RadixAttention, and MoE systems.
 - **[CMU 11-868: Large Language Model Systems](./大语言模型/CMU11-868.md)**: Covers GPU acceleration, distributed training/serving, and system-level LLM optimizations built atop a mini-PyTorch framework.
 - Pair with **[Harvard CS249r (MLSysBook)](../机器学习系统/CS249r.md)**, **[Stanford CS229S](../机器学习系统/CS229S.md)**, **[GPU MODE (CUDA/Triton)](../机器学习系统/GPU-MODE.md)**, and **[MIT 6.5940 (EfficientML)](../机器学习系统/EML.md)** for full-stack AI infrastructure mastery.

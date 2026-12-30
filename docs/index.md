@@ -8,7 +8,7 @@
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
-- 📊 **想一站式检索 172 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
+- 📊 **想一站式检索 173 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
 - 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 轻量索引请用 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**，导入 NotebookLM / Claude / Gemini 深度问答请用 **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)**
 
 ---
@@ -35,7 +35,7 @@
     | **经典 ML / 深度学习 / 视觉与多模态** | [Neural Networks: Zero to Hero](./人工智能/Neural%20Networks%EF%BC%9AZero%20to%20Hero.md) / [MIT 6.S191](./深度学习/MIT6.S191.md) → [Stanford CS229](./机器学习/CS229.md) → [李宏毅 2025–2026 生成式 AI](./深度学习/LHY.md) → [Stanford CS231n](./深度学习/CS231.md) / [CS224n](./深度学习/CS224n.md) → [CMU 11-777 (多模态)](./深度学习/CMU11-777.md) / [CMU 11-751 (语音 AI)](./深度学习/CMU11-751.md) |
     | **大语言模型、后训练与 AI Agents** | [LLM 与生成模型路线](./深度生成模型/roadmap.md) → [Stanford CS336 (从零训大模型)](./深度生成模型/大语言模型/CS336.md) → [Stanford CS329H (偏好对齐)](./深度生成模型/大语言模型/CS329H.md) → [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) → [Stanford CS329A](./深度生成模型/大语言模型/CS329A.md) → [HF Agents / MCP / Reasoning](./深度生成模型/大语言模型/HF-Courses.md) → [ARENA AI 安全](./深度生成模型/大语言模型/ARENA.md) |
     | **深度生成模型（Diffusion / Flow Matching）** | [MIT 6.S184 (Flow Matching & SDE)](./深度生成模型/MIT6.S184.md) → [MIT 6.S978 (何恺明)](./深度生成模型/MIT6.S978.md) → [Stanford CS236](./深度生成模型/CS236.md) |
-    | **AI Infra / GPU 算子与 MLSys** | [CMU 15-418 / CS149 (并行计算)](./并行与分布式系统/CS149.md) → [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [Stanford CS229S](./机器学习系统/CS229S.md) → [CMU 15-779 (LLM Infra)](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940 (高效推理)](./机器学习系统/EML.md) |
+    | **AI Infra / GPU 算子与 MLSys** | [CMU 15-418 / CS149 (并行计算)](./并行与分布式系统/CS149.md) → [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [Harvard CS2680 (Agent & Serving 全栈)](./机器学习系统/CS2680.md) → [Stanford CS229S](./机器学习系统/CS229S.md) → [CMU 15-779 (LLM Infra)](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940 (高效推理)](./机器学习系统/EML.md) |
     | **机器人、3D 视觉与具身智能** | [UCB CS285 (深度强化学习)](./深度学习/CS285.md) → [Stanford CS224R (RL/VLA)](./深度学习/CS224R.md) → [HF Robotics & LeRobot](./机器人与具身智能/HF-Robotics.md) → [CMU 16-825 (NeRF/3DGS)](./机器人与具身智能/CMU16-825.md) → [MIT 6.4210 & 6.8210](./机器人与具身智能/MIT-Robotics.md) / [CMU 16-745](./机器人与具身智能/CMU16-745.md) |
 
 === "🛠️ 工程细分与硬核交叉"
@@ -56,7 +56,7 @@
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 172 门顶级开源 CS 课程（197 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 173 门顶级开源 CS 课程（198 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 

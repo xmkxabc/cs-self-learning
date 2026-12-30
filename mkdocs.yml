@@ -344,6 +344,7 @@ nav:
       - "UCB CS189: Introduction to Machine Learning": "机器学习/CS189.md"
   - 机器学习系统:
       - "Harvard CS249r: Machine Learning Systems (MLSysBook)": "机器学习系统/CS249r.md"
+      - "Harvard CS2680: Modern AI Systems (Agents & Serving)": "机器学习系统/CS2680.md"
       - "Stanford CS229S: Systems for Machine Learning": "机器学习系统/CS229S.md"
       - "GPU MODE Lectures (CUDA / Triton / Kernels)": "机器学习系统/GPU-MODE.md"
       - "CMU 15-442/642: Machine Learning Systems": "机器学习系统/CMU15-442.md"

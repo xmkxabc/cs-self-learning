@@ -32,6 +32,7 @@ flowchart LR
 - **[CMU 11-667: Large Language Models: Methods and Applications](./大语言模型/CMU11-667.md)** 与 **[CMU 11-711: Advanced NLP](./大语言模型/CMU11-711.md)**：侧重上层算法、评测与研究前沿综述，每讲均配有海量最新论文阅读单。
 
 ### 2. 大模型底层系统与推理优化
+- **[Harvard CS2680: Modern AI Systems (Agents & Serving)](../机器学习系统/CS2680.md)**（⭐ Fall 2026 新课）：哈佛 MaDSys 实验室垂直打通“上层 Coding Agent / Agent Loop / Token 优化”与“底层开源模型 Serving（Batching / KV-Cache / Prefix Reuse / 投机解码 / 量化）”的五步 Mads 系统实战课。
 - **[CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md)**：深度打通 PyTorch 模型到 CUDA/Triton 底层 Kernel、FlashAttention、图级编译优化、自动并行化、PagedAttention/RadixAttention 与 MoE 系统优化。
 - **[CMU 11-868: Large Language Model Systems](./大语言模型/CMU11-868.md)**：涵盖 GPU 加速、分布式训练与推理（含 PD 分离等前沿架构），作业带你从迷你 PyTorch 起步搭建大模型系统级优化。
 - 也可配合 [机器学习系统](../机器学习系统/CS249r.md) 板块的 **Harvard CS249r (MLSysBook)**、[Stanford CS229S](../机器学习系统/CS229S.md)、[GPU MODE (CUDA/Triton)](../机器学习系统/GPU-MODE.md) 与 **MIT 6.5940 (EfficientML)** 形成完整 AI Infra 知识网。

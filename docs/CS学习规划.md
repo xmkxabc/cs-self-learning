@@ -427,7 +427,7 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 ### 机器学习与深度学习系统
 
-随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、陈天奇主讲的 [Machine Learning Compilation (MLC)](./机器学习系统/MLC.md)、国科大 [智能计算系统 (AICS)](./机器学习系统/AICS.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
+随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、哈佛 2026 秋季垂直全栈新课 [Harvard CS2680 (Agents & Serving)](./机器学习系统/CS2680.md)、陈天奇主讲的 [Machine Learning Compilation (MLC)](./机器学习系统/MLC.md)、国科大 [智能计算系统 (AICS)](./机器学习系统/AICS.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
 
 ### 深度生成模型与大语言模型
 

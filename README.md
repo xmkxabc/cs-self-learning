@@ -23,7 +23,7 @@
 
 ## ✨ 2026 焕新亮点
 
-相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **197 个导航条目 / 172 门独立课程**，实现 **197 / 197 全站中英双语覆盖**）：
+相较于早期版本，本仓库完成了系统性的体检与现代化升级（全站现包含 **198 个导航条目 / 173 门独立课程**，实现 **198 / 198 全站中英双语覆盖**）：
 
 - **大语言模型、后训练与 AI Agents 全景体系**
   - 新增 **Stanford CS336**（从零构建大模型）、**UC Berkeley CS194/294 Agentic AI MOOC**、**Stanford CS329A**（自进化智能体）、**Stanford CS329H**（人类偏好对齐）、**Hugging Face 开源实战课程矩阵**（Agents / MCP / Reasoning / Smol）与 **ARENA**（AI 安全与机械可解释性）。
@@ -33,7 +33,7 @@
 - **新建「理论与形式化验证」「量子计算」及 AI for Science 纵深**
   - 新增 **MIT 18.404**（Michael Sipser 计算理论）、**UPenn Software Foundations (Rocq/Coq)**、**Lean 4 & Mathematics in Lean**、**MIT 18.337J**（Scientific ML / AI for Science）以及 **MIT 8.370 & IBM Quantum Learning**（量子计算与 Qiskit）。
 - **AI 基础设施、MLSys 与高性能计算**
-  - 新增 **Harvard CS249r (MLSysBook)**、**Stanford CS229S**、**GPU MODE**（CUDA / Triton 算子优化）、**CMU 15-779**（LLM Edition）以及 **MIT 6.1060**（原 6.172 性能工程）。
+  - 新增 **Harvard CS249r (MLSysBook)**、**Harvard CS2680 (Agents & Serving 全栈)**、**Stanford CS229S**、**GPU MODE**（CUDA / Triton 算子优化）、**CMU 15-779**（LLM Edition）以及 **MIT 6.1060**（原 6.172 性能工程）。
 - **AI 时代软件工程、工具链与自学方法论**
   - 新增 **Stanford CS146S**（The Modern Software Developer）、**CMU 17-445/645**（AI Engineering）、[AI 时代开发与学习工具链](./docs/必学工具/AI_Tools.md) 以及合规实用的 [开源与学术资源访问加速指南](./docs/必学工具/Mirror_Acceleration.md)（同时保留原 `翻墙.md` 页面）。
   - 补齐 **Go 语言（Learn Go with Tests）**、**现代 Java（University of Helsinki MOOC）**、**Google Comprehensive Rust**、**Harvard CS50W** 与 **Stanford CS193p (SwiftUI)**。

@@ -8,7 +8,7 @@
 
 Welcome to the **2026 Independent Edition of the CS Self-Learning Guide**. Independently maintained and modernized from the classic open-source project [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning), this site curates the world's finest open-access university and community CS curricula—bridging timeless computer systems foundations with 2025–2026 frontiers in LLMs, AI Agents, ML Systems, and Embodied AI.
 
-- 📊 **Browse all 172 courses & track your progress:** Open the **[Interactive Course Catalog & Progress Tracker](./课程总表与进度.md)** (filter by category, language, difficulty & export/import JSON)
+- 📊 **Browse all 173 courses & track your progress:** Open the **[Interactive Course Catalog & Progress Tracker](./课程总表与进度.md)** (filter by category, language, difficulty & export/import JSON)
 - 🤖 **Feed the entire curriculum to your AI assistant:** Use **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)** for compact navigation or **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)** for full-text NotebookLM / Gemini / Claude ingestion
 
 ---
@@ -35,7 +35,7 @@ Explore **16 curated tracks** spanning timeless CS foundations, 2025–2026 AI &
     | **Classic ML, Deep Learning, CV & Multimodal** | [Neural Networks: Zero to Hero](./人工智能/Neural%20Networks%EF%BC%9AZero%20to%20Hero.md) / [MIT 6.S191](./深度学习/MIT6.S191.md) → [Stanford CS229](./机器学习/CS229.md) → [NTU Hung-yi Lee GenAI](./深度学习/LHY.md) → [Stanford CS231n](./深度学习/CS231.md) / [CS224n](./深度学习/CS224n.md) → [CMU 11-777 (Multimodal)](./深度学习/CMU11-777.md) / [CMU 11-751 (Speech AI)](./深度学习/CMU11-751.md) |
     | **LLMs, Post-Training & AI Agents** | [LLM & GenAI Roadmap](./深度生成模型/roadmap.md) → [Stanford CS336 (LLMs from Scratch)](./深度生成模型/大语言模型/CS336.md) → [Stanford CS329H (Alignment)](./深度生成模型/大语言模型/CS329H.md) → [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) → [Stanford CS329A](./深度生成模型/大语言模型/CS329A.md) → [HF Agents / MCP / Reasoning](./深度生成模型/大语言模型/HF-Courses.md) → [ARENA AI Safety](./深度生成模型/大语言模型/ARENA.md) |
     | **Deep Generative Models (Diffusion / Flow)** | [MIT 6.S184 (Flow Matching & SDE)](./深度生成模型/MIT6.S184.md) → [MIT 6.S978 (Kaiming He)](./深度生成模型/MIT6.S978.md) → [Stanford CS236](./深度生成模型/CS236.md) |
-    | **AI Infrastructure, GPU Kernels & MLSys** | [CMU 15-418 / CS149 (Parallel)](./并行与分布式系统/CS149.md) → [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [Stanford CS229S](./机器学习系统/CS229S.md) → [CMU 15-779 (LLM Infra)](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940 (Efficient DL)](./机器学习系统/EML.md) |
+    | **AI Infrastructure, GPU Kernels & MLSys** | [CMU 15-418 / CS149 (Parallel)](./并行与分布式系统/CS149.md) → [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [Harvard CS2680 (Agents & Serving)](./机器学习系统/CS2680.md) → [Stanford CS229S](./机器学习系统/CS229S.md) → [CMU 15-779 (LLM Infra)](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940 (Efficient DL)](./机器学习系统/EML.md) |
     | **Robotics, 3D Vision & Embodied AI** | [UCB CS285 (Deep RL)](./深度学习/CS285.md) → [Stanford CS224R (RL/VLA)](./深度学习/CS224R.md) → [HF Robotics & LeRobot](./机器人与具身智能/HF-Robotics.md) → [CMU 16-825 (NeRF/3DGS)](./机器人与具身智能/CMU16-825.md) → [MIT 6.4210 & 6.8210](./机器人与具身智能/MIT-Robotics.md) / [CMU 16-745](./机器人与具身智能/CMU16-745.md) |
 
 === "🛠️ Specialized Engineering & Theory"
@@ -56,7 +56,7 @@ Explore **16 curated tracks** spanning timeless CS foundations, 2025–2026 AI &
 - **[CS Learning Guideline](./CS学习规划.md)**: End-to-end roadmap across mathematics, systems, software engineering, data, AI, and robotics;
 - **[Productivity Toolkit](./必学工具/AI_Tools.md)**: From Git, Vim, Docker, and Shell to modern **Agentic Coding, MCP, `uv`, `Ruff`, and WSL2** workflows;
 - **[Book Recommendations](./好书推荐.md)**: Classic and modern open-access textbooks (*Understanding Deep Learning*, *MLSysBook*, *OSTEP*, *DDIA*, and more);
-- **172 Curated Open Courses (197 Bilingual Pages)**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, Cornell, UPenn, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
+- **173 Curated Open Courses (198 Bilingual Pages)**: Spanning MIT, Stanford, UC Berkeley, CMU, Harvard, Cornell, UPenn, ETH Zürich, Cambridge, NTU, Tsinghua, PKU, and NJU—100% bilingual.
 
 ---
 
