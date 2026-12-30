@@ -22,7 +22,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
 
 欢迎来到 **CS 自学指南（2026 独立焕新版）**。本站基于开源社区经典项目 [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) 独立延续维护与重构，旨在帮助每一位计算机自学者，以世界顶级高校与开源社区的免费优质课程为阶梯，构建**扎实底层系统功底 + 当代 AI 前沿视野**的完整知识大厦。
 
-- 📊 **想一站式检索 172 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
+- 📊 **想一站式检索 173 门课程并记录通关进度？** 直接进入 **[课程总表与进度追踪](./课程总表与进度.md)**（支持按板块 / 语言 / 难度筛选与 JSON 备份）
 - 🤖 **想把全站课程体系喂给你的 AI 助手制定个性化计划？** 轻量索引请用 **[llms.txt](https://xmkxabc.github.io/cs-self-learning/llms.txt)**，导入 NotebookLM / Claude / Gemini 深度问答请用 **[llms-full.txt](https://xmkxabc.github.io/cs-self-learning/llms-full.txt)**
 
 ---
@@ -49,7 +49,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
     | **经典 ML / 深度学习 / 视觉与多模态** | [Neural Networks: Zero to Hero](./人工智能/Neural%20Networks%EF%BC%9AZero%20to%20Hero.md) / [MIT 6.S191](./深度学习/MIT6.S191.md) → [Stanford CS229](./机器学习/CS229.md) → [李宏毅 2025–2026 生成式 AI](./深度学习/LHY.md) → [Stanford CS231n](./深度学习/CS231.md) / [CS224n](./深度学习/CS224n.md) → [CMU 11-777 (多模态)](./深度学习/CMU11-777.md) / [CMU 11-751 (语音 AI)](./深度学习/CMU11-751.md) |
     | **大语言模型、后训练与 AI Agents** | [LLM 与生成模型路线](./深度生成模型/roadmap.md) → [Stanford CS336 (从零训大模型)](./深度生成模型/大语言模型/CS336.md) → [Stanford CS329H (偏好对齐)](./深度生成模型/大语言模型/CS329H.md) → [UCB Agentic AI MOOC](./深度生成模型/大语言模型/UCB-Agentic-AI.md) → [Stanford CS329A](./深度生成模型/大语言模型/CS329A.md) → [HF Agents / MCP / Reasoning](./深度生成模型/大语言模型/HF-Courses.md) → [ARENA AI 安全](./深度生成模型/大语言模型/ARENA.md) |
     | **深度生成模型（Diffusion / Flow Matching）** | [MIT 6.S184 (Flow Matching & SDE)](./深度生成模型/MIT6.S184.md) → [MIT 6.S978 (何恺明)](./深度生成模型/MIT6.S978.md) → [Stanford CS236](./深度生成模型/CS236.md) |
-    | **AI Infra / GPU 算子与 MLSys** | [CMU 15-418 / CS149 (并行计算)](./并行与分布式系统/CS149.md) → [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [Stanford CS229S](./机器学习系统/CS229S.md) → [CMU 15-779 (LLM Infra)](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940 (高效推理)](./机器学习系统/EML.md) |
+    | **AI Infra / GPU 算子与 MLSys** | [CMU 15-418 / CS149 (并行计算)](./并行与分布式系统/CS149.md) → [Harvard CS249r (MLSysBook)](./机器学习系统/CS249r.md) → [CMU 10-414](./机器学习系统/CMU10-414.md) → [GPU MODE (CUDA/Triton)](./机器学习系统/GPU-MODE.md) → [Harvard CS2680 (Agent & Serving 全栈)](./机器学习系统/CS2680.md) → [Stanford CS229S](./机器学习系统/CS229S.md) → [CMU 15-779 (LLM Infra)](./深度生成模型/大语言模型/CMU15-779.md) → [MIT 6.5940 (高效推理)](./机器学习系统/EML.md) |
     | **机器人、3D 视觉与具身智能** | [UCB CS285 (深度强化学习)](./深度学习/CS285.md) → [Stanford CS224R (RL/VLA)](./深度学习/CS224R.md) → [HF Robotics & LeRobot](./机器人与具身智能/HF-Robotics.md) → [CMU 16-825 (NeRF/3DGS)](./机器人与具身智能/CMU16-825.md) → [MIT 6.4210 & 6.8210](./机器人与具身智能/MIT-Robotics.md) / [CMU 16-745](./机器人与具身智能/CMU16-745.md) |
 
 === "🛠️ 工程细分与硬核交叉"
@@ -70,7 +70,7 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/ | URL (EN): https://xmkxab
 - **[CS 学习规划](./CS学习规划.md)**：从数学基础、编程语言、底层系统到 AI 与具身智能的全景路线图；
 - **[必学工具](./必学工具/AI_Tools.md)**：覆盖 Git、Vim、Docker、Shell 与 2025–2026 **Agentic Coding / MCP / `uv` / `Ruff` / WSL2** 现代工具栈；
 - **[好书推荐](./好书推荐.md)**：各领域经典与近年高口碑开源教材（含 *Understanding Deep Learning*、*MLSysBook*、*OSTEP*、*DDIA* 等）；
-- **全站 172 门顶级开源 CS 课程（197 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
+- **全站 173 门顶级开源 CS 课程（198 个双语条目）**：涵盖 MIT、Stanford、UC Berkeley、CMU、Harvard、Cornell、UPenn、ETH Zürich、Cambridge 及清华/北大/南大/中科大/台大等国内外标杆课程，100% 中英双语齐平。
 
 ---
 
@@ -604,7 +604,7 @@ Berkeley 作为著名开源数据库 postgres 的发源地也不遑多让，[UCB
 
 ### 机器学习与深度学习系统
 
-随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、陈天奇主讲的 [Machine Learning Compilation (MLC)](./机器学习系统/MLC.md)、国科大 [智能计算系统 (AICS)](./机器学习系统/AICS.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
+随着大模型与深度学习系统的算力需求不断攀升，针对训练和推理的底层系统优化越发关键。如果想系统建立全栈机器学习系统认知，推荐从哈佛开源教材体系 [Harvard CS249r: Machine Learning Systems (MLSysBook)](./机器学习系统/CS249r.md) 或 [CMU 15-442/642](./机器学习系统/CMU15-442.md) 起步；想动手从零造框架，强烈推荐 [CMU 10-414/714: Deep Learning Systems](./机器学习系统/CMU10-414.md)（手搓支持 GPU 加速与自动微分的 Needle 库）。有一定基础后，还可以继续深入 [Song Han](https://hanlab.mit.edu/songhan) 老师的 [MIT 6.5940: TinyML and Efficient Deep Learning Computing](./机器学习系统/EML.md)、[Stanford CS229S](./机器学习系统/CS229S.md)、哈佛 2026 秋季垂直全栈新课 [Harvard CS2680 (Agents & Serving)](./机器学习系统/CS2680.md)、陈天奇主讲的 [Machine Learning Compilation (MLC)](./机器学习系统/MLC.md)、国科大 [智能计算系统 (AICS)](./机器学习系统/AICS.md)、[UCSD CSE234](./机器学习系统/CSE234.md)、硬核 CUDA/Triton 社区课 [GPU MODE](./机器学习系统/GPU-MODE.md)，以及面向大语言模型 Kernel 与推理加速的 [CMU 15-779](./深度生成模型/大语言模型/CMU15-779.md) 和 [CMU 11-868](./深度生成模型/大语言模型/CMU11-868.md)。
 
 ### 深度生成模型与大语言模型
 
@@ -5718,6 +5718,54 @@ URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%9C%BA%E5%99%A8%E5%AD%A6
 - 官方开源教材与课程门户：<https://mlsysbook.ai/>
 - GitHub 开源仓库：可在官网直接跳转获取教材源码、TinyTorch 实验与交互式笔记本
 
+## Harvard CS2680: Modern AI Systems (Agents & Serving)
+URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CS2680/ | URL (EN): https://xmkxabc.github.io/cs-self-learning/en/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CS2680/
+
+# Harvard CS2680: Modern AI Systems — Agents and System Optimizations
+
+## 课程简介
+
+- 所属大学：Harvard University (SEAS / MaDSys)
+- 主讲教师：Juncheng Yang（杨骏骋，Harvard MaDSys Research Group）
+- 先修要求：本科计算机系统基础（如 CSAPP / Harvard CS61）、至少一门研究生系统课程，熟练掌握 Python 与 PyTorch
+- 编程语言：Python / PyTorch / CUDA
+- 课程难度：🌟🌟🌟🌟🌟
+- 预计学时：90–120 小时
+- 最新核验年份：2026
+- 课程状态：持续更新（Fall 2026 最新开设的垂直全栈 AI 系统研究生神课）
+- 资源开放度：官网、全部 14 讲 Slides PDF、每周精选论文 Reading List、专题讲义、5 个 Mads 实验规格、Class Blog 与 Leaderboard 均公开（无公开课堂录播视频，实验需自备 API / GPU 算力）
+
+现有 AI 课程大多呈“上下分层”——要么聚焦上层 Prompt / Agent 应用框架，要么聚焦底层 GPU 算子与分布式训练。由哈佛大学 **MaDSys** 实验室 **Juncheng Yang** 教授于 **2026 年秋季** 开设的 **CS 2680: Modern AI Systems: Agents and System Optimizations**，是全球高校中极少数真正**从 Agent 执行循环一路打穿到底层 GPU 推理服务栈**的垂直全栈系统课程。
+
+全课分为上下两篇，不设笔试，完全以硬核系统实验与研究项目驱动：
+
+1. **Part I — LLM 与 Agent 系统设计（应用与运行时层）**：
+   - 现代编码智能体实战与剖析（以 Claude Code 为例）、Agent Loop 与状态管理；
+   - 上下文与工具设计、多智能体协同与失败模式、长期记忆、Agent 评测基准（Evaluation & Benchmarks）与成本优化（Cost-Effective Agents）。
+2. **Part II — 面向 LLM 与 Agent 的底层推理系统（基础设施层）**：
+   - LLM Serving 核心机制：连续批处理（Batching）、请求调度（Scheduling）与 GPU 执行瓶颈；
+   - **KV-Cache 内存管理与前缀复用（Prefix Reuse）**、多后端路由与负载均衡；
+   - **投机解码（Speculative Decoding）**、模型量化（Quantization）以及面向多轮/多分支智能体工作负载的 **Agent-Aware Serving** 端到端联合优化。
+
+### 五步递进式「Mads」实验栈
+
+课程最具含金量的部分是逐层下钻的 5 个编程实验（*Mads = Modern Agent Design and Systems*）：
+
+- **Assignment 1 (`Mads-Lens`)**：构建可观测性探针，实时透视 Agent 的调用链路与开销；
+- **Assignment 2 (`Mads-Loop`)**：从零搭建自主 Agent 核心执行循环；
+- **Assignment 3 (`Mads-Opt`)**：压缩上下文与 Token 消耗（*make every token count*）；
+- **Assignment 4 (`Mads-Serve`)**：在 GPU 上亲手部署并接管开源大模型推理引擎；
+- **Assignment 5 (`Mads-Stack`)**：跨 Agent 与 Serving 层实施全栈联合优化并冲击 Leaderboard。
+
+**自学建议**：推荐先修 [CMU CSAPP](../计算机系统基础/CSAPP.md) 与 [Harvard CS249r](./CS249r.md) / [CMU 10-414](./CMU10-414.md)，再搭配 [UCB Agentic AI MOOC](../深度生成模型/大语言模型/UCB-Agentic-AI.md) 或 [CMU 15-779](../深度生成模型/大语言模型/CMU15-779.md) 同步精读 CS 2680 的 14 讲 Slides、专题 Notes 与前沿论文清单。
+
+## 课程资源
+
+- 课程主页（含全部 14 讲 Slides PDF、Reading List、Notes 与 5 个 Mads 作业入口）：<https://cs2680.com/>
+- 课程博客（Class Blog）：<https://blog.cs2680.com>
+- 实验性能排行榜（Assignment Leaderboard）：<https://leaderboard.cs2680.com>
+- 授课实验室主页（Harvard MaDSys）：<https://madsys.seas.harvard.edu/>
+
 ## Stanford CS229S: Systems for Machine Learning
 URL (ZH): https://xmkxabc.github.io/cs-self-learning/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CS229S/ | URL (EN): https://xmkxabc.github.io/cs-self-learning/en/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%B3%BB%E7%BB%9F/CS229S/
 
@@ -6567,6 +6615,7 @@ flowchart LR
 - **[CMU 11-667: Large Language Models: Methods and Applications](./大语言模型/CMU11-667.md)** 与 **[CMU 11-711: Advanced NLP](./大语言模型/CMU11-711.md)**：侧重上层算法、评测与研究前沿综述，每讲均配有海量最新论文阅读单。
 
 ### 2. 大模型底层系统与推理优化
+- **[Harvard CS2680: Modern AI Systems (Agents & Serving)](../机器学习系统/CS2680.md)**（⭐ Fall 2026 新课）：哈佛 MaDSys 实验室垂直打通“上层 Coding Agent / Agent Loop / Token 优化”与“底层开源模型 Serving（Batching / KV-Cache / Prefix Reuse / 投机解码 / 量化）”的五步 Mads 系统实战课。
 - **[CMU 15-779: Advanced Topics in Machine Learning Systems (LLM Edition)](./大语言模型/CMU15-779.md)**：深度打通 PyTorch 模型到 CUDA/Triton 底层 Kernel、FlashAttention、图级编译优化、自动并行化、PagedAttention/RadixAttention 与 MoE 系统优化。
 - **[CMU 11-868: Large Language Model Systems](./大语言模型/CMU11-868.md)**：涵盖 GPU 加速、分布式训练与推理（含 PD 分离等前沿架构），作业带你从迷你 PyTorch 起步搭建大模型系统级优化。
 - 也可配合 [机器学习系统](../机器学习系统/CS249r.md) 板块的 **Harvard CS249r (MLSysBook)**、[Stanford CS229S](../机器学习系统/CS229S.md)、[GPU MODE (CUDA/Triton)](../机器学习系统/GPU-MODE.md) 与 **MIT 6.5940 (EfficientML)** 形成完整 AI Infra 知识网。
