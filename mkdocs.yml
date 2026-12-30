@@ -250,6 +250,7 @@ nav:
       - "CMU 17-803: Empirical Methods": "软件工程/17803.md"
   - 计算机系统基础:
       - "CMU 15-213: CSAPP": "计算机系统基础/CSAPP.md"
+      - "Stanford CS107: Computer Organization & Systems": "计算机系统基础/CS107.md"
       - "Stanford CS111: Operating Systems Principles": "计算机系统基础/CS111.md"
       - "Stanford CS110: Principles of Computer Systems": "计算机系统基础/CS110.md"
   - 体系结构:
@@ -362,7 +363,7 @@ nav:
       - "MIT 6.7960: Deep Learning": "深度学习/MIT6-7960.md"
       - "NYU DLSP21: NYU Deep Learning Spring 2021": "深度学习/NYU-DLSP21.md"
       - "UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision": "深度学习/EECS498-007.md"
-      - "Stanford CS231n: CNN for Visual Recognition": "深度学习/CS231.md"
+      - "Stanford CS231n: Deep Learning for Computer Vision": "深度学习/CS231.md"
       - "Stanford CS224n: Natural Language Processing": "深度学习/CS224n.md"
       - "Stanford CS224w: Machine Learning with Graphs": "深度学习/CS224w.md"
       - "CMU 11-777: Multimodal Machine Learning": "深度学习/CMU11-777.md"
